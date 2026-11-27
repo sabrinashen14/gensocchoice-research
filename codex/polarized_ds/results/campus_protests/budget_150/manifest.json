@@ -1,0 +1,49 @@
+{
+  "status": "complete",
+  "config": {
+    "version": "polarized-prose-v1",
+    "budget": 150,
+    "model": "openai/gpt-oss-20b",
+    "base_url": "http://127.0.0.1:8000/v1",
+    "method": "prose",
+    "specificity_coeff": 0,
+    "max_oracle_calls": 6,
+    "profile_hash": "6abaf8b81ce2802ae740ad7803f18528290dce110439ffdd6ee2812c26ff2708",
+    "source_files": {
+      "/home/william/Documents/gen-soc-choice-next-gen/polarized_issue_ds/polarized-issues-data/Campus protests/campus_protests_participants.csv": "289088b545462c05f01d41e8cea4973ee4edf4021e24751c17030f208335ae2c",
+      "/home/william/Documents/gen-soc-choice-next-gen/polarized_issue_ds/polarized-issues-data/Campus protests/campus_protests_verbatim_map.csv": "2cba5d8932d336b54a0c2b50268264a98577534eeb3cf7a4e022e5c1bbafcc46"
+    },
+    "reasoning_effort": "low",
+    "temperature": 0,
+    "top_logprobs": 20,
+    "implementation_sha256": {
+      "run_experiment.py": "d54e05a72a47d8bd733973eda0238a77fd0e7893c6afdae5f2b8454b10f156b7",
+      "data.py": "f73550dd22fb3bbd87b08c84d0cabc7826e9ebeeafa0224c9b85538787b91a45"
+    }
+  },
+  "completed_at": "2026-10-19T17:02:04.576463+00:00",
+  "elapsed_seconds": 168.76392218703404,
+  "people": 310,
+  "statements": 10,
+  "word_count": 143,
+  "statement_capacities": [
+    33,
+    29,
+    27,
+    33,
+    29,
+    37,
+    40,
+    27,
+    31,
+    31
+  ],
+  "mean_utility": 5.892428327372894,
+  "output_sha256": {
+    "summary.txt": "fd7f6adcf32b04db4bbdd67d08f4254e96545d469ff7f08e25faa202ea9a9b99",
+    "generation.json": "4cf5c1683e59e2dc15e06209b00f2760c8043d51a768616f9648fdb6255e6408",
+    "seed_generation.json": "ce09c65673f1a6c35f2487ed4f706aebd15cdf8b2e7fe6468ebe5f08b0144d72",
+    "utilities.csv": "d1488f766dca0e78b21c5d20005c5976ee386a40f0c17e2af6835b537924f2ce",
+    "pairwise_scores.csv": "e9f8116a569632fae9e35faaddc497810b79b0fd1e1ad595271767a85509ae9a"
+  }
+}

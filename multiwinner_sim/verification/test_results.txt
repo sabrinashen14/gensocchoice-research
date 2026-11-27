@@ -1,0 +1,12 @@
+test_checker_matches_all_coalitions_and_witnesses (multiwinner_sim.test_core.VotingTests.test_checker_matches_all_coalitions_and_witnesses) ... ok
+test_exact_pav_satisfies_ejr_on_random_profiles (multiwinner_sim.test_core.VotingTests.test_exact_pav_satisfies_ejr_on_random_profiles) ... ok
+test_fractional_quota_and_empty_ballots (multiwinner_sim.test_core.VotingTests.test_fractional_quota_and_empty_ballots) ... ok
+test_invalid_inputs_are_rejected (multiwinner_sim.test_core.VotingTests.test_invalid_inputs_are_rejected) ... ok
+test_jr_does_not_imply_pjr (multiwinner_sim.test_core.VotingTests.test_jr_does_not_imply_pjr) ... ok
+test_majority_minority_demonstration (multiwinner_sim.test_core.VotingTests.test_majority_minority_demonstration) ... ok
+test_pjr_does_not_imply_ejr (multiwinner_sim.test_core.VotingTests.test_pjr_does_not_imply_ejr) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.095s
+
+OK

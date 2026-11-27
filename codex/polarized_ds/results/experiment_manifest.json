@@ -1,0 +1,23 @@
+{
+  "status": "complete",
+  "version": "polarized-prose-v1",
+  "method": "prose",
+  "model": "openai/gpt-oss-20b",
+  "budgets": [
+    50,
+    100,
+    150,
+    200,
+    300
+  ],
+  "specificity_coeff": 0,
+  "participant_issue_rows": 956,
+  "modeled_rows": 927,
+  "completed_cells": 15,
+  "completed_at": "2026-10-19T17:32:16.168962+00:00",
+  "outputs": {
+    "final_results.csv": "9131c7e3404ab065255ffa34173bd24b954d1e8d1fe272dc91124ba6ef410a62",
+    "final_results_long.csv": "c47d679d3b01cfe9dd50a3d1ff1252ec13a45d0d37dc498c12819eb37ef24dcf",
+    "issue_budget_summary.csv": "fada48c17fdfa9a4b643223704804e9abe28d4ffd49f21fd8fdd652791dfde16"
+  }
+}

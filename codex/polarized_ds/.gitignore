@@ -1,0 +1,4 @@
+__pycache__/
+runtime/cache/
+results/*.sqlite3-shm
+results/*.sqlite3-wal

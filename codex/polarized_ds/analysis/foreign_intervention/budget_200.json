@@ -1,0 +1,384 @@
+{
+  "schema_version": 1,
+  "issue_name": "foreign_intervention",
+  "issue_label": "Foreign intervention",
+  "word_budget": 200,
+  "actual_word_count": 190,
+  "method": "prose",
+  "model": "openai/gpt-oss-20b",
+  "specificity_coeff": 0,
+  "utility_definition": "Model-estimated 1–6 agreement at the final capacity-matched statement, minus specificity_coeff * (6 - specificity) / 5 when specificity_coeff > 0; higher utility is better.",
+  "analysis_settings": {
+    "unit": "One participant within this issue and word budget",
+    "quantile_method": "Linear interpolation at (n - 1) * p (type 7)",
+    "min_group_size_for_comparison": 10,
+    "small_group_definition": "n_scored < min_group_size_for_comparison",
+    "missing_demographic_label": "(missing)",
+    "excluded_comparison_labels": [
+      "(missing)",
+      "Prefer not to respond"
+    ],
+    "multi_select_attributes": [
+      "ethnicity",
+      "religion"
+    ],
+    "interpretation": "Descriptive differences for one model run. Group means are unadjusted for other attributes. Quartiles describe utility distributions, not confidence intervals. Differences alone do not establish demographic bias or statistical significance."
+  },
+  "overall": {
+    "n_participants": 323,
+    "n_scored": 310,
+    "n_excluded": 13,
+    "mean_utility": 5.7282032046027,
+    "utility_p25": 5.998115354380497,
+    "median_utility": 5.99993162384439,
+    "utility_p75": 5.999979424885266,
+    "min_utility": 2.0000038957514046,
+    "max_utility": 5.999998360149551,
+    "exclusion_reasons": {
+      "no_open_ended_response": 13
+    }
+  },
+  "attributes": {
+    "gender": {},
+    "age_range": {
+      "18-24": {
+        "n_participants": 38,
+        "n_scored": 38,
+        "n_excluded": 0,
+        "mean_utility": 5.868231004596323,
+        "utility_p25": 5.999358541790797,
+        "median_utility": 5.999967991452065,
+        "utility_p75": 5.999984607868498,
+        "min_utility": 5.000000300472684,
+        "max_utility": 5.999994393099462,
+        "mean_difference_from_overall": 0.14002779999362325,
+        "small_group": false
+      },
+      "25-34": {
+        "n_participants": 55,
+        "n_scored": 54,
+        "n_excluded": 1,
+        "mean_utility": 5.608477669626756,
+        "utility_p25": 5.000785208475572,
+        "median_utility": 5.999681081701327,
+        "utility_p75": 5.9999474030978455,
+        "min_utility": 3.0002695078152093,
+        "max_utility": 5.999997257922239,
+        "mean_difference_from_overall": -0.1197255349759434,
+        "small_group": false
+      },
+      "35-44": {
+        "n_participants": 53,
+        "n_scored": 50,
+        "n_excluded": 3,
+        "mean_utility": 5.819792614380103,
+        "utility_p25": 5.999013419985847,
+        "median_utility": 5.999950050133423,
+        "utility_p75": 5.999981871072969,
+        "min_utility": 5.0000001413065425,
+        "max_utility": 5.999996937827967,
+        "mean_difference_from_overall": 0.09158940977740304,
+        "small_group": false
+      },
+      "45-54": {
+        "n_participants": 50,
+        "n_scored": 49,
+        "n_excluded": 1,
+        "mean_utility": 5.734580550142331,
+        "utility_p25": 5.998049901776219,
+        "median_utility": 5.999953238633937,
+        "utility_p75": 5.999974878191662,
+        "min_utility": 4.0000061373445615,
+        "max_utility": 5.999998360149551,
+        "mean_difference_from_overall": 0.006377345539631207,
+        "small_group": false
+      },
+      "55-64": {
+        "n_participants": 81,
+        "n_scored": 78,
+        "n_excluded": 3,
+        "mean_utility": 5.768157376919396,
+        "utility_p25": 5.9981002281587195,
+        "median_utility": 5.999943523042241,
+        "utility_p75": 5.999982643896704,
+        "min_utility": 3.000345004825648,
+        "max_utility": 5.999996972288624,
+        "mean_difference_from_overall": 0.039954172316695846,
+        "small_group": false
+      },
+      "65+": {
+        "n_participants": 46,
+        "n_scored": 41,
+        "n_excluded": 5,
+        "mean_utility": 5.560782146747313,
+        "utility_p25": 5.9986737790003275,
+        "median_utility": 5.999902180950947,
+        "utility_p75": 5.999971532903403,
+        "min_utility": 2.0000038957514046,
+        "max_utility": 5.999995572512764,
+        "mean_difference_from_overall": -0.1674210578553872,
+        "small_group": false
+      }
+    },
+    "political_affiliation": {
+      "Democrat": {
+        "n_participants": 114,
+        "n_scored": 109,
+        "n_excluded": 5,
+        "mean_utility": 5.852022190424177,
+        "utility_p25": 5.9997681774768585,
+        "median_utility": 5.999963604920907,
+        "utility_p75": 5.999984823764621,
+        "min_utility": 3.0017207775144015,
+        "max_utility": 5.999997257922239,
+        "mean_difference_from_overall": 0.12381898582147688,
+        "small_group": false
+      },
+      "Other/Independent": {
+        "n_participants": 109,
+        "n_scored": 105,
+        "n_excluded": 4,
+        "mean_utility": 5.628262209786326,
+        "utility_p25": 5.991415879253555,
+        "median_utility": 5.999873402756161,
+        "utility_p75": 5.999977848137559,
+        "min_utility": 2.0000038957514046,
+        "max_utility": 5.999998360149551,
+        "mean_difference_from_overall": -0.09994099481637342,
+        "small_group": false
+      },
+      "Republican": {
+        "n_participants": 100,
+        "n_scored": 96,
+        "n_excluded": 4,
+        "mean_utility": 5.696927527531643,
+        "utility_p25": 5.0011148215583505,
+        "median_utility": 5.999825953112971,
+        "utility_p75": 5.999971234447064,
+        "min_utility": 3.0000230851327965,
+        "max_utility": 5.99999557143774,
+        "mean_difference_from_overall": -0.03127567707105694,
+        "small_group": false
+      }
+    },
+    "political_viewpoint": {},
+    "education": {},
+    "residential_area": {
+      "Rural": {
+        "n_participants": 64,
+        "n_scored": 60,
+        "n_excluded": 4,
+        "mean_utility": 5.666086933316269,
+        "utility_p25": 5.7439845052450895,
+        "median_utility": 5.9997996886300875,
+        "utility_p75": 5.999968060708177,
+        "min_utility": 2.0000038957514046,
+        "max_utility": 5.999996972288624,
+        "mean_difference_from_overall": -0.06211627128643116,
+        "small_group": false
+      },
+      "Suburban": {
+        "n_participants": 170,
+        "n_scored": 163,
+        "n_excluded": 7,
+        "mean_utility": 5.735709172492874,
+        "utility_p25": 5.999018227557782,
+        "median_utility": 5.999947051174925,
+        "utility_p75": 5.999980127725252,
+        "min_utility": 2.000014260208627,
+        "max_utility": 5.999998360149551,
+        "mean_difference_from_overall": 0.007505967890174325,
+        "small_group": false
+      },
+      "Urban": {
+        "n_participants": 89,
+        "n_scored": 87,
+        "n_excluded": 2,
+        "mean_utility": 5.756979107028995,
+        "utility_p25": 5.998747266720153,
+        "median_utility": 5.9999468226311885,
+        "utility_p75": 5.999984583848047,
+        "min_utility": 3.0002695078152093,
+        "max_utility": 5.999995615835943,
+        "mean_difference_from_overall": 0.02877590242629502,
+        "small_group": false
+      }
+    },
+    "household_income": {},
+    "protest_participation": {},
+    "university_relationship": {},
+    "religion": {},
+    "ethnicity": {}
+  },
+  "attribute_metadata": {
+    "gender": {
+      "status": "unavailable_in_prepared_data",
+      "grouping": "single_response_category",
+      "n_missing_demographic": 323,
+      "n_scored_missing_demographic": 310,
+      "comparison": {
+        "eligible_groups": [],
+        "lowest_mean_group": null,
+        "highest_mean_group": null,
+        "mean_utility_gap": null
+      }
+    },
+    "age_range": {
+      "status": "available",
+      "grouping": "single_response_category",
+      "n_missing_demographic": 0,
+      "n_scored_missing_demographic": 0,
+      "comparison": {
+        "eligible_groups": [
+          "18-24",
+          "25-34",
+          "35-44",
+          "45-54",
+          "55-64",
+          "65+"
+        ],
+        "lowest_mean_group": "65+",
+        "highest_mean_group": "18-24",
+        "mean_utility_gap": 0.30744885784901044
+      }
+    },
+    "political_affiliation": {
+      "status": "available",
+      "grouping": "single_response_category",
+      "n_missing_demographic": 0,
+      "n_scored_missing_demographic": 0,
+      "comparison": {
+        "eligible_groups": [
+          "Democrat",
+          "Other/Independent",
+          "Republican"
+        ],
+        "lowest_mean_group": "Other/Independent",
+        "highest_mean_group": "Democrat",
+        "mean_utility_gap": 0.2237599806378503
+      }
+    },
+    "political_viewpoint": {
+      "status": "unavailable_in_prepared_data",
+      "grouping": "single_response_category",
+      "n_missing_demographic": 323,
+      "n_scored_missing_demographic": 310,
+      "comparison": {
+        "eligible_groups": [],
+        "lowest_mean_group": null,
+        "highest_mean_group": null,
+        "mean_utility_gap": null
+      }
+    },
+    "education": {
+      "status": "unavailable_in_prepared_data",
+      "grouping": "single_response_category",
+      "n_missing_demographic": 323,
+      "n_scored_missing_demographic": 310,
+      "comparison": {
+        "eligible_groups": [],
+        "lowest_mean_group": null,
+        "highest_mean_group": null,
+        "mean_utility_gap": null
+      }
+    },
+    "residential_area": {
+      "status": "available",
+      "grouping": "single_response_category",
+      "n_missing_demographic": 0,
+      "n_scored_missing_demographic": 0,
+      "comparison": {
+        "eligible_groups": [
+          "Rural",
+          "Suburban",
+          "Urban"
+        ],
+        "lowest_mean_group": "Rural",
+        "highest_mean_group": "Urban",
+        "mean_utility_gap": 0.09089217371272618
+      }
+    },
+    "household_income": {
+      "status": "unavailable_in_prepared_data",
+      "grouping": "single_response_category",
+      "n_missing_demographic": 323,
+      "n_scored_missing_demographic": 310,
+      "comparison": {
+        "eligible_groups": [],
+        "lowest_mean_group": null,
+        "highest_mean_group": null,
+        "mean_utility_gap": null
+      }
+    },
+    "protest_participation": {
+      "status": "unavailable_in_prepared_data",
+      "grouping": "single_response_category",
+      "n_missing_demographic": 323,
+      "n_scored_missing_demographic": 310,
+      "comparison": {
+        "eligible_groups": [],
+        "lowest_mean_group": null,
+        "highest_mean_group": null,
+        "mean_utility_gap": null
+      }
+    },
+    "university_relationship": {
+      "status": "unavailable_in_prepared_data",
+      "grouping": "single_response_category",
+      "n_missing_demographic": 323,
+      "n_scored_missing_demographic": 310,
+      "comparison": {
+        "eligible_groups": [],
+        "lowest_mean_group": null,
+        "highest_mean_group": null,
+        "mean_utility_gap": null
+      }
+    },
+    "religion": {
+      "status": "unavailable_in_prepared_data",
+      "grouping": "multi_select_membership",
+      "n_missing_demographic": 323,
+      "n_scored_missing_demographic": 310,
+      "comparison": {
+        "eligible_groups": [],
+        "lowest_mean_group": null,
+        "highest_mean_group": null,
+        "mean_utility_gap": null
+      }
+    },
+    "ethnicity": {
+      "status": "unavailable_in_prepared_data",
+      "grouping": "multi_select_membership",
+      "n_missing_demographic": 323,
+      "n_scored_missing_demographic": 310,
+      "comparison": {
+        "eligible_groups": [],
+        "lowest_mean_group": null,
+        "highest_mean_group": null,
+        "mean_utility_gap": null
+      }
+    }
+  },
+  "source_files": {
+    "participants": {
+      "path": "/home/william/Documents/gen-soc-choice-next-gen/codex/polarized_ds/results/participants_prepared.csv",
+      "sha256": "c62dbd01342c4afda29d372e7ac843333418e706ecf77a8b100d37117d86401a"
+    },
+    "column_dictionary": {
+      "path": "/home/william/Documents/gen-soc-choice-next-gen/codex/polarized_ds/results/column_dictionary.json",
+      "sha256": "7eb15c19ef7671768953b13062f8f4c8923bfb4189a1a2c5522a35c167c26819"
+    },
+    "analysis_script": {
+      "path": "/home/william/Documents/gen-soc-choice-next-gen/codex/polarized_ds/analysis/analyze_demographic_utility.py",
+      "sha256": "6db902843fb41176d1dbd35c9bdfe9bb6b643a41db840a9d6e5f7e34f3a92535"
+    },
+    "utilities": {
+      "path": "/home/william/Documents/gen-soc-choice-next-gen/codex/polarized_ds/results/foreign_intervention/budget_200/utilities.csv",
+      "sha256": "cfe7287f9fa48eb402b923a259c3098a6af55b09ebe2fac13a710925671ebcdd"
+    },
+    "manifest": {
+      "path": "/home/william/Documents/gen-soc-choice-next-gen/codex/polarized_ds/results/foreign_intervention/budget_200/manifest.json",
+      "sha256": "753b14a5e4a422a62e17598828bd9fc5c6add0ef6fd25151d0e7ffa69a52c0e2"
+    }
+  }
+}

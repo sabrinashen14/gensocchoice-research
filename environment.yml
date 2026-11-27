@@ -1,0 +1,17 @@
+name: gss
+channels:
+  - defaults
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+      - -e .
+      - inflect==7.5.0
+      - matplotlib==3.10.1
+      - numpy==2.2.4
+      - openai==1.74.0
+      - pandas==2.2.3
+      - pydantic==2.11.3
+      - scikit-learn==1.6.1
+      - scipy==1.15.2
+      - tenacity==9.1.2

@@ -1,0 +1,25 @@
+{
+  "personal_id": "Original Remesh Participant Id; join using (personal_id, issue).",
+  "utility_budget_N": "Expected 1--6 agreement rating at the capacity-matched summary statement. With specificity_coeff>0: agreement - coeff * (6-specificity)/5.",
+  "missing_utility": "No open-ended response; these participants remain in the wide export with an exclusion reason.",
+  "demographics": [
+    "gender",
+    "age_range",
+    "political_affiliation",
+    "political_viewpoint",
+    "education",
+    "residential_area",
+    "household_income",
+    "protest_participation",
+    "university_relationship",
+    "religion",
+    "ethnicity"
+  ],
+  "demographic_missingness": "Blank means unavailable in that issue or missing in the export; no demographic attributes are inferred.",
+  "raw_columns": "raw:: columns preserve every original participant-export field, including repeated fields with __N suffixes.",
+  "age_range": "Original categories retained; bins differ across issues.",
+  "political_viewpoint": "Ideology from Right to assemble; distinct from party affiliation.",
+  "religion_and_ethnicity": "Pipe-separated multi-select values and separate 0/1 indicators; blank indicators mean the question was not asked in that issue.",
+  "unit": "Each person contributes one opinion profile, irrespective of number of responses.",
+  "method": "Iterative PROSE proportional-support selection, a zero-shot seed pool, TF-IDF neighborhood targeted generation, a bounded oracle, then maximum-utility matching with ceil(word_share * N) capacities. No ideal-oracle representation guarantee is claimed."
+}

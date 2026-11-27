@@ -1,0 +1,319 @@
+2026-10-19 12:53:09,329 Prepared 956 person/issue rows; 927 with opinion text
+2026-10-19 12:53:09,329 Campus protests: 315 participants; 310 modeled
+2026-10-19 12:53:09,329 Foreign intervention: 323 participants; 310 modeled
+2026-10-19 12:53:09,329 Right to assemble: 318 participants; 307 modeled
+2026-10-19 12:55:02,668 Prepared 956 person/issue rows; 927 with opinion text
+2026-10-19 12:55:02,668 Campus protests: 315 participants; 310 modeled
+2026-10-19 12:55:02,668 Foreign intervention: 323 participants; 310 modeled
+2026-10-19 12:55:02,668 Right to assemble: 318 participants; 307 modeled
+2026-10-19 12:55:02,710 Starting campus_protests / budget 50 (310 participants)
+2026-10-19 12:55:37,705 Ratings 925/3100 (30.0s)
+2026-10-19 12:56:07,729 Ratings 1888/3100 (60.0s)
+2026-10-19 12:56:37,784 Ratings 2878/3100 (90.1s)
+2026-10-19 12:56:44,876 Ratings 3100/3100 (97.2s)
+2026-10-19 12:56:44,901 PROSE accepted 5 words at 5.5; 5/50 words, 279 uncovered
+2026-10-19 12:56:44,901 PROSE accepted 5 words at 5.5; 10/50 words, 248 uncovered
+2026-10-19 12:56:44,902 PROSE accepted 5 words at 5.5; 15/50 words, 217 uncovered
+2026-10-19 12:56:44,902 PROSE accepted 5 words at 5.5; 20/50 words, 186 uncovered
+2026-10-19 12:56:44,902 PROSE accepted 5 words at 5.5; 25/50 words, 155 uncovered
+2026-10-19 12:56:44,902 PROSE accepted 5 words at 5.5; 30/50 words, 124 uncovered
+2026-10-19 12:56:44,903 PROSE accepted 4 words at 5.5; 34/50 words, 99 uncovered
+2026-10-19 12:56:55,504 Ratings 310/310 (10.1s)
+2026-10-19 12:57:09,504 Ratings 310/310 (11.7s)
+2026-10-19 12:57:09,506 PROSE accepted 6 words at 5.0; 40/50 words, 61 uncovered
+2026-10-19 12:57:21,464 Ratings 310/310 (11.6s)
+2026-10-19 12:57:21,466 PROSE accepted 4 words at 2.0; 44/50 words, 36 uncovered
+2026-10-19 12:57:21,466 PROSE accepted 4 words at 2.0; 48/50 words, 11 uncovered
+2026-10-19 12:57:21,717 Ratings 3100/3100 (0.2s)
+2026-10-19 12:57:21,746 Completed campus_protests / 50: 48 words, mean utility 5.9119 (139.0s)
+2026-10-19 12:57:21,749 Starting campus_protests / budget 100 (310 participants)
+2026-10-19 12:57:55,400 Ratings 1002/1550 (30.0s)
+2026-10-19 12:58:11,839 Ratings 1550/1550 (46.5s)
+2026-10-19 12:58:11,859 PROSE accepted 20 words at 5.5; 20/100 words, 248 uncovered
+2026-10-19 12:58:11,859 PROSE accepted 19 words at 5.5; 39/100 words, 189 uncovered
+2026-10-19 12:58:24,059 Ratings 310/310 (10.9s)
+2026-10-19 12:58:33,796 Ratings 310/310 (9.1s)
+2026-10-19 12:58:43,174 Ratings 310/310 (9.1s)
+2026-10-19 12:58:43,176 PROSE accepted 11 words at 5.5; 50/100 words, 154 uncovered
+2026-10-19 12:58:54,651 Ratings 310/310 (10.8s)
+2026-10-19 12:59:04,313 Ratings 310/310 (9.3s)
+2026-10-19 12:59:04,315 PROSE accepted 10 words at 5.5; 60/100 words, 123 uncovered
+2026-10-19 12:59:15,629 Ratings 310/310 (10.7s)
+2026-10-19 12:59:15,631 PROSE accepted 20 words at 5.0; 80/100 words, 61 uncovered
+2026-10-19 12:59:15,631 PROSE accepted 12 words at 2.0; 92/100 words, 23 uncovered
+2026-10-19 12:59:15,789 Ratings 1860/1860 (0.2s)
+2026-10-19 12:59:15,809 Completed campus_protests / 100: 92 words, mean utility 5.6672 (114.1s)
+2026-10-19 12:59:15,812 Starting campus_protests / budget 150 (310 participants)
+2026-10-19 12:59:49,808 Ratings 979/3100 (30.0s)
+2026-10-19 13:00:19,851 Ratings 1975/3100 (60.1s)
+2026-10-19 13:00:49,907 Ratings 2966/3100 (90.1s)
+2026-10-19 13:00:53,729 Ratings 3100/3100 (93.9s)
+2026-10-19 13:00:53,752 PROSE accepted 15 words at 5.5; 15/150 words, 279 uncovered
+2026-10-19 13:00:53,752 PROSE accepted 13 words at 5.5; 28/150 words, 252 uncovered
+2026-10-19 13:00:53,752 PROSE accepted 12 words at 5.5; 40/150 words, 227 uncovered
+2026-10-19 13:00:53,753 PROSE accepted 15 words at 5.5; 55/150 words, 196 uncovered
+2026-10-19 13:00:53,753 PROSE accepted 13 words at 5.5; 68/150 words, 169 uncovered
+2026-10-19 13:01:05,013 Ratings 310/310 (9.7s)
+2026-10-19 13:01:15,676 Rating retry 1/5 (agreement_v1): Non-numeric rating: '<|start|>assistant<|channel|>final'
+2026-10-19 13:01:16,632 Ratings 310/310 (11.0s)
+2026-10-19 13:01:28,000 Ratings 310/310 (10.8s)
+2026-10-19 13:01:28,003 PROSE accepted 17 words at 5.5; 85/150 words, 133 uncovered
+2026-10-19 13:01:40,497 Ratings 310/310 (11.8s)
+2026-10-19 13:01:51,226 Ratings 310/310 (10.1s)
+2026-10-19 13:01:51,228 PROSE accepted 18 words at 5.0; 103/150 words, 95 uncovered
+2026-10-19 13:01:51,228 PROSE accepted 12 words at 5.0; 115/150 words, 70 uncovered
+2026-10-19 13:02:04,227 Ratings 310/310 (12.2s)
+2026-10-19 13:02:04,230 PROSE accepted 14 words at 3.0; 129/150 words, 41 uncovered
+2026-10-19 13:02:04,230 PROSE accepted 14 words at 2.0; 143/150 words, 12 uncovered
+2026-10-19 13:02:04,551 Ratings 3100/3100 (0.3s)
+2026-10-19 13:02:04,582 Completed campus_protests / 150: 143 words, mean utility 5.8924 (168.8s)
+2026-10-19 13:02:04,585 Starting campus_protests / budget 200 (310 participants)
+2026-10-19 13:02:38,936 Ratings 976/3100 (30.0s)
+2026-10-19 13:03:08,938 Ratings 1967/3100 (60.0s)
+2026-10-19 13:03:38,972 Ratings 2958/3100 (90.1s)
+2026-10-19 13:03:43,459 Ratings 3100/3100 (94.5s)
+2026-10-19 13:03:43,481 PROSE accepted 20 words at 5.5; 20/200 words, 279 uncovered
+2026-10-19 13:03:43,481 PROSE accepted 21 words at 5.5; 41/200 words, 246 uncovered
+2026-10-19 13:03:43,481 PROSE accepted 22 words at 5.5; 63/200 words, 211 uncovered
+2026-10-19 13:03:43,482 PROSE accepted 18 words at 5.5; 81/200 words, 183 uncovered
+2026-10-19 13:03:53,473 Ratings 310/310 (8.4s)
+2026-10-19 13:04:15,320 Rating retry 1/5 (agreement_v1): RetryError[<Future at 0x73bc2756dac0 state=finished raised RuntimeError>]
+2026-10-19 13:04:30,679 Rating retry 2/5 (agreement_v1): RetryError[<Future at 0x73bc1c5cc110 state=finished raised RuntimeError>]
+2026-10-19 13:04:46,809 Rating retry 3/5 (agreement_v1): RetryError[<Future at 0x73bc1c46a660 state=finished raised RuntimeError>]
+2026-10-19 13:05:00,691 Rating retry 4/5 (agreement_v1): RetryError[<Future at 0x73bc1c2a2f60 state=finished raised RuntimeError>]
+2026-10-19 13:05:03,590 Ratings 310/310 (69.4s)
+2026-10-19 13:05:15,799 Ratings 310/310 (11.8s)
+2026-10-19 13:05:15,801 PROSE accepted 18 words at 5.0; 99/200 words, 155 uncovered
+2026-10-19 13:05:15,801 PROSE accepted 20 words at 5.0; 119/200 words, 124 uncovered
+2026-10-19 13:05:15,801 PROSE accepted 19 words at 5.0; 138/200 words, 94 uncovered
+2026-10-19 13:05:25,974 Ratings 310/310 (9.4s)
+2026-10-19 13:05:36,269 Ratings 310/310 (9.9s)
+2026-10-19 13:05:36,271 PROSE accepted 25 words at 4.0; 163/200 words, 55 uncovered
+2026-10-19 13:05:45,068 Ratings 310/310 (8.3s)
+2026-10-19 13:05:45,070 PROSE accepted 21 words at 3.0; 184/200 words, 22 uncovered
+2026-10-19 13:05:45,305 Ratings 2790/2790 (0.2s)
+2026-10-19 13:05:45,333 Completed campus_protests / 200: 184 words, mean utility 5.8243 (220.7s)
+2026-10-19 13:05:45,338 Starting campus_protests / budget 300 (310 participants)
+2026-10-19 13:06:19,817 Ratings 929/3720 (30.0s)
+2026-10-19 13:06:49,866 Ratings 1925/3720 (60.1s)
+2026-10-19 13:07:19,929 Ratings 2868/3720 (90.1s)
+2026-10-19 13:07:45,829 Ratings 3720/3720 (116.0s)
+2026-10-19 13:07:45,853 PROSE accepted 17 words at 5.5; 17/300 words, 292 uncovered
+2026-10-19 13:07:45,854 PROSE accepted 19 words at 5.5; 36/300 words, 272 uncovered
+2026-10-19 13:07:45,854 PROSE accepted 18 words at 5.5; 54/300 words, 253 uncovered
+2026-10-19 13:07:45,854 PROSE accepted 16 words at 5.5; 70/300 words, 236 uncovered
+2026-10-19 13:07:45,855 PROSE accepted 17 words at 5.5; 87/300 words, 218 uncovered
+2026-10-19 13:07:45,855 PROSE accepted 19 words at 5.5; 106/300 words, 198 uncovered
+2026-10-19 13:07:56,632 Ratings 310/310 (9.2s)
+2026-10-19 13:08:05,362 Ratings 310/310 (7.9s)
+2026-10-19 13:08:14,474 Ratings 310/310 (8.7s)
+2026-10-19 13:08:14,476 PROSE accepted 35 words at 5.5; 141/300 words, 161 uncovered
+2026-10-19 13:08:25,292 Ratings 310/310 (9.0s)
+2026-10-19 13:08:35,406 Ratings 310/310 (9.3s)
+2026-10-19 13:08:48,769 Ratings 310/310 (12.9s)
+2026-10-19 13:08:48,772 PROSE accepted 49 words at 5.0; 190/300 words, 110 uncovered
+2026-10-19 13:08:48,772 PROSE accepted 22 words at 5.0; 212/300 words, 87 uncovered
+2026-10-19 13:08:48,772 PROSE accepted 15 words at 4.0; 227/300 words, 71 uncovered
+2026-10-19 13:08:48,773 PROSE accepted 21 words at 3.0; 248/300 words, 49 uncovered
+2026-10-19 13:08:48,773 PROSE accepted 17 words at 2.0; 265/300 words, 31 uncovered
+2026-10-19 13:08:48,773 PROSE accepted 16 words at 1.0; 281/300 words, 14 uncovered
+2026-10-19 13:08:49,153 Ratings 4030/4030 (0.4s)
+2026-10-19 13:08:49,190 Completed campus_protests / 300: 281 words, mean utility 5.6098 (183.8s)
+2026-10-19 13:08:49,194 Starting foreign_intervention / budget 50 (310 participants)
+2026-10-19 13:09:24,504 Ratings 1088/1550 (30.0s)
+2026-10-19 13:09:36,943 Ratings 1550/1550 (42.4s)
+2026-10-19 13:09:36,962 PROSE accepted 10 words at 5.5; 10/50 words, 248 uncovered
+2026-10-19 13:09:36,963 PROSE accepted 10 words at 5.5; 20/50 words, 186 uncovered
+2026-10-19 13:09:44,783 Ratings 310/310 (6.7s)
+2026-10-19 13:09:53,093 Ratings 310/310 (7.6s)
+2026-10-19 13:10:00,606 Ratings 310/310 (7.2s)
+2026-10-19 13:10:00,609 PROSE accepted 6 words at 5.5; 26/50 words, 148 uncovered
+2026-10-19 13:10:09,291 Ratings 310/310 (8.2s)
+2026-10-19 13:10:09,603 PROSE accepted 10 words at 5.0; 36/50 words, 86 uncovered
+2026-10-19 13:10:18,381 Ratings 310/310 (8.2s)
+2026-10-19 13:10:18,383 PROSE accepted 10 words at 2.0; 46/50 words, 24 uncovered
+2026-10-19 13:10:18,519 Ratings 1550/1550 (0.1s)
+2026-10-19 13:10:18,537 Completed foreign_intervention / 50: 46 words, mean utility 5.5863 (89.3s)
+2026-10-19 13:10:18,540 Starting foreign_intervention / budget 100 (310 participants)
+2026-10-19 13:11:02,644 Ratings 1010/2480 (30.1s)
+2026-10-19 13:11:32,646 Ratings 2046/2480 (60.1s)
+2026-10-19 13:11:45,135 Ratings 2480/2480 (72.6s)
+2026-10-19 13:11:45,156 PROSE accepted 13 words at 5.5; 13/100 words, 269 uncovered
+2026-10-19 13:11:45,157 PROSE accepted 8 words at 5.5; 21/100 words, 244 uncovered
+2026-10-19 13:11:45,157 PROSE accepted 12 words at 5.5; 33/100 words, 206 uncovered
+2026-10-19 13:11:45,157 PROSE accepted 10 words at 5.5; 43/100 words, 175 uncovered
+2026-10-19 13:11:53,793 Ratings 310/310 (7.3s)
+2026-10-19 13:12:02,012 Ratings 310/310 (7.6s)
+2026-10-19 13:12:09,954 Ratings 310/310 (7.4s)
+2026-10-19 13:12:09,956 PROSE accepted 12 words at 5.5; 55/100 words, 137 uncovered
+2026-10-19 13:12:18,400 Ratings 310/310 (7.4s)
+2026-10-19 13:12:27,102 Ratings 310/310 (8.0s)
+2026-10-19 13:12:27,104 PROSE accepted 9 words at 5.5; 64/100 words, 109 uncovered
+2026-10-19 13:12:34,152 Ratings 310/310 (6.4s)
+2026-10-19 13:12:34,154 PROSE accepted 12 words at 5.0; 76/100 words, 71 uncovered
+2026-10-19 13:12:34,154 PROSE accepted 15 words at 3.0; 91/100 words, 24 uncovered
+2026-10-19 13:12:34,359 Ratings 2480/2480 (0.2s)
+2026-10-19 13:12:34,384 Completed foreign_intervention / 100: 91 words, mean utility 5.8765 (135.8s)
+2026-10-19 13:12:34,388 Starting foreign_intervention / budget 150 (310 participants)
+2026-10-19 13:13:12,888 Ratings 970/3100 (30.1s)
+2026-10-19 13:13:42,988 Ratings 1966/3100 (60.2s)
+2026-10-19 13:14:13,166 Ratings 2926/3100 (90.3s)
+2026-10-19 13:14:18,315 Ratings 3100/3100 (95.5s)
+2026-10-19 13:14:18,341 PROSE accepted 15 words at 5.5; 15/150 words, 279 uncovered
+2026-10-19 13:14:18,341 PROSE accepted 15 words at 5.5; 30/150 words, 248 uncovered
+2026-10-19 13:14:18,342 PROSE accepted 14 words at 5.5; 44/150 words, 219 uncovered
+2026-10-19 13:14:18,342 PROSE accepted 14 words at 5.5; 58/150 words, 190 uncovered
+2026-10-19 13:14:18,342 PROSE accepted 16 words at 5.5; 74/150 words, 156 uncovered
+2026-10-19 13:14:27,606 Ratings 310/310 (7.0s)
+2026-10-19 13:14:35,234 Ratings 310/310 (7.0s)
+2026-10-19 13:14:47,571 Ratings 310/310 (11.5s)
+2026-10-19 13:14:47,573 PROSE accepted 15 words at 5.0; 89/150 words, 125 uncovered
+2026-10-19 13:14:47,573 PROSE accepted 33 words at 5.0; 122/150 words, 56 uncovered
+2026-10-19 13:14:57,817 Ratings 310/310 (9.9s)
+2026-10-19 13:14:57,820 PROSE accepted 18 words at 5.0; 140/150 words, 18 uncovered
+2026-10-19 13:14:58,043 Ratings 2480/2480 (0.2s)
+2026-10-19 13:14:58,078 Completed foreign_intervention / 150: 140 words, mean utility 5.8801 (143.7s)
+2026-10-19 13:14:58,082 Starting foreign_intervention / budget 200 (310 participants)
+2026-10-19 13:15:42,484 Ratings 995/3100 (30.0s)
+2026-10-19 13:16:06,752 Rating retry 1/5 (agreement_v1): RetryError[<Future at 0x73bc1c6db0e0 state=finished raised RuntimeError>]
+2026-10-19 13:16:12,512 Ratings 1994/3100 (60.1s)
+2026-10-19 13:16:33,144 Rating retry 2/5 (agreement_v1): RetryError[<Future at 0x73bc1c28c9b0 state=finished raised RuntimeError>]
+2026-10-19 13:16:42,545 Ratings 3003/3100 (90.1s)
+2026-10-19 13:16:45,294 Ratings 3100/3100 (92.8s)
+2026-10-19 13:16:45,317 PROSE accepted 20 words at 5.5; 20/200 words, 279 uncovered
+2026-10-19 13:16:45,317 PROSE accepted 20 words at 5.5; 40/200 words, 248 uncovered
+2026-10-19 13:16:45,318 PROSE accepted 20 words at 5.5; 60/200 words, 217 uncovered
+2026-10-19 13:16:45,318 PROSE accepted 20 words at 5.5; 80/200 words, 186 uncovered
+2026-10-19 13:16:54,400 Ratings 310/310 (6.9s)
+2026-10-19 13:17:01,399 Ratings 310/310 (6.3s)
+2026-10-19 13:17:01,402 PROSE accepted 47 words at 5.5; 127/200 words, 113 uncovered
+2026-10-19 13:17:09,270 Ratings 310/310 (7.2s)
+2026-10-19 13:17:18,974 Ratings 310/310 (9.3s)
+2026-10-19 13:17:18,977 PROSE accepted 20 words at 5.0; 147/200 words, 82 uncovered
+2026-10-19 13:17:18,977 PROSE accepted 20 words at 5.0; 167/200 words, 51 uncovered
+2026-10-19 13:17:28,769 Ratings 310/310 (9.2s)
+2026-10-19 13:17:28,771 PROSE accepted 23 words at 3.0; 190/200 words, 15 uncovered
+2026-10-19 13:17:28,978 Ratings 2480/2480 (0.2s)
+2026-10-19 13:17:29,003 Completed foreign_intervention / 200: 190 words, mean utility 5.7282 (150.9s)
+2026-10-19 13:17:29,006 Starting foreign_intervention / budget 300 (310 participants)
+2026-10-19 13:18:03,254 Ratings 1011/3100 (30.0s)
+2026-10-19 13:18:33,274 Ratings 2076/3100 (60.0s)
+2026-10-19 13:19:03,003 Ratings 3100/3100 (89.8s)
+2026-10-19 13:19:03,026 PROSE accepted 27 words at 5.5; 27/300 words, 282 uncovered
+2026-10-19 13:19:03,026 PROSE accepted 19 words at 5.5; 46/300 words, 262 uncovered
+2026-10-19 13:19:03,026 PROSE accepted 23 words at 5.5; 69/300 words, 238 uncovered
+2026-10-19 13:19:12,216 Ratings 310/310 (6.7s)
+2026-10-19 13:19:19,523 Ratings 310/310 (6.2s)
+2026-10-19 13:19:19,526 PROSE accepted 54 words at 5.5; 123/300 words, 182 uncovered
+2026-10-19 13:19:30,397 Ratings 310/310 (7.4s)
+2026-10-19 13:19:39,348 Ratings 310/310 (8.1s)
+2026-10-19 13:19:47,462 Ratings 310/310 (7.2s)
+2026-10-19 13:19:47,465 PROSE accepted 34 words at 5.5; 157/300 words, 146 uncovered
+2026-10-19 13:19:54,769 Ratings 310/310 (6.5s)
+2026-10-19 13:19:54,772 PROSE accepted 22 words at 5.0; 179/300 words, 123 uncovered
+2026-10-19 13:19:54,772 PROSE accepted 24 words at 5.0; 203/300 words, 98 uncovered
+2026-10-19 13:19:54,772 PROSE accepted 24 words at 5.0; 227/300 words, 73 uncovered
+2026-10-19 13:19:54,772 PROSE accepted 23 words at 3.0; 250/300 words, 49 uncovered
+2026-10-19 13:19:54,772 PROSE accepted 22 words at 3.0; 272/300 words, 26 uncovered
+2026-10-19 13:19:54,773 PROSE accepted 25 words at 1.0; 297/300 words, 0 uncovered
+2026-10-19 13:19:55,116 Ratings 3410/3410 (0.3s)
+2026-10-19 13:19:55,155 Completed foreign_intervention / 300: 297 words, mean utility 5.6670 (146.1s)
+2026-10-19 13:19:55,159 Starting right_to_assemble / budget 50 (307 participants)
+2026-10-19 13:20:29,583 Ratings 936/1535 (30.0s)
+2026-10-19 13:20:48,580 Ratings 1535/1535 (49.0s)
+2026-10-19 13:20:48,599 PROSE accepted 10 words at 5.5; 10/50 words, 245 uncovered
+2026-10-19 13:20:48,600 PROSE accepted 10 words at 5.5; 20/50 words, 183 uncovered
+2026-10-19 13:20:57,749 Ratings 307/307 (7.8s)
+2026-10-19 13:21:05,148 Ratings 307/307 (6.9s)
+2026-10-19 13:21:05,150 PROSE accepted 12 words at 5.5; 32/50 words, 109 uncovered
+2026-10-19 13:21:15,331 Ratings 307/307 (9.7s)
+2026-10-19 13:21:15,333 PROSE accepted 10 words at 5.5; 42/50 words, 47 uncovered
+2026-10-19 13:21:23,410 Ratings 307/307 (7.6s)
+2026-10-19 13:21:23,412 PROSE accepted 6 words at 5.5; 48/50 words, 10 uncovered
+2026-10-19 13:21:23,582 Ratings 1535/1535 (0.2s)
+2026-10-19 13:21:23,600 Completed right_to_assemble / 50: 48 words, mean utility 5.9511 (88.4s)
+2026-10-19 13:21:23,603 Starting right_to_assemble / budget 100 (307 participants)
+2026-10-19 13:22:01,350 Ratings 956/1535 (30.0s)
+2026-10-19 13:22:19,418 Ratings 1535/1535 (48.1s)
+2026-10-19 13:22:19,436 PROSE accepted 19 words at 5.5; 19/100 words, 248 uncovered
+2026-10-19 13:22:19,436 PROSE accepted 18 words at 5.5; 37/100 words, 192 uncovered
+2026-10-19 13:22:19,436 PROSE accepted 19 words at 5.5; 56/100 words, 133 uncovered
+2026-10-19 13:22:29,154 Ratings 307/307 (7.9s)
+2026-10-19 13:22:29,157 PROSE accepted 25 words at 5.5; 81/100 words, 56 uncovered
+2026-10-19 13:22:37,464 Ratings 307/307 (7.3s)
+2026-10-19 13:22:37,466 PROSE accepted 12 words at 5.5; 93/100 words, 19 uncovered
+2026-10-19 13:22:37,601 Ratings 1535/1535 (0.1s)
+2026-10-19 13:22:37,621 Completed right_to_assemble / 100: 93 words, mean utility 5.9283 (74.0s)
+2026-10-19 13:22:37,624 Starting right_to_assemble / budget 150 (307 participants)
+2026-10-19 13:23:11,253 Ratings 1023/3684 (30.0s)
+2026-10-19 13:23:41,264 Ratings 2032/3684 (60.1s)
+2026-10-19 13:24:11,287 Ratings 3048/3684 (90.1s)
+2026-10-19 13:24:30,024 Ratings 3684/3684 (108.8s)
+2026-10-19 13:24:30,049 PROSE accepted 13 words at 5.5; 13/150 words, 280 uncovered
+2026-10-19 13:24:30,049 PROSE accepted 12 words at 5.5; 25/150 words, 255 uncovered
+2026-10-19 13:24:30,050 PROSE accepted 11 words at 5.5; 36/150 words, 232 uncovered
+2026-10-19 13:24:30,050 PROSE accepted 11 words at 5.5; 47/150 words, 209 uncovered
+2026-10-19 13:24:38,042 Ratings 307/307 (6.8s)
+2026-10-19 13:24:38,045 PROSE accepted 67 words at 5.5; 114/150 words, 71 uncovered
+2026-10-19 13:24:47,066 Ratings 307/307 (8.0s)
+2026-10-19 13:24:47,068 PROSE accepted 18 words at 5.5; 132/150 words, 34 uncovered
+2026-10-19 13:24:47,068 PROSE accepted 13 words at 2.0; 145/150 words, 7 uncovered
+2026-10-19 13:24:47,288 Ratings 2149/2149 (0.2s)
+2026-10-19 13:24:47,312 Completed right_to_assemble / 150: 145 words, mean utility 5.9375 (129.7s)
+2026-10-19 13:24:47,315 Starting right_to_assemble / budget 200 (307 participants)
+2026-10-19 13:25:24,416 Ratings 1061/4605 (30.0s)
+2026-10-19 13:25:54,553 Ratings 2126/4605 (60.2s)
+2026-10-19 13:26:24,566 Ratings 3155/4605 (90.2s)
+2026-10-19 13:26:36,601 Rating retry 1/5 (agreement_v1): RetryError[<Future at 0x73bbf85e6000 state=finished raised RuntimeError>]
+2026-10-19 13:26:54,578 Ratings 4182/4605 (120.2s)
+2026-10-19 13:27:06,266 Ratings 4605/4605 (131.9s)
+2026-10-19 13:27:06,293 PROSE accepted 10 words at 5.5; 10/200 words, 291 uncovered
+2026-10-19 13:27:06,293 PROSE accepted 10 words at 5.5; 20/200 words, 275 uncovered
+2026-10-19 13:27:06,294 PROSE accepted 10 words at 5.5; 30/200 words, 259 uncovered
+2026-10-19 13:27:06,294 PROSE accepted 9 words at 5.5; 39/200 words, 245 uncovered
+2026-10-19 13:27:06,294 PROSE accepted 11 words at 5.5; 50/200 words, 228 uncovered
+2026-10-19 13:27:06,295 PROSE accepted 10 words at 5.5; 60/200 words, 212 uncovered
+2026-10-19 13:27:06,295 PROSE accepted 8 words at 5.5; 68/200 words, 199 uncovered
+2026-10-19 13:27:14,344 Ratings 307/307 (6.8s)
+2026-10-19 13:27:14,347 PROSE accepted 83 words at 5.5; 151/200 words, 71 uncovered
+2026-10-19 13:27:22,931 Ratings 307/307 (8.2s)
+2026-10-19 13:27:22,933 PROSE accepted 23 words at 5.5; 174/200 words, 35 uncovered
+2026-10-19 13:27:22,934 PROSE accepted 9 words at 5.0; 183/200 words, 21 uncovered
+2026-10-19 13:27:22,934 PROSE accepted 10 words at 2.0; 193/200 words, 5 uncovered
+2026-10-19 13:27:23,260 Ratings 3377/3377 (0.3s)
+2026-10-19 13:27:23,295 Completed right_to_assemble / 200: 193 words, mean utility 5.9542 (156.0s)
+2026-10-19 13:27:23,298 Starting right_to_assemble / budget 300 (307 participants)
+2026-10-19 13:27:57,777 Ratings 1100/7368 (30.0s)
+2026-10-19 13:28:27,780 Ratings 2196/7368 (60.0s)
+2026-10-19 13:28:57,841 Ratings 3258/7368 (90.1s)
+2026-10-19 13:29:27,871 Ratings 4314/7368 (120.1s)
+2026-10-19 13:29:57,949 Ratings 5387/7368 (150.2s)
+2026-10-19 13:30:27,974 Ratings 6454/7368 (180.2s)
+2026-10-19 13:30:53,614 Ratings 7368/7368 (205.9s)
+2026-10-19 13:30:53,646 PROSE accepted 10 words at 5.5; 10/300 words, 296 uncovered
+2026-10-19 13:30:53,647 PROSE accepted 13 words at 5.5; 23/300 words, 282 uncovered
+2026-10-19 13:30:53,647 PROSE accepted 11 words at 5.5; 34/300 words, 270 uncovered
+2026-10-19 13:30:53,648 PROSE accepted 12 words at 5.5; 46/300 words, 257 uncovered
+2026-10-19 13:30:53,648 PROSE accepted 11 words at 5.5; 57/300 words, 245 uncovered
+2026-10-19 13:30:53,648 PROSE accepted 11 words at 5.5; 68/300 words, 233 uncovered
+2026-10-19 13:30:53,649 PROSE accepted 11 words at 5.5; 79/300 words, 221 uncovered
+2026-10-19 13:30:53,649 PROSE accepted 14 words at 5.5; 93/300 words, 206 uncovered
+2026-10-19 13:30:53,649 PROSE accepted 11 words at 5.5; 104/300 words, 194 uncovered
+2026-10-19 13:30:53,650 PROSE accepted 11 words at 5.5; 115/300 words, 182 uncovered
+2026-10-19 13:30:53,650 PROSE accepted 10 words at 5.5; 125/300 words, 171 uncovered
+2026-10-19 13:31:01,954 Ratings 307/307 (6.7s)
+2026-10-19 13:31:09,679 Ratings 307/307 (7.0s)
+2026-10-19 13:31:09,681 PROSE accepted 66 words at 5.5; 191/300 words, 103 uncovered
+2026-10-19 13:31:33,931 Rating retry 1/5 (agreement_v1): RetryError[<Future at 0x73bc252bd070 state=finished raised RuntimeError>]
+2026-10-19 13:31:43,004 Rating retry 2/5 (agreement_v1): RetryError[<Future at 0x73bc1c788590 state=finished raised RuntimeError>]
+2026-10-19 13:31:56,822 Rating retry 3/5 (agreement_v1): RetryError[<Future at 0x73bbf86cebd0 state=finished raised RuntimeError>]
+2026-10-19 13:31:57,844 Ratings 307/307 (47.4s)
+2026-10-19 13:32:07,711 Ratings 307/307 (9.0s)
+2026-10-19 13:32:07,713 PROSE accepted 33 words at 5.5; 224/300 words, 69 uncovered
+2026-10-19 13:32:15,472 Ratings 307/307 (6.8s)
+2026-10-19 13:32:15,474 PROSE accepted 37 words at 5.5; 261/300 words, 31 uncovered
+2026-10-19 13:32:15,474 PROSE accepted 10 words at 5.0; 271/300 words, 20 uncovered
+2026-10-19 13:32:15,474 PROSE accepted 12 words at 3.0; 283/300 words, 7 uncovered
+2026-10-19 13:32:15,908 Ratings 4912/4912 (0.4s)
+2026-10-19 13:32:15,951 Completed right_to_assemble / 300: 283 words, mean utility 5.9641 (292.6s)
+2026-10-19 13:32:16,177 All 15 cells complete. Final results: /home/william/Documents/gen-soc-choice-next-gen/codex/polarized_ds/results/final_results.csv

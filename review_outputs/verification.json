@@ -1,0 +1,143 @@
+{
+  "status": "passed",
+  "cells": 15,
+  "person_issue_rows": 956,
+  "scored_person_issue_rows": 927,
+  "long_rows": 4635,
+  "missing_opinion_rows": 29,
+  "verified_demographic_fields": [
+    "gender",
+    "age_range",
+    "political_affiliation",
+    "political_viewpoint",
+    "education",
+    "residential_area",
+    "household_income",
+    "protest_participation",
+    "university_relationship",
+    "religion",
+    "ethnicity"
+  ],
+  "cell_details": [
+    {
+      "issue": "campus_protests",
+      "budget": 50,
+      "people": 310,
+      "word_count": 48,
+      "statements": 10,
+      "pairwise_rows": 3100
+    },
+    {
+      "issue": "campus_protests",
+      "budget": 100,
+      "people": 310,
+      "word_count": 92,
+      "statements": 6,
+      "pairwise_rows": 1860
+    },
+    {
+      "issue": "campus_protests",
+      "budget": 150,
+      "people": 310,
+      "word_count": 143,
+      "statements": 10,
+      "pairwise_rows": 3100
+    },
+    {
+      "issue": "campus_protests",
+      "budget": 200,
+      "people": 310,
+      "word_count": 184,
+      "statements": 9,
+      "pairwise_rows": 2790
+    },
+    {
+      "issue": "campus_protests",
+      "budget": 300,
+      "people": 310,
+      "word_count": 281,
+      "statements": 13,
+      "pairwise_rows": 4030
+    },
+    {
+      "issue": "foreign_intervention",
+      "budget": 50,
+      "people": 310,
+      "word_count": 46,
+      "statements": 5,
+      "pairwise_rows": 1550
+    },
+    {
+      "issue": "foreign_intervention",
+      "budget": 100,
+      "people": 310,
+      "word_count": 91,
+      "statements": 8,
+      "pairwise_rows": 2480
+    },
+    {
+      "issue": "foreign_intervention",
+      "budget": 150,
+      "people": 310,
+      "word_count": 140,
+      "statements": 8,
+      "pairwise_rows": 2480
+    },
+    {
+      "issue": "foreign_intervention",
+      "budget": 200,
+      "people": 310,
+      "word_count": 190,
+      "statements": 8,
+      "pairwise_rows": 2480
+    },
+    {
+      "issue": "foreign_intervention",
+      "budget": 300,
+      "people": 310,
+      "word_count": 297,
+      "statements": 11,
+      "pairwise_rows": 3410
+    },
+    {
+      "issue": "right_to_assemble",
+      "budget": 50,
+      "people": 307,
+      "word_count": 48,
+      "statements": 5,
+      "pairwise_rows": 1535
+    },
+    {
+      "issue": "right_to_assemble",
+      "budget": 100,
+      "people": 307,
+      "word_count": 93,
+      "statements": 5,
+      "pairwise_rows": 1535
+    },
+    {
+      "issue": "right_to_assemble",
+      "budget": 150,
+      "people": 307,
+      "word_count": 145,
+      "statements": 7,
+      "pairwise_rows": 2149
+    },
+    {
+      "issue": "right_to_assemble",
+      "budget": 200,
+      "people": 307,
+      "word_count": 193,
+      "statements": 11,
+      "pairwise_rows": 3377
+    },
+    {
+      "issue": "right_to_assemble",
+      "budget": 300,
+      "people": 307,
+      "word_count": 283,
+      "statements": 16,
+      "pairwise_rows": 4912
+    }
+  ]
+}

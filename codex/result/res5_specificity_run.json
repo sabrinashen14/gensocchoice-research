@@ -1,0 +1,39 @@
+{
+  "source": "/home/william/Documents/DEBATE_LLM/codex/result/deep_result/res5.csv",
+  "summary": "/home/william/Documents/gen-soc-choice-next-gen/codex/result/res5_summary.txt",
+  "model": "openai/gpt-oss-20b",
+  "specificity_coeff": 1.0,
+  "specificity_prompt_scale": "LLM_SPECIFICITY_LEVELS_V1 (local correction for upstream FastAgent scale interpolation)",
+  "formula": "adjusted_utility = agreement - specificity_coeff * (6 - specificity) / 5",
+  "respondents": 43,
+  "statements": [
+    "Deficit spiked after Obama took office, driven by stimulus spending.",
+    "It exceeded a trillion dollars in 2009, far above 2008.",
+    "Tax cuts and new programs added costs, while revenue fell.",
+    "The deficit rose during the first two years, then fell.",
+    "After 2014, spending tightened and the deficit declined.",
+    "Data are mixed; interpretation remains uncertain."
+  ],
+  "statement_word_counts": [
+    10,
+    10,
+    10,
+    10,
+    8,
+    6
+  ],
+  "statement_capacities": [
+    8,
+    8,
+    8,
+    8,
+    7,
+    5
+  ],
+  "pairwise_comparisons": 258,
+  "local_model_queries": 516,
+  "assignment_changes": 7,
+  "mean_agreement_utility_same_run": 4.975917125399751,
+  "mean_specificity_adjusted_utility": 4.117184731137649,
+  "mean_utility_change": -0.8587323942621021
+}

@@ -1,0 +1,11 @@
+{
+  "tests_passed": 7,
+  "reference_checker_comparisons": 600,
+  "configurations": 400,
+  "distinct_ballot_profiles": 200,
+  "committees_checked": 1200,
+  "output_hashes": "passed",
+  "recomputed_axioms": "passed",
+  "axiom_implications": "passed",
+  "AV_total_utility_optimality": "passed"
+}

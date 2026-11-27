@@ -1,0 +1,245 @@
+{
+  "ballots": [
+    [
+      0,
+      1,
+      2
+    ],
+    [
+      0,
+      1,
+      2
+    ],
+    [
+      0,
+      1,
+      2
+    ],
+    [
+      0,
+      1,
+      2
+    ],
+    [
+      0,
+      1,
+      2
+    ],
+    [
+      0,
+      1,
+      2
+    ],
+    [
+      0,
+      1,
+      2
+    ],
+    [
+      0,
+      1,
+      2
+    ],
+    [
+      3,
+      4,
+      5
+    ],
+    [
+      3,
+      4,
+      5
+    ],
+    [
+      3,
+      4,
+      5
+    ],
+    [
+      3,
+      4,
+      5
+    ]
+  ],
+  "candidates": 6,
+  "seats": 3,
+  "results": {
+    "av": {
+      "committee": [
+        0,
+        1,
+        2
+      ],
+      "utilities": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        0,
+        0,
+        0,
+        0
+      ],
+      "total_utility": 24,
+      "mean_utility": 2.0,
+      "minimum_utility": 0,
+      "represented_fraction": 0.6666666666666666,
+      "axioms": {
+        "jr": {
+          "satisfied": false,
+          "witness": {
+            "ell": 1,
+            "voter_ids": [
+              8,
+              9,
+              10,
+              11
+            ],
+            "group_size": 4,
+            "required_group_size": 4,
+            "common_candidates": [
+              3
+            ],
+            "approved_winners_union": [],
+            "voter_utilities": [
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "pjr": {
+          "satisfied": false,
+          "witness": {
+            "ell": 1,
+            "voter_ids": [
+              8,
+              9,
+              10,
+              11
+            ],
+            "group_size": 4,
+            "required_group_size": 4,
+            "common_candidates": [
+              3
+            ],
+            "approved_winners_union": [],
+            "voter_utilities": [
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "ejr": {
+          "satisfied": false,
+          "witness": {
+            "ell": 1,
+            "voter_ids": [
+              8,
+              9,
+              10,
+              11
+            ],
+            "group_size": 4,
+            "required_group_size": 4,
+            "common_candidates": [
+              3
+            ],
+            "approved_winners_union": [],
+            "voter_utilities": [
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    },
+    "seq_pav": {
+      "committee": [
+        0,
+        1,
+        3
+      ],
+      "utilities": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "total_utility": 20,
+      "mean_utility": 1.6666666666666667,
+      "minimum_utility": 1,
+      "represented_fraction": 1.0,
+      "axioms": {
+        "jr": {
+          "satisfied": true,
+          "witness": null
+        },
+        "pjr": {
+          "satisfied": true,
+          "witness": null
+        },
+        "ejr": {
+          "satisfied": true,
+          "witness": null
+        }
+      }
+    },
+    "pav": {
+      "committee": [
+        0,
+        1,
+        3
+      ],
+      "utilities": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "total_utility": 20,
+      "mean_utility": 1.6666666666666667,
+      "minimum_utility": 1,
+      "represented_fraction": 1.0,
+      "axioms": {
+        "jr": {
+          "satisfied": true,
+          "witness": null
+        },
+        "pjr": {
+          "satisfied": true,
+          "witness": null
+        },
+        "ejr": {
+          "satisfied": true,
+          "witness": null
+        }
+      }
+    }
+  }
+}
