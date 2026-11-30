@@ -1,0 +1,15 @@
+test_real_dataset_and_demographic_availability (test_experiment.IngestionTests.test_real_dataset_and_demographic_availability) ... ok
+test_unique_repeated_headers (test_experiment.IngestionTests.test_unique_repeated_headers) ... ok
+test_bad_ratings_are_rejected (test_experiment.RatingTests.test_bad_ratings_are_rejected) ... ok
+test_expected_rating_uses_final_channel (test_experiment.RatingTests.test_expected_rating_uses_final_channel) ... ok
+test_slate_limit_and_format (test_experiment.RatingTests.test_slate_limit_and_format) ... ok
+test_final_join_uses_issue_and_preserves_missing_people (test_experiment.SelectionTests.test_final_join_uses_issue_and_preserves_missing_people) ... ok
+test_fractional_words_per_person (test_experiment.SelectionTests.test_fractional_words_per_person) ... ok
+test_matching_respects_capacity_and_maximizes_total (test_experiment.SelectionTests.test_matching_respects_capacity_and_maximizes_total) ... ok
+test_rejects_escape_and_ambiguous_paths (test_portable_validation.SourceRelocationTests.test_rejects_escape_and_ambiguous_paths) ... ok
+test_relocates_only_the_dataset_relative_path (test_portable_validation.SourceRelocationTests.test_relocates_only_the_dataset_relative_path) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.093s
+
+OK

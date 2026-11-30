@@ -1,0 +1,59 @@
+[
+  {
+    "command": [
+      "python",
+      "-m",
+      "unittest",
+      "multiwinner_sim.test_core",
+      "multiwinner_sim.test_extended",
+      "-v"
+    ],
+    "exit_code": 0,
+    "log": "suite_1.txt"
+  },
+  {
+    "command": [
+      "python",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests",
+      "-p",
+      "test_*.py",
+      "-v"
+    ],
+    "exit_code": 0,
+    "log": "suite_2.txt"
+  },
+  {
+    "command": [
+      "python",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "codex/polarized_ds",
+      "-p",
+      "test_*.py",
+      "-v"
+    ],
+    "exit_code": 0,
+    "log": "suite_3.txt"
+  },
+  {
+    "command": [
+      "python",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "codex/polarized_ds/analysis",
+      "-p",
+      "test_*.py",
+      "-v"
+    ],
+    "exit_code": 0,
+    "log": "suite_4.txt"
+  }
+]

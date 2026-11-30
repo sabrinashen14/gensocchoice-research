@@ -1,0 +1,28 @@
+{
+  "output_hashes_valid": true,
+  "source_hashes_valid": true,
+  "model_inference_performed": false,
+  "suites": [
+    {
+      "log": "suite_1.txt",
+      "tests": 22,
+      "passed": true
+    },
+    {
+      "log": "suite_2.txt",
+      "tests": 19,
+      "passed": true
+    },
+    {
+      "log": "suite_3.txt",
+      "tests": 10,
+      "passed": true
+    },
+    {
+      "log": "suite_4.txt",
+      "tests": 10,
+      "passed": true
+    }
+  ],
+  "total_tests_passed": 61
+}

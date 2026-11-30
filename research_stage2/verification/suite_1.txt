@@ -1,0 +1,27 @@
+test_checker_matches_all_coalitions_and_witnesses (multiwinner_sim.test_core.VotingTests.test_checker_matches_all_coalitions_and_witnesses) ... ok
+test_exact_pav_satisfies_ejr_on_random_profiles (multiwinner_sim.test_core.VotingTests.test_exact_pav_satisfies_ejr_on_random_profiles) ... ok
+test_fractional_quota_and_empty_ballots (multiwinner_sim.test_core.VotingTests.test_fractional_quota_and_empty_ballots) ... ok
+test_invalid_inputs_are_rejected (multiwinner_sim.test_core.VotingTests.test_invalid_inputs_are_rejected) ... ok
+test_jr_does_not_imply_pjr (multiwinner_sim.test_core.VotingTests.test_jr_does_not_imply_pjr) ... ok
+test_majority_minority_demonstration (multiwinner_sim.test_core.VotingTests.test_majority_minority_demonstration) ... ok
+test_pjr_does_not_imply_ejr (multiwinner_sim.test_core.VotingTests.test_pjr_does_not_imply_ejr) ... ok
+test_assignment_audit_certificates_and_witnesses (multiwinner_sim.test_extended.ExtendedTests.test_assignment_audit_certificates_and_witnesses) ... ok
+test_bjr_matches_assignment_coalition_oracle (multiwinner_sim.test_extended.ExtendedTests.test_bjr_matches_assignment_coalition_oracle) ... ok
+test_bjr_set_variant_excludes_selected (multiwinner_sim.test_extended.ExtendedTests.test_bjr_set_variant_excludes_selected) ... ok
+test_budget_cardinal_and_validation (multiwinner_sim.test_extended.ExtendedTests.test_budget_cardinal_and_validation) ... ok
+test_budget_specializes_to_approval (multiwinner_sim.test_extended.ExtendedTests.test_budget_specializes_to_approval) ... ok
+test_cost_balance_approximation_and_validation (multiwinner_sim.test_extended.ExtendedTests.test_cost_balance_approximation_and_validation) ... ok
+test_diverse_algorithm_paper_example (multiwinner_sim.test_extended.ExtendedTests.test_diverse_algorithm_paper_example) ... ok
+test_diverse_literal_local_swap (multiwinner_sim.test_extended.ExtendedTests.test_diverse_literal_local_swap) ... ok
+test_fjr_does_not_imply_ejr_plus (multiwinner_sim.test_extended.ExtendedTests.test_fjr_does_not_imply_ejr_plus) ... ok
+test_implications_and_pav_gjcr_guarantees (multiwinner_sim.test_extended.ExtendedTests.test_implications_and_pav_gjcr_guarantees) ... ok
+test_literal_2026_distinct_from_original (multiwinner_sim.test_extended.ExtendedTests.test_literal_2026_distinct_from_original) ... ok
+test_pav_fails_fpjr_paper_example (multiwinner_sim.test_extended.ExtendedTests.test_pav_fails_fpjr_paper_example) ... ok
+test_rank_pjr_plus (multiwinner_sim.test_extended.ExtendedTests.test_rank_pjr_plus) ... ok
+test_runner_reproducibility_hashes_and_overwrite_protection (multiwinner_sim.test_extended.ExtendedTests.test_runner_reproducibility_hashes_and_overwrite_protection) ... ok
+test_seven_axioms_match_coalition_oracle (multiwinner_sim.test_extended.ExtendedTests.test_seven_axioms_match_coalition_oracle) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.771s
+
+OK

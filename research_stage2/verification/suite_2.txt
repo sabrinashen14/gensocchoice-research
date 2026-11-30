@@ -1,0 +1,30 @@
+Topics: 6
+Budgets: [20, 30]
+Respondent-budget rows: 480
+Globally corrected per-topic/budget minority signals: 12
+Cross-topic budget-specific minority signals: 2
+Report: /tmp/tmp6kgioehu/result/budget/analysis/minority_bias_report.md
+test_agreement_scoring_retries_outer_retryerror (test_budget_pipeline.BudgetPipelineTests.test_agreement_scoring_retries_outer_retryerror) ... ok
+test_analysis_rejects_specificity_bound_to_an_old_baseline (test_budget_pipeline.BudgetPipelineTests.test_analysis_rejects_specificity_bound_to_an_old_baseline) ... ok
+test_budget_manifest_detects_tampering (test_budget_pipeline.BudgetPipelineTests.test_budget_manifest_detects_tampering) ... ok
+test_capacity_matching_outputs_one_utility_per_respondent (test_budget_pipeline.BudgetPipelineTests.test_capacity_matching_outputs_one_utility_per_respondent) ... ok
+test_incremental_specificity_loss_is_detected (test_budget_pipeline.BudgetPipelineTests.test_incremental_specificity_loss_is_detected) ... ok
+test_pooled_rif_outcome_is_finite (test_budget_pipeline.BudgetPipelineTests.test_pooled_rif_outcome_is_finite) ... ok
+test_quantile_contrast_hash_keeps_budget_scope (test_budget_pipeline.BudgetPipelineTests.test_quantile_contrast_hash_keeps_budget_scope) ... ok
+test_small_budget_compression_prompt_scales_target (test_budget_pipeline.BudgetPipelineTests.test_small_budget_compression_prompt_scales_target) ... ok
+test_specificity_penalty_rematches_and_decomposes_utility (test_budget_pipeline.BudgetPipelineTests.test_specificity_penalty_rematches_and_decomposes_utility) ... ok
+test_specificity_roots_must_be_disjoint_before_writes (test_budget_pipeline.BudgetPipelineTests.test_specificity_roots_must_be_disjoint_before_writes) ... ok
+test_specificity_scoring_retries_without_querying_agreement (test_budget_pipeline.BudgetPipelineTests.test_specificity_scoring_retries_without_querying_agreement) ... ok
+test_specificity_topic_config_round_trips_to_cell_config (test_budget_pipeline.BudgetPipelineTests.test_specificity_topic_config_round_trips_to_cell_config) ... ok
+test_specificity_uses_extended_completion_only_after_seed_fallbacks (test_budget_pipeline.BudgetPipelineTests.test_specificity_uses_extended_completion_only_after_seed_fallbacks) ... ok
+test_specificity_uses_recorded_seed_fallback_after_standard_attempts (test_budget_pipeline.BudgetPipelineTests.test_specificity_uses_recorded_seed_fallback_after_standard_attempts) ... ok
+test_synthetic_filesystem_analysis_end_to_end (test_budget_pipeline.BudgetPipelineTests.test_synthetic_filesystem_analysis_end_to_end) ... ok
+test_synthetic_negative_minority_bias_is_detected (test_budget_pipeline.BudgetPipelineTests.test_synthetic_negative_minority_bias_is_detected) ... ok
+test_external_endpoint_is_rejected_before_request (test_local_vllm_compat.LocalVLLMCompatibilityTests.test_external_endpoint_is_rejected_before_request) ... ok
+test_gpt_oss_final_channel_without_return_token_is_supported (test_local_vllm_compat.LocalVLLMCompatibilityTests.test_gpt_oss_final_channel_without_return_token_is_supported) ... ok
+test_gpt_oss_logprobs_are_limited_to_final_channel (test_local_vllm_compat.LocalVLLMCompatibilityTests.test_gpt_oss_logprobs_are_limited_to_final_channel) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.282s
+
+OK

@@ -1,0 +1,219 @@
+{
+  "pav_fpjr": {
+    "source": "FPJR Example 3.4; zero-based IDs",
+    "ballots": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        0,
+        1,
+        2,
+        4
+      ],
+      [
+        0,
+        1,
+        2,
+        5
+      ],
+      [
+        6,
+        7,
+        8
+      ],
+      [
+        9,
+        10,
+        11
+      ],
+      [
+        12,
+        13,
+        14
+      ]
+    ],
+    "committee": [
+      0,
+      1,
+      2,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "axioms": {
+      "jr": {
+        "satisfied": true,
+        "witness": null
+      },
+      "pjr": {
+        "satisfied": true,
+        "witness": null
+      },
+      "ejr": {
+        "satisfied": true,
+        "witness": null
+      },
+      "pjr_plus": {
+        "satisfied": true,
+        "witness": null
+      },
+      "ejr_plus": {
+        "satisfied": true,
+        "witness": null
+      },
+      "fjr": {
+        "satisfied": false,
+        "witness": {
+          "ell": 4,
+          "voter_ids": [
+            0,
+            1,
+            2
+          ],
+          "witness_candidates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "required_group_size": 3,
+          "approved_winners_union": [
+            0,
+            1,
+            2
+          ],
+          "individual_utilities": [
+            3,
+            3,
+            3
+          ]
+        }
+      },
+      "fpjr": {
+        "satisfied": false,
+        "witness": {
+          "ell": 4,
+          "voter_ids": [
+            0,
+            1,
+            2
+          ],
+          "witness_candidates": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "required_group_size": 3,
+          "approved_winners_union": [
+            0,
+            1,
+            2
+          ],
+          "individual_utilities": [
+            3,
+            3,
+            3
+          ]
+        }
+      }
+    }
+  },
+  "definition_mismatch": {
+    "utilities": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "k": 2,
+    "original_bjr_set": {
+      "satisfied": true,
+      "assignment": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "states": 5,
+      "reason": null,
+      "scope": "exact over supplied finite universe",
+      "definition": "bjr_set",
+      "assigned_mean_utility": 1.0
+    },
+    "literal_2026_each_slate": [
+      {
+        "committee": [
+          0,
+          1
+        ],
+        "result": {
+          "satisfied": false,
+          "assignment": null,
+          "states": 3,
+          "reason": "Exhausted balanced assignments",
+          "scope": "exact over supplied finite universe",
+          "definition": "literal_2026"
+        }
+      },
+      {
+        "committee": [
+          0,
+          2
+        ],
+        "result": {
+          "satisfied": false,
+          "assignment": null,
+          "states": 3,
+          "reason": "Exhausted balanced assignments",
+          "scope": "exact over supplied finite universe",
+          "definition": "literal_2026"
+        }
+      },
+      {
+        "committee": [
+          1,
+          2
+        ],
+        "result": {
+          "satisfied": false,
+          "assignment": null,
+          "states": 3,
+          "reason": "Exhausted balanced assignments",
+          "scope": "exact over supplied finite universe",
+          "definition": "literal_2026"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "repetitions": 20,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "elapsed_seconds": 4.7685886619999565,
+  "rules": [
+    "random",
+    "av",
+    "seq_pav",
+    "pav",
+    "gjcr",
+    "greedy_bjr",
+    "diverse_bjr"
+  ],
+  "axioms": [
+    "jr",
+    "pjr",
+    "ejr",
+    "pjr_plus",
+    "ejr_plus",
+    "fjr",
+    "fpjr"
+  ],
+  "approval": {
+    "n": 24,
+    "m": 8,
+    "k": [
+      3,
+      4
+    ],
+    "families": [
+      "independent",
+      "party_list",
+      "noisy_blocs",
+      "spatial"
+    ]
+  },
+  "frontiers": {
+    "n": 12,
+    "m": 8,
+    "k": 3,
+    "all_committees": true
+  },
+  "opinions": {
+    "n": 6,
+    "m": 5,
+    "k": [
+      2,
+      3
+    ],
+    "epsilon": 0.3,
+    "distance": "normalized Hamming",
+    "deviations": "finite complete synthetic universe; set-version for Fish BJR"
+  },
+  "budgeting": {
+    "n": 6,
+    "m": 5,
+    "B": 4,
+    "utilities": "integer 0..5",
+    "costs": "integer 1..3",
+    "b": 1,
+    "d": 2,
+    "no_llm_inference": true
+  },
+  "source_sha256": {
+    "__init__.py": "632c8497a029fbbf52c77314eac511287c4d06b4e8cce8240f6409f1e5c698d3",
+    "advanced.py": "bb6f1c38483f27c83f179f9799fb96c21d806382e29acb0f35bbbb3e25b44ca9",
+    "audit_opinions.py": "cf641c410e3f6444cc6351528c46e90570571a853366b9480aeb40437adb1f92",
+    "budgeting.py": "26e4366d65e48ffd878bd3371e3c163f046a1a536f9ba38612d02b48bf8147e4",
+    "core.py": "b69a46e58ad7172ff780aafd0c9a04e994157588fd7f4fcf0f0608fc58e44c9c",
+    "opinions.py": "67ea63d9c3caed808525b11394be389abf1beb3ed3eb464fb8e079e7c28e3fd3",
+    "run.py": "30431e3040df9986671fed9164c96df5f0acb67202950d8488ea484f13c2d350",
+    "run_extended.py": "3e2dd507354ed618700084a5bb52ac1df642390b2df3db51b3d52840b9c04b0a",
+    "test_core.py": "fa9b6343c1e39b82f973caa4cf220ea246302be866b95f13cdd8053a6e165464",
+    "test_extended.py": "5aa1b2ecee5e5a617fdb884face9f941f02176404ed672557677c9d2d80654b9"
+  },
+  "output_sha256": {
+    "approval_elections.json": "80b5fba1b8a5c21109abd35a4e10f5407e947db6fa17c71b962fbb88a20172b5",
+    "approval_summary.csv": "b02a1b73445a6c7fe5138010891808b36e1bee38e653e8b6722dd4a64f0c970a",
+    "approval_trials.csv": "75c756799bc7aeb34e2a2795bc58caa4694312fbe1b3eb2ffb95718c106c1c16",
+    "budget_instances.json": "bcfae873096780d74f1bfc84720493ed3a4509caf8c5030bc4920c3ec5fd129d",
+    "budget_summary.csv": "6b0f01c87563a4077fa4dbc734ac9323a1a1ddb57b12642917f85afa488023e2",
+    "budget_trials.csv": "d9a4240e739da8c45902a0f463cdc50424e01fb3db84ac0b6783975e010f54ed",
+    "frontier_committees.json": "52df241f026303218a16bd40d50cd92a8d3f97fd6eaf3732c379ed427cf953a8",
+    "opinion_assignments.json": "053c05c71bc74fb5cd129ad57ce88b8d2d5a55ebc813374541ba59026ab03ead",
+    "opinion_summary.csv": "5bf60e0d712a222a6c3de8ade9d8ca9487fac7da498fdd222ab665f31fd42c83",
+    "opinion_trials.csv": "c98347652e4d1212ad3c73e3f79d946ec6f1d7f676813416f8ac12b8a70cfb7e",
+    "welfare_frontiers.csv": "7f6ef5575e4d5f85a2ee97fe39b803c6524e57a5933c4fe11ebd89793ee82c14",
+    "welfare_summary.csv": "8e651c217b46bdf7dae8d2256cf1fdea03a5809f174013367e9e478329cbd78e"
+  }
+}

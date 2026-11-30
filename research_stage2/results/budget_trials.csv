@@ -1,0 +1,81 @@
+seed,rule,allocation,cost,total_additive_utility,welfare_loss_fraction,pb_ejr,pb_fjr,finite_cost_bjr,finite_approx_cost_bjr
+0,welfare_optimum,"[0, 3]",4,35,0.0,True,True,False,True
+0,density_greedy,"[0, 2]",3,34,0.02857142857142858,True,True,False,False
+0,best_pb_ejr,"[0, 3]",4,35,0.0,True,True,False,True
+0,best_pb_fjr,"[0, 3]",4,35,0.0,True,True,False,True
+1,welfare_optimum,"[0, 2, 4]",4,68,0.0,True,True,True,True
+1,density_greedy,"[0, 2, 4]",4,68,0.0,True,True,True,True
+1,best_pb_ejr,"[0, 2, 4]",4,68,0.0,True,True,True,True
+1,best_pb_fjr,"[0, 2, 4]",4,68,0.0,True,True,True,True
+2,welfare_optimum,"[2, 3, 4]",4,44,0.0,True,True,True,True
+2,density_greedy,"[2, 3, 4]",4,44,0.0,True,True,True,True
+2,best_pb_ejr,"[2, 3, 4]",4,44,0.0,True,True,True,True
+2,best_pb_fjr,"[2, 3, 4]",4,44,0.0,True,True,True,True
+3,welfare_optimum,"[0, 2]",4,37,0.0,True,True,True,True
+3,density_greedy,"[2, 3]",3,30,0.18918918918918914,True,True,False,False
+3,best_pb_ejr,"[0, 2]",4,37,0.0,True,True,True,True
+3,best_pb_fjr,"[0, 2]",4,37,0.0,True,True,True,True
+4,welfare_optimum,"[0, 1]",3,35,0.0,True,True,False,False
+4,density_greedy,"[0, 1]",3,35,0.0,True,True,False,False
+4,best_pb_ejr,"[0, 1]",3,35,0.0,True,True,False,False
+4,best_pb_fjr,"[0, 1]",3,35,0.0,True,True,False,False
+5,welfare_optimum,"[0, 3]",4,34,0.0,True,True,True,True
+5,density_greedy,"[0, 3]",4,34,0.0,True,True,True,True
+5,best_pb_ejr,"[0, 3]",4,34,0.0,True,True,True,True
+5,best_pb_fjr,"[0, 3]",4,34,0.0,True,True,True,True
+6,welfare_optimum,"[1, 2, 3]",4,38,0.0,True,True,True,True
+6,density_greedy,"[1, 2, 4]",3,31,0.1842105263157895,True,True,True,True
+6,best_pb_ejr,"[1, 2, 3]",4,38,0.0,True,True,True,True
+6,best_pb_fjr,"[1, 2, 3]",4,38,0.0,True,True,True,True
+7,welfare_optimum,"[0, 2, 3]",4,54,0.0,True,True,True,True
+7,density_greedy,"[0, 2, 3]",4,54,0.0,True,True,True,True
+7,best_pb_ejr,"[0, 2, 3]",4,54,0.0,True,True,True,True
+7,best_pb_fjr,"[0, 2, 3]",4,54,0.0,True,True,True,True
+8,welfare_optimum,"[0, 3]",4,30,0.0,True,True,True,True
+8,density_greedy,"[2, 3]",3,30,0.0,True,True,False,False
+8,best_pb_ejr,"[0, 3]",4,30,0.0,True,True,True,True
+8,best_pb_fjr,"[0, 3]",4,30,0.0,True,True,True,True
+9,welfare_optimum,"[0, 1, 3]",3,45,0.0,True,True,True,True
+9,density_greedy,"[0, 1, 3]",3,45,0.0,True,True,True,True
+9,best_pb_ejr,"[0, 1, 3]",3,45,0.0,True,True,True,True
+9,best_pb_fjr,"[0, 1, 3]",3,45,0.0,True,True,True,True
+10,welfare_optimum,"[1, 4]",4,43,0.0,True,True,True,True
+10,density_greedy,"[2, 4]",2,31,0.2790697674418605,True,True,False,False
+10,best_pb_ejr,"[1, 4]",4,43,0.0,True,True,True,True
+10,best_pb_fjr,"[1, 4]",4,43,0.0,True,True,True,True
+11,welfare_optimum,"[0, 2, 4]",4,50,0.0,True,True,True,True
+11,density_greedy,"[0, 2, 4]",4,50,0.0,True,True,True,True
+11,best_pb_ejr,"[0, 2, 4]",4,50,0.0,True,True,True,True
+11,best_pb_fjr,"[0, 2, 4]",4,50,0.0,True,True,True,True
+12,welfare_optimum,"[0, 2, 4]",4,51,0.0,True,True,True,True
+12,density_greedy,"[1, 2, 4]",3,50,0.019607843137254943,True,True,True,True
+12,best_pb_ejr,"[0, 2, 4]",4,51,0.0,True,True,True,True
+12,best_pb_fjr,"[0, 2, 4]",4,51,0.0,True,True,True,True
+13,welfare_optimum,"[0, 1]",4,33,0.0,True,True,True,True
+13,density_greedy,"[0, 1]",4,33,0.0,True,True,True,True
+13,best_pb_ejr,"[0, 1]",4,33,0.0,True,True,True,True
+13,best_pb_fjr,"[0, 1]",4,33,0.0,True,True,True,True
+14,welfare_optimum,"[1, 2, 3]",4,58,0.0,True,True,True,True
+14,density_greedy,"[1, 2, 4]",3,52,0.10344827586206895,True,True,True,True
+14,best_pb_ejr,"[1, 2, 3]",4,58,0.0,True,True,True,True
+14,best_pb_fjr,"[1, 2, 3]",4,58,0.0,True,True,True,True
+15,welfare_optimum,"[0, 4]",4,40,0.0,True,True,True,True
+15,density_greedy,"[0, 1]",3,37,0.07499999999999996,True,True,False,False
+15,best_pb_ejr,"[0, 4]",4,40,0.0,True,True,True,True
+15,best_pb_fjr,"[0, 4]",4,40,0.0,True,True,True,True
+16,welfare_optimum,"[0, 4]",4,35,0.0,True,True,True,True
+16,density_greedy,"[0, 4]",4,35,0.0,True,True,True,True
+16,best_pb_ejr,"[0, 4]",4,35,0.0,True,True,True,True
+16,best_pb_fjr,"[0, 4]",4,35,0.0,True,True,True,True
+17,welfare_optimum,"[2, 3, 4]",4,53,0.0,True,True,True,True
+17,density_greedy,"[2, 3, 4]",4,53,0.0,True,True,True,True
+17,best_pb_ejr,"[2, 3, 4]",4,53,0.0,True,True,True,True
+17,best_pb_fjr,"[2, 3, 4]",4,53,0.0,True,True,True,True
+18,welfare_optimum,"[0, 2]",4,38,0.0,True,True,True,True
+18,density_greedy,"[0, 4]",3,38,0.0,True,True,False,False
+18,best_pb_ejr,"[0, 2]",4,38,0.0,True,True,True,True
+18,best_pb_fjr,"[0, 2]",4,38,0.0,True,True,True,True
+19,welfare_optimum,"[0, 2, 3, 4]",4,57,0.0,True,True,True,True
+19,density_greedy,"[0, 2, 3, 4]",4,57,0.0,True,True,True,True
+19,best_pb_ejr,"[0, 2, 3, 4]",4,57,0.0,True,True,True,True
+19,best_pb_fjr,"[0, 2, 3, 4]",4,57,0.0,True,True,True,True

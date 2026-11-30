@@ -1,0 +1,5 @@
+rule,cases,total_additive_utility,welfare_loss_fraction,pb_ejr,pb_fjr,finite_cost_bjr,finite_approx_cost_bjr
+best_pb_ejr,20,43.9,0.0,1.0,1.0,0.9,0.95
+best_pb_fjr,20,43.9,0.0,1.0,1.0,0.9,0.95
+density_greedy,20,42.05,0.04395485152587958,1.0,1.0,0.65,0.65
+welfare_optimum,20,43.9,0.0,1.0,1.0,0.9,0.95

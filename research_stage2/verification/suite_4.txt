@@ -1,0 +1,15 @@
+test_all_budgets_are_validated_before_writing (test_demographic_utility.DemographicUtilityTests.test_all_budgets_are_validated_before_writing) ... ok
+test_duplicate_unknown_and_missing_scored_people_are_rejected (test_demographic_utility.DemographicUtilityTests.test_duplicate_unknown_and_missing_scored_people_are_rejected) ... ok
+test_join_scopes_ids_to_issue_and_keeps_excluded_counts (test_demographic_utility.DemographicUtilityTests.test_join_scopes_ids_to_issue_and_keeps_excluded_counts) ... ok
+test_missing_attributes_and_nonresponses_are_explicit (test_demographic_utility.DemographicUtilityTests.test_missing_attributes_and_nonresponses_are_explicit) ... ok
+test_multiselect_counts_memberships_without_double_counting_overall (test_demographic_utility.DemographicUtilityTests.test_multiselect_counts_memberships_without_double_counting_overall) ... ok
+test_nonfinite_out_of_range_and_wrong_cell_scores_are_rejected (test_demographic_utility.DemographicUtilityTests.test_nonfinite_out_of_range_and_wrong_cell_scores_are_rejected) ... ok
+test_quartiles_use_linear_interpolation_with_small_samples (test_demographic_utility.DemographicUtilityTests.test_quartiles_use_linear_interpolation_with_small_samples) ... ok
+test_reports_are_reproducible_and_record_input_checksums (test_demographic_utility.DemographicUtilityTests.test_reports_are_reproducible_and_record_input_checksums) ... ok
+test_small_group_threshold_changes_comparisons_without_dropping_statistics (test_demographic_utility.DemographicUtilityTests.test_small_group_threshold_changes_comparisons_without_dropping_statistics) ... ok
+test_tampered_utility_file_is_rejected (test_demographic_utility.DemographicUtilityTests.test_tampered_utility_file_is_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.015s
+
+OK

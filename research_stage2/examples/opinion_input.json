@@ -1,0 +1,9 @@
+{
+  "utilities": [[3,0,3],[3,0,3],[0,3,0],[0,3,0]],
+  "committee": [0,1],
+  "costs": [1,1,1],
+  "budget": 2,
+  "b": 0,
+  "d": 1,
+  "evidence_scope": "complete toy universe; not a fresh LLM experiment"
+}

@@ -1,0 +1,15 @@
+{
+  "satisfied": true,
+  "assignment": [
+    0,
+    0,
+    1,
+    1
+  ],
+  "states": 5,
+  "reason": null,
+  "scope": "exact over supplied finite universe",
+  "definition": "cost_bjr",
+  "assigned_mean_utility": 3.0,
+  "evidence_scope": "complete toy universe; not a fresh LLM experiment"
+}
