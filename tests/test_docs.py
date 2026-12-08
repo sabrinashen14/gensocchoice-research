@@ -1,4 +1,4 @@
-"""Verify the README example, registry tables and optional e12 table."""
+"""Verify the README example, links, references and figures, the registry tables and the optional e12 table."""
 from contextlib import redirect_stdout
 import csv
 from io import StringIO
@@ -10,6 +10,7 @@ from tempfile import TemporaryDirectory
 import unittest
 
 from method.core import AXIOMS, OBJECTIVES, load_all, rule_table
+from scripts.make_paper_figures import FIGURES, draw
 from scripts.make_tables import refresh_readme, write_tables
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -25,6 +26,16 @@ verdict = get_axiom("jr")(election, winners)
 cost = price(election, "sw", (constraint("jr"),))
 represented = solve(election, satisfy=("jr",), maximize="sw")
 print(winners, verdict.satisfied, cost, represented)'''
+PAGES = ("README.md", "docs/library.md")  # hand-written pages whose links are checked
+
+
+def _anchors(markdown):
+    """Explicit `<a id>` anchors and GitHub's slugs of the headings outside code blocks."""
+    prose = re.sub(r"^```.*?^```", "", markdown, flags=re.DOTALL | re.MULTILINE)
+    anchors = set(re.findall(r'<a id="([^"]+)"></a>', prose))
+    for heading in re.findall(r"^#{1,6} (.+)$", prose, flags=re.MULTILINE):
+        anchors.add(re.sub(r"[^\w\- ]", "", heading.strip().lower()).replace(" ", "-"))
+    return anchors
 
 
 class DocumentationTests(unittest.TestCase):
@@ -61,8 +72,49 @@ class DocumentationTests(unittest.TestCase):
                 linked_figures.append(pdf)
         self.assertCountEqual(linked_modules, modules)
         self.assertCountEqual(linked_figures, figures)
-        for path in re.findall(r"\]\(([^)]+)\)", readme):
-            self.assertTrue((ROOT / path).exists(), path)
+
+    def test_links(self):
+        """Local targets exist, anchors resolve on the same page, and external links use https."""
+        for page in PAGES:
+            source = ROOT / page
+            markdown = source.read_text(encoding="utf-8")
+            anchors = _anchors(markdown)
+            targets = re.findall(r"\]\(([^)]+)\)", markdown)
+            self.assertTrue(targets, page)
+            for target in targets:
+                with self.subTest(page=page, target=target):
+                    if target.startswith("#"):
+                        self.assertIn(target[1:], anchors)
+                    elif "://" in target:
+                        self.assertTrue(target.startswith("https://"))
+                    else:
+                        self.assertTrue((source.parent / target).exists())
+
+    def test_references_are_numbered_consistently(self):
+        readme = (ROOT / "README.md").read_text(encoding="utf-8")
+        entries = re.findall(r'^(\d+)\. <a id="(ref-[^"]+)"></a>', readme, flags=re.MULTILINE)
+        self.assertEqual([int(number) for number, _ in entries], list(range(1, len(entries) + 1)))
+        numbers = {key: int(number) for number, key in entries}
+        self.assertEqual(len(numbers), len(entries))
+        cited = re.findall(r"\[\[(\d+)\]\]\(#(ref-[^)]+)\)", readme)
+        for number, key in cited:
+            self.assertEqual(numbers.get(key), int(number), key)
+        # Every listed reference is cited, and nothing else on the page looks like a citation.
+        self.assertEqual({key for _, key in cited}, set(numbers))
+        self.assertEqual(len(cited), len(re.findall(r"\[\[\d+\]\]", readme)))
+
+    def test_paper_figures(self):
+        """The figures shown in the README are committed and can be redrawn from the summaries."""
+        readme = (ROOT / "README.md").read_text(encoding="utf-8")
+        names = {f"{stem}.{suffix}" for stem in FIGURES for suffix in ("pdf", "png")}
+        for stem in FIGURES:
+            self.assertEqual(readme.count(f"](docs/figures/{stem}.png)"), 1, stem)
+        self.assertEqual({p.name for p in (ROOT / "docs/figures").iterdir() if not p.name.startswith(".")}, names)
+        with TemporaryDirectory() as temp:
+            paths = draw(Path(temp))
+            self.assertEqual({p.name for p in paths}, names)
+            for path in paths:
+                self.assertGreater(path.stat().st_size, 10_000, path.name)
 
     def test_readme_refresh_is_scoped_and_repeatable(self):
         with TemporaryDirectory() as temp:
@@ -119,7 +171,11 @@ class DocumentationTests(unittest.TestCase):
                 for name in names:
                     self.assertEqual(md.count(f"| `{name}` |"), 1, name)
                     self.assertEqual(tex.count(r"\texttt{" + name.replace("_", r"\_") + "}"), 1, name)
-            self.assertIn((out / "rules.md").read_text(), (ROOT / "README.md").read_text())
+            # The README links the generated tables instead of embedding a copy of them.
+            readme = (ROOT / "README.md").read_text(encoding="utf-8")
+            for name in first:
+                if name.endswith(".md"):
+                    self.assertIn(f"](docs/{name})", readme, name)
 
     def test_optional_guarantee_matrices(self):
         with TemporaryDirectory() as temp:
