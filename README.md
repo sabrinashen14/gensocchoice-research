@@ -1,6 +1,6 @@
 # Approval-based multiwinner voting
 
-This simulation platform accompanies *Excellence, Proportionality, and Diversity in Approval-Based Multiwinner Voting: A Survey of Interactions and Tradeoffs*. It computes committees, checks their representation guarantees, and measures the welfare or coverage lost when a constraint is imposed. [Survey draft](paper/main.tex)
+This simulation platform accompanies *Excellence, Proportionality, and Diversity in Approval-Based Multiwinner Voting: A Survey of Interactions and Tradeoffs*. It computes committees, checks their representation guarantees, and measures the welfare or coverage lost when a constraint is imposed. The draft itself (`paper/main.tex`) is kept locally and is not tracked in this repository.
 
 | Goal | Formalization | Kind |
 | --- | --- | --- |
@@ -29,7 +29,7 @@ A price of one means some feasible committee attains the unrestricted optimum. T
 | [synthetic_exp/](synthetic_exp/) | Election generators, experiment runners, plotting, results and figures |
 | [tests/](tests/) | Standard-library unit and integration tests |
 | [archive/](archive/) | Frozen Generative Social Choice repository and earlier simulations |
-| [paper/](paper/) | Survey draft and bibliography |
+| `paper/` | Survey draft and bibliography (local only, not tracked in git) |
 | [docs/](docs/) | Generated registry tables and the paper-run empirical guarantee matrix |
 
 ## Setup and tests
