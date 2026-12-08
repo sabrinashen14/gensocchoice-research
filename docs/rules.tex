@@ -1,0 +1,31 @@
+{\footnotesize
+\begin{tabular}{@{}p{.16\linewidth}@{\hspace{.01\linewidth}}p{.147\linewidth}@{\hspace{.01\linewidth}}p{.058\linewidth}@{\hspace{.01\linewidth}}p{.155\linewidth}@{\hspace{.01\linewidth}}p{.16\linewidth}@{\hspace{.01\linewidth}}p{.27\linewidth}@{}}
+\toprule
+\raggedright \textbf{Rule} & \raggedright \textbf{Goal} & \raggedright \textbf{Size} & \raggedright \textbf{Guarantees} & \raggedright \textbf{Complexity} & \raggedright \textbf{Reference} \tabularnewline
+\midrule
+\raggedright \texttt{av} & \raggedright Excellence & \raggedright Full & \raggedright --- & \raggedright polynomial & \raggedright Aziz et al. (2017), Justified Representation in Approval-Based Committee Voting \tabularnewline
+\raggedright \texttt{cc} & \raggedright Voter diversity & \raggedright Full & \raggedright JR & \raggedright NP-hard & \raggedright Chamberlin and Courant (1983) \tabularnewline
+\raggedright \texttt{seq\_cc} & \raggedright Voter diversity & \raggedright Full & \raggedright JR & \raggedright polynomial & \raggedright Greedy maximum coverage, Nemhauser, Wolsey and Fisher (1978) \tabularnewline
+\raggedright \texttt{div\_av} & \raggedright Candidate diversity & \raggedright Full & \raggedright DIV & \raggedright polynomial for one attribute, exact optimization for several & \raggedright --- \tabularnewline
+\raggedright \texttt{div\_seq\_cc} & \raggedright Candidate diversity & \raggedright Full & \raggedright DIV & \raggedright polynomial for one attribute, exponential in general & \raggedright --- \tabularnewline
+\raggedright \texttt{gcr} & \raggedright Endogenous proportionality & \raggedright Partial & \raggedright FJR, EJR, FPJR, PJR, JR & \raggedright exponential & \raggedright Peters, Pierczyński and Skowron (2021) \tabularnewline
+\raggedright \texttt{gjcr} & \raggedright Endogenous proportionality & \raggedright Partial & \raggedright EJR+, EJR, PJR+, PJR, JR & \raggedright polynomial & \raggedright Brill and Peters (2023) \tabularnewline
+\raggedright \texttt{greedy\_cc} & \raggedright Endogenous proportionality & \raggedright Partial & \raggedright JR & \raggedright polynomial & \raggedright Elkind et al., The Price of Justified Representation \tabularnewline
+\raggedright \texttt{mes} & \raggedright Endogenous proportionality & \raggedright Partial & \raggedright EJR+, EJR, FPJR, PJR+, PJR, JR & \raggedright polynomial & \raggedright Peters and Skowron (2020), Brill and Peters (2023), Kalayci, Liu and Kempe (2025) \tabularnewline
+\raggedright \texttt{mes+phragmen} & \raggedright Endogenous proportionality & \raggedright Full & \raggedright EJR+, EJR, FPJR, PJR+, PJR, JR & \raggedright polynomial & \raggedright Peters and Skowron (2020), Brill and Peters (2023), Kalayci, Liu and Kempe (2025) \tabularnewline
+\raggedright \texttt{pav} & \raggedright Endogenous proportionality & \raggedright Full & \raggedright EJR+, EJR, PJR+, PJR, JR & \raggedright NP-hard & \raggedright Thiele (1895), Brill and Peters (2023) \tabularnewline
+\raggedright \texttt{seq\_pav} & \raggedright Endogenous proportionality & \raggedright Full & \raggedright --- & \raggedright polynomial & \raggedright Sequential Thiele method, Thiele (1895) \tabularnewline
+\raggedright \texttt{seq\_phragmen} & \raggedright Endogenous proportionality & \raggedright Full & \raggedright PJR, JR & \raggedright polynomial & \raggedright Phragmén (1894), Brill et al. (2017) \tabularnewline
+\raggedright \texttt{exo\_first\_stage} & \raggedright Exogenous proportionality & \raggedright Partial & \raggedright EXO & \raggedright polynomial & \raggedright --- \tabularnewline
+\raggedright \texttt{exo\_greedy} & \raggedright Exogenous proportionality & \raggedright Full & \raggedright EXO & \raggedright polynomial with AV completion & \raggedright --- \tabularnewline
+\raggedright \texttt{gjcr+av} & \raggedright Tradeoff & \raggedright Full & \raggedright EJR+, EJR, PJR+, PJR, JR & \raggedright polynomial & \raggedright Brill and Peters (2024) \tabularnewline
+\raggedright \texttt{gjcr+cc} & \raggedright Tradeoff & \raggedright Full & \raggedright EJR+, EJR, PJR+, PJR, JR & \raggedright NP-hard & \raggedright Brill and Peters (2024) \tabularnewline
+\raggedright \texttt{greedy\_cc+av} & \raggedright Tradeoff & \raggedright Full & \raggedright JR & \raggedright polynomial & \raggedright Elkind et al. (2024) \tabularnewline
+\raggedright \texttt{greedy\_cc+cc} & \raggedright Tradeoff & \raggedright Full & \raggedright JR & \raggedright NP-hard & \raggedright Elkind et al. (2024) \tabularnewline
+\raggedright \texttt{mes+av} & \raggedright Tradeoff & \raggedright Full & \raggedright EJR+, EJR, FPJR, PJR+, PJR, JR & \raggedright polynomial & \raggedright Brill and Peters (2024), Kalayci et al. (2025) \tabularnewline
+\raggedright \texttt{mes+cc} & \raggedright Tradeoff & \raggedright Full & \raggedright EJR+, EJR, FPJR, PJR+, PJR, JR & \raggedright NP-hard & \raggedright Brill and Peters (2024), Kalayci et al. (2025) \tabularnewline
+\raggedright \texttt{seq\_thiele} & \raggedright Tradeoff & \raggedright Full & \raggedright --- & \raggedright polynomial & \raggedright Sequential Thiele method, Thiele (1895) \tabularnewline
+\raggedright \texttt{thiele} & \raggedright Tradeoff & \raggedright Full & \raggedright --- & \raggedright NP-hard & \raggedright Thiele (1895) \tabularnewline
+\raggedright \texttt{random} & \raggedright Baseline & \raggedright Full & \raggedright --- & \raggedright polynomial & \raggedright Python standard library, random.Random.sample \tabularnewline
+\bottomrule
+\end{tabular}}

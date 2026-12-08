@@ -1,0 +1,56 @@
+{\footnotesize
+\begin{tabular}{@{}p{.195\linewidth}@{\hspace{.01\linewidth}}p{.105\linewidth}@{\hspace{.01\linewidth}}p{.105\linewidth}@{\hspace{.01\linewidth}}p{.105\linewidth}@{\hspace{.01\linewidth}}p{.105\linewidth}@{\hspace{.01\linewidth}}p{.105\linewidth}@{\hspace{.01\linewidth}}p{.105\linewidth}@{\hspace{.01\linewidth}}p{.105\linewidth}@{}}
+\toprule
+\multicolumn{8}{@{}l@{}}{\textbf{Four models pooled (1,000 elections, 9 candidates)}} \tabularnewline
+\multicolumn{8}{@{}p{\linewidth}@{}}{Impartial culture, 2D Euclidean, an equal-weight party list with 10\% noise, and resampling.} \tabularnewline
+\midrule
+\raggedright \textbf{Rule} & \raggedright \textbf{JR} & \raggedright \textbf{PJR} & \raggedright \textbf{EJR} & \raggedright \textbf{PJR+} & \raggedright \textbf{EJR+} & \raggedright \textbf{FPJR} & \raggedright \textbf{FJR} \tabularnewline
+\midrule
+\raggedright \texttt{av} & \raggedright 99.2\% & \raggedright 99.2\% & \raggedright 99.2\% & \raggedright 99.2\% & \raggedright 99.2\% & \raggedright 99.2\% & \raggedright 99.2\% \tabularnewline
+\raggedright \texttt{cc} & \raggedright {\usefont{U}{msa}{m}{n}\symbol{"58}} 100\% & \raggedright 99.9\% & \raggedright 99.9\% & \raggedright 99.9\% & \raggedright 99.3\% & \raggedright 99.9\% & \raggedright 99.9\% \tabularnewline
+\raggedright \texttt{seq\_cc} & \raggedright {\usefont{U}{msa}{m}{n}\symbol{"58}} 100\% & \raggedright 99.9\% & \raggedright 99.8\% & \raggedright 99.8\% & \raggedright 99.6\% & \raggedright 99.9\% & \raggedright 99.8\% \tabularnewline
+\raggedright \texttt{pav} & \raggedright {\usefont{U}{msa}{m}{n}\symbol{"58}} 100\% & \raggedright {\usefont{U}{msa}{m}{n}\symbol{"58}} 100\% & \raggedright {\usefont{U}{msa}{m}{n}\symbol{"58}} 100\% & \raggedright {\usefont{U}{msa}{m}{n}\symbol{"58}} 100\% & \raggedright {\usefont{U}{msa}{m}{n}\symbol{"58}} 100\% & \raggedright 100\% & \raggedright 100\% \tabularnewline
+\raggedright \texttt{seq\_pav} & \raggedright 100\% & \raggedright 100\% & \raggedright 100\% & \raggedright 100\% & \raggedright 100\% & \raggedright 100\% & \raggedright 100\% \tabularnewline
+\raggedright \texttt{random} & \raggedright 88.1\% & \raggedright 88.1\% & \raggedright 88.1\% & \raggedright 86.4\% & \raggedright 82.1\% & \raggedright 88.1\% & \raggedright 88.1\% \tabularnewline
+\raggedright \texttt{greedy\_cc+av} & \raggedright {\usefont{U}{msa}{m}{n}\symbol{"58}} 100\% & \raggedright 100\% & \raggedright 100\% & \raggedright 100\% & \raggedright 100\% & \raggedright 100\% & \raggedright 100\% \tabularnewline
+\raggedright \texttt{greedy\_cc+cc} & \raggedright {\usefont{U}{msa}{m}{n}\symbol{"58}} 100\% & \raggedright 100\% & \raggedright 100\% & \raggedright 100\% & \raggedright 100\% & \raggedright 100\% & \raggedright 100\% \tabularnewline
+\raggedright \texttt{gjcr+av} & \raggedright {\usefont{U}{msa}{m}{n}\symbol{"58}} 100\% & \raggedright {\usefont{U}{msa}{m}{n}\symbol{"58}} 100\% & \raggedright {\usefont{U}{msa}{m}{n}\symbol{"58}} 100\% & \raggedright {\usefont{U}{msa}{m}{n}\symbol{"58}} 100\% & \raggedright {\usefont{U}{msa}{m}{n}\symbol{"58}} 100\% & \raggedright 100\% & \raggedright 100\% \tabularnewline
+\raggedright \texttt{gjcr+cc} & \raggedright {\usefont{U}{msa}{m}{n}\symbol{"58}} 100\% & \raggedright {\usefont{U}{msa}{m}{n}\symbol{"58}} 100\% & \raggedright {\usefont{U}{msa}{m}{n}\symbol{"58}} 100\% & \raggedright {\usefont{U}{msa}{m}{n}\symbol{"58}} 100\% & \raggedright {\usefont{U}{msa}{m}{n}\symbol{"58}} 100\% & \raggedright 100\% & \raggedright 100\% \tabularnewline
+\raggedright \texttt{mes+av} & \raggedright {\usefont{U}{msa}{m}{n}\symbol{"58}} 100\% & \raggedright {\usefont{U}{msa}{m}{n}\symbol{"58}} 100\% & \raggedright {\usefont{U}{msa}{m}{n}\symbol{"58}} 100\% & \raggedright {\usefont{U}{msa}{m}{n}\symbol{"58}} 100\% & \raggedright {\usefont{U}{msa}{m}{n}\symbol{"58}} 100\% & \raggedright {\usefont{U}{msa}{m}{n}\symbol{"58}} 100\% & \raggedright 100\% \tabularnewline
+\raggedright \texttt{mes+cc} & \raggedright {\usefont{U}{msa}{m}{n}\symbol{"58}} 100\% & \raggedright {\usefont{U}{msa}{m}{n}\symbol{"58}} 100\% & \raggedright {\usefont{U}{msa}{m}{n}\symbol{"58}} 100\% & \raggedright {\usefont{U}{msa}{m}{n}\symbol{"58}} 100\% & \raggedright {\usefont{U}{msa}{m}{n}\symbol{"58}} 100\% & \raggedright {\usefont{U}{msa}{m}{n}\symbol{"58}} 100\% & \raggedright 100\% \tabularnewline
+\raggedright \texttt{mes+phragmen} & \raggedright {\usefont{U}{msa}{m}{n}\symbol{"58}} 100\% & \raggedright {\usefont{U}{msa}{m}{n}\symbol{"58}} 100\% & \raggedright {\usefont{U}{msa}{m}{n}\symbol{"58}} 100\% & \raggedright {\usefont{U}{msa}{m}{n}\symbol{"58}} 100\% & \raggedright {\usefont{U}{msa}{m}{n}\symbol{"58}} 100\% & \raggedright {\usefont{U}{msa}{m}{n}\symbol{"58}} 100\% & \raggedright 100\% \tabularnewline
+\raggedright \texttt{seq\_phragmen} & \raggedright {\usefont{U}{msa}{m}{n}\symbol{"58}} 100\% & \raggedright {\usefont{U}{msa}{m}{n}\symbol{"58}} 100\% & \raggedright 100\% & \raggedright 100\% & \raggedright 100\% & \raggedright 100\% & \raggedright 100\% \tabularnewline
+\raggedright \texttt{gcr+av} & \raggedright {\usefont{U}{msa}{m}{n}\symbol{"58}} 100\% & \raggedright {\usefont{U}{msa}{m}{n}\symbol{"58}} 100\% & \raggedright {\usefont{U}{msa}{m}{n}\symbol{"58}} 100\% & \raggedright 100\% & \raggedright 100\% & \raggedright {\usefont{U}{msa}{m}{n}\symbol{"58}} 100\% & \raggedright {\usefont{U}{msa}{m}{n}\symbol{"58}} 100\% \tabularnewline
+\midrule
+\multicolumn{8}{@{}l@{}}{{\usefont{U}{msa}{m}{n}\symbol{"58}} denotes a registered guarantee. GCR + AV inherits the GCR guarantees.} \tabularnewline
+\bottomrule
+\end{tabular}}
+
+\par\medskip\noindent
+{\footnotesize
+\begin{tabular}{@{}p{.195\linewidth}@{\hspace{.01\linewidth}}p{.105\linewidth}@{\hspace{.01\linewidth}}p{.105\linewidth}@{\hspace{.01\linewidth}}p{.105\linewidth}@{\hspace{.01\linewidth}}p{.105\linewidth}@{\hspace{.01\linewidth}}p{.105\linewidth}@{\hspace{.01\linewidth}}p{.105\linewidth}@{\hspace{.01\linewidth}}p{.105\linewidth}@{}}
+\toprule
+\multicolumn{8}{@{}l@{}}{\textbf{Cohesive party lists (250 elections, 12 candidates)}} \tabularnewline
+\multicolumn{8}{@{}p{\linewidth}@{}}{Each party has four candidates. Voter party probabilities are 0.5, 0.3 and 0.2, with 2\% approval-entry noise.} \tabularnewline
+\midrule
+\raggedright \textbf{Rule} & \raggedright \textbf{JR} & \raggedright \textbf{PJR} & \raggedright \textbf{EJR} & \raggedright \textbf{PJR+} & \raggedright \textbf{EJR+} & \raggedright \textbf{FPJR} & \raggedright \textbf{FJR} \tabularnewline
+\midrule
+\raggedright \texttt{av} & \raggedright 35.6\% & \raggedright 35.6\% & \raggedright 35.6\% & \raggedright 35.6\% & \raggedright 35.6\% & \raggedright 35.6\% & \raggedright 35.6\% \tabularnewline
+\raggedright \texttt{cc} & \raggedright {\usefont{U}{msa}{m}{n}\symbol{"58}} 100\% & \raggedright 98.8\% & \raggedright 98.8\% & \raggedright 98.8\% & \raggedright 96.8\% & \raggedright 98.8\% & \raggedright 98.8\% \tabularnewline
+\raggedright \texttt{seq\_cc} & \raggedright {\usefont{U}{msa}{m}{n}\symbol{"58}} 100\% & \raggedright 98\% & \raggedright 98\% & \raggedright 98\% & \raggedright 97.2\% & \raggedright 98\% & \raggedright 98\% \tabularnewline
+\raggedright \texttt{pav} & \raggedright {\usefont{U}{msa}{m}{n}\symbol{"58}} 100\% & \raggedright {\usefont{U}{msa}{m}{n}\symbol{"58}} 100\% & \raggedright {\usefont{U}{msa}{m}{n}\symbol{"58}} 100\% & \raggedright {\usefont{U}{msa}{m}{n}\symbol{"58}} 100\% & \raggedright {\usefont{U}{msa}{m}{n}\symbol{"58}} 100\% & \raggedright 100\% & \raggedright 100\% \tabularnewline
+\raggedright \texttt{seq\_pav} & \raggedright 100\% & \raggedright 100\% & \raggedright 100\% & \raggedright 100\% & \raggedright 100\% & \raggedright 100\% & \raggedright 100\% \tabularnewline
+\raggedright \texttt{random} & \raggedright 72\% & \raggedright 55.2\% & \raggedright 55.2\% & \raggedright 54.8\% & \raggedright 51.6\% & \raggedright 55.2\% & \raggedright 55.2\% \tabularnewline
+\raggedright \texttt{greedy\_cc+av} & \raggedright {\usefont{U}{msa}{m}{n}\symbol{"58}} 100\% & \raggedright 100\% & \raggedright 100\% & \raggedright 100\% & \raggedright 100\% & \raggedright 100\% & \raggedright 100\% \tabularnewline
+\raggedright \texttt{greedy\_cc+cc} & \raggedright {\usefont{U}{msa}{m}{n}\symbol{"58}} 100\% & \raggedright 100\% & \raggedright 100\% & \raggedright 100\% & \raggedright 100\% & \raggedright 100\% & \raggedright 100\% \tabularnewline
+\raggedright \texttt{gjcr+av} & \raggedright {\usefont{U}{msa}{m}{n}\symbol{"58}} 100\% & \raggedright {\usefont{U}{msa}{m}{n}\symbol{"58}} 100\% & \raggedright {\usefont{U}{msa}{m}{n}\symbol{"58}} 100\% & \raggedright {\usefont{U}{msa}{m}{n}\symbol{"58}} 100\% & \raggedright {\usefont{U}{msa}{m}{n}\symbol{"58}} 100\% & \raggedright 100\% & \raggedright 100\% \tabularnewline
+\raggedright \texttt{gjcr+cc} & \raggedright {\usefont{U}{msa}{m}{n}\symbol{"58}} 100\% & \raggedright {\usefont{U}{msa}{m}{n}\symbol{"58}} 100\% & \raggedright {\usefont{U}{msa}{m}{n}\symbol{"58}} 100\% & \raggedright {\usefont{U}{msa}{m}{n}\symbol{"58}} 100\% & \raggedright {\usefont{U}{msa}{m}{n}\symbol{"58}} 100\% & \raggedright 100\% & \raggedright 100\% \tabularnewline
+\raggedright \texttt{mes+av} & \raggedright {\usefont{U}{msa}{m}{n}\symbol{"58}} 100\% & \raggedright {\usefont{U}{msa}{m}{n}\symbol{"58}} 100\% & \raggedright {\usefont{U}{msa}{m}{n}\symbol{"58}} 100\% & \raggedright {\usefont{U}{msa}{m}{n}\symbol{"58}} 100\% & \raggedright {\usefont{U}{msa}{m}{n}\symbol{"58}} 100\% & \raggedright {\usefont{U}{msa}{m}{n}\symbol{"58}} 100\% & \raggedright 100\% \tabularnewline
+\raggedright \texttt{mes+cc} & \raggedright {\usefont{U}{msa}{m}{n}\symbol{"58}} 100\% & \raggedright {\usefont{U}{msa}{m}{n}\symbol{"58}} 100\% & \raggedright {\usefont{U}{msa}{m}{n}\symbol{"58}} 100\% & \raggedright {\usefont{U}{msa}{m}{n}\symbol{"58}} 100\% & \raggedright {\usefont{U}{msa}{m}{n}\symbol{"58}} 100\% & \raggedright {\usefont{U}{msa}{m}{n}\symbol{"58}} 100\% & \raggedright 100\% \tabularnewline
+\raggedright \texttt{mes+phragmen} & \raggedright {\usefont{U}{msa}{m}{n}\symbol{"58}} 100\% & \raggedright {\usefont{U}{msa}{m}{n}\symbol{"58}} 100\% & \raggedright {\usefont{U}{msa}{m}{n}\symbol{"58}} 100\% & \raggedright {\usefont{U}{msa}{m}{n}\symbol{"58}} 100\% & \raggedright {\usefont{U}{msa}{m}{n}\symbol{"58}} 100\% & \raggedright {\usefont{U}{msa}{m}{n}\symbol{"58}} 100\% & \raggedright 100\% \tabularnewline
+\raggedright \texttt{seq\_phragmen} & \raggedright {\usefont{U}{msa}{m}{n}\symbol{"58}} 100\% & \raggedright {\usefont{U}{msa}{m}{n}\symbol{"58}} 100\% & \raggedright 100\% & \raggedright 100\% & \raggedright 100\% & \raggedright 100\% & \raggedright 100\% \tabularnewline
+\raggedright \texttt{gcr+av} & \raggedright {\usefont{U}{msa}{m}{n}\symbol{"58}} 100\% & \raggedright {\usefont{U}{msa}{m}{n}\symbol{"58}} 100\% & \raggedright {\usefont{U}{msa}{m}{n}\symbol{"58}} 100\% & \raggedright 100\% & \raggedright 100\% & \raggedright {\usefont{U}{msa}{m}{n}\symbol{"58}} 100\% & \raggedright {\usefont{U}{msa}{m}{n}\symbol{"58}} 100\% \tabularnewline
+\midrule
+\multicolumn{8}{@{}l@{}}{{\usefont{U}{msa}{m}{n}\symbol{"58}} denotes a registered guarantee. GCR + AV inherits the GCR guarantees.} \tabularnewline
+\bottomrule
+\end{tabular}}
