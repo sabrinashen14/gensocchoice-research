@@ -1,2 +1,5 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Pabulib files are kept byte-for-byte (they use CRLF line endings)
+dataset/pabulib/selected/*.pb -text
