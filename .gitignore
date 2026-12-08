@@ -16,6 +16,7 @@ venv/
 *.sqlite3-*
 *.pyc
 paper/*
+AGENTS.md
 
 # Platform: raw Pabulib dump (not redistributed) and local caches
 dataset/pabulib/raw/
