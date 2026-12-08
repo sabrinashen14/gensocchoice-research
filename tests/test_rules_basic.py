@@ -17,6 +17,13 @@ from method.rules.random import random_committee
 from method.rules.thiele import pav, seq_pav, seq_thiele, thiele
 
 
+def _require_ilp():
+    try:
+        import method.optimize.ilp
+    except ImportError as exc:
+        raise unittest.SkipTest(f"Optional ILP backend unavailable ({exc})") from exc
+
+
 def _profiles(seed, trials, max_voters=11):
     rng = Random(seed)
     for _ in range(trials):
@@ -173,11 +180,7 @@ class ObjectiveRuleTests(unittest.TestCase):
                     rule(instance, limit=count - 1)
 
     def test_ilp_fallback_against_enumeration(self):
-        try:
-            import method.optimize.ilp
-        except ImportError as exc:
-            self.skipTest(f"Optional ILP backend unavailable ({exc})")
-
+        _require_ilp()
         for instance in _profiles(62, 12):
             self.assertEqual(cc(instance, limit=0), _best(instance, lambda w: _coverage(instance, w)))
             harmonic = [Fraction(1, j) for j in range(1, instance.k + 1)]
@@ -241,14 +244,67 @@ class CompletionTests(unittest.TestCase):
     def test_completion_limits_and_validation(self):
         instance = Instance([{0, 2}, {0, 4}, {3}, {5, 6}], 7, 4)
         partial = (4, 6)
-        self.assertEqual(complete(instance, partial, method="cc", limit=10), (0, 3, 4, 6))
-        with self.assertRaises(TooLargeError):
-            complete(instance, partial, method="cc", limit=9)
+        with patch.dict(sys.modules, {"method.optimize.ilp": None}):
+            self.assertEqual(complete(instance, partial, method="cc", limit=10), (0, 3, 4, 6))
+            with self.assertRaises(TooLargeError):
+                complete(instance, partial, method="cc", limit=9)
         for invalid in ((2, 2), (-1,), (7,), tuple(range(5))):
             with self.assertRaises(ValueError):
                 complete(instance, invalid)
         with self.assertRaises(ValueError):
             complete(instance, range(4), method="unknown")
+
+    def test_cc_completion_ilp_matches_enumeration(self):
+        _require_ilp()
+        rng = Random(89)
+        for instance in _profiles(64, 35):
+            sizes = [0, instance.k]
+            if instance.k > 1:
+                sizes.append(rng.randint(1, instance.k - 1))
+            for size in sizes:
+                partial = rng.sample(range(instance.m), size)
+                with self.subTest(profile=instance.to_dict(), partial=partial):
+                    count = comb(instance.m - size, instance.k - size)
+                    enumerated = complete(instance, partial, method="cc", limit=count)
+                    expected = _best(instance, lambda w: (_coverage(instance, w), _welfare(instance, w)), partial)
+                    self.assertEqual(enumerated, expected)
+                    self.assertEqual(complete(instance, partial, method="cc", limit=0), enumerated)
+
+    def test_cc_completion_ilp_ties_and_attribute_collision(self):
+        _require_ilp()
+        from method.optimize.brute import best_committee
+
+        attributes = {"_cc_partial": ("old",) * 5, "_cc_partial_": tuple(range(5))}
+        ballots = [{0, 1}] * 9 + [{0, 3, 4}] * 2 + [{2, 3, 4}]
+        instance = Instance(ballots, 5, 2, candidate_attributes=attributes)
+        # Adding 1 loses coverage, 2 loses welfare, and 4 loses the index tie to 3.
+        with patch("method.optimize.brute.best_committee", wraps=best_committee) as solve:
+            self.assertEqual(complete(instance, (0,), method="cc", limit=0), (0, 3))
+        solve.assert_called_once()
+        marked = solve.call_args.args[0].candidate_attributes
+        self.assertEqual(instance.candidate_attributes, attributes)
+        for name, values in attributes.items():
+            self.assertEqual(marked[name], values)
+        new_names = marked.keys() - attributes.keys()
+        self.assertEqual(len(new_names), 1)
+        self.assertEqual(marked[new_names.pop()], (True, False, False, False, False))
+        for rule in ("greedy_cc+cc", "gjcr+cc", "mes+cc"):
+            self.assertEqual(get_rule(rule)(instance, limit=0), (0, 3), rule)
+
+    def test_large_cc_completion_ilp(self):
+        _require_ilp()
+        rng = Random(37)
+        candidates = range(40)
+        partial = rng.sample(candidates, 8)
+        instance = Instance((rng.sample(candidates, 6) for _ in range(300)), 40, 20)
+        # The welfare-maximizing filling covers everyone here, certifying both objectives.
+        remaining = (c for c in candidates if c not in partial)
+        ranked = sorted(remaining, key=lambda c: -_welfare(instance, (c,)))
+        expected = tuple(sorted(partial + ranked[:instance.k - len(partial)]))
+        self.assertEqual(_coverage(instance, expected), instance.n)
+        start = perf_counter()
+        self.assertEqual(complete(instance, partial, method="cc"), expected)
+        self.assertLess(perf_counter() - start, 5.0)
 
     def test_two_stage_callable_and_bound_parameters(self):
         instance = Instance([{0, 2}, {0}, {1}], 4, 2)

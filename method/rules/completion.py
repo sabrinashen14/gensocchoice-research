@@ -1,20 +1,45 @@
 """Fill partial committees and compose first-stage rules with completions."""
 
+from fractions import Fraction
 from math import comb
 
-from method.core import Committee, Instance, TooLargeError, get_rule, register_rule
+from method.core import Committee, Instance, TooLargeError, constraint, get_rule, register_rule
+
+
+def _cc_completion_ilp(instance: Instance, partial: Committee) -> Committee:
+    try:
+        from method.optimize.brute import best_committee
+    except ImportError as exc:
+        raise TooLargeError("CC completion requires the ILP backend above the enumeration limit") from exc
+
+    fixed = set(partial)
+    name = "_cc_partial"
+    while name in instance.candidate_attributes:
+        name += "_"
+    marked = instance.with_attributes(candidate={name: tuple(c in fixed for c in range(instance.m))})
+    quota = constraint("div", quotas={name: {True: (len(fixed), len(fixed))}})
+
+    # Scaling by n*k + 2 gives (n*k + 1)*coverage + welfare, with welfare at most n*k.
+    epsilon = Fraction(1, instance.n * instance.k + 2)
+    weights = (1,) + (epsilon,) * (instance.k - 1)
+    result = best_committee(marked, weights, (quota,), method="ilp", lexicographic=True)
+    if result.committee is None:
+        raise RuntimeError("ILP found no completion of a valid partial committee")
+    return result.committee
 
 
 def complete(instance: Instance, partial, *, method="av", seed=0, limit=2_000_000) -> Committee:
-    """Fill the remaining seats while keeping every member of the partial committee."""
+    """Fill the remaining seats while keeping every member of the partial committee.
+
+    CC maximizes coverage, then welfare, and chooses the lexicographically first
+    optimum. It uses the ILP backend when the number of fillings exceeds limit.
+    """
     partial = instance.committee(partial)
     seats = instance.k - len(partial)
     if method not in ("av", "seq_cc", "cc", "seq_pav", "seq_phragmen", "random"):
         raise ValueError(f"unknown completion method {method!r}")
-    if method == "cc":
-        count = comb(instance.m - len(partial), seats)
-        if count > limit:
-            raise TooLargeError(f"{count} possible CC fillings exceed limit {limit}")
+    if method == "cc" and comb(instance.m - len(partial), seats) > limit:
+        return _cc_completion_ilp(instance, partial)
     if not seats:
         return partial
 
