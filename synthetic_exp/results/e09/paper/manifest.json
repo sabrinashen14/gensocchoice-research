@@ -1,0 +1,956 @@
+{
+  "experiment": "e09",
+  "preset": "paper",
+  "params": {
+    "n": 400,
+    "m": 30,
+    "k": 8,
+    "repetitions": 40,
+    "eps": [
+      0,
+      0.01,
+      0.02,
+      0.05,
+      0.1,
+      0.2,
+      0.3
+    ],
+    "caps": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      null
+    ],
+    "models": {
+      "party_list": {
+        "parties": 4,
+        "noise": 0.05
+      },
+      "euclidean_2d": {
+        "dim": 2,
+        "radius": 0.25
+      },
+      "impartial_culture": {
+        "p": 0.15
+      }
+    },
+    "rules": [
+      "av",
+      "seq_cc",
+      "seq_pav",
+      "greedy_cc+av",
+      "gjcr+av",
+      "mes+av",
+      "mes+phragmen",
+      "seq_phragmen"
+    ]
+  },
+  "seeds": [
+    {
+      "model": "party_list",
+      "replicate": 0,
+      "seed": 90000,
+      "flip_seed": 9000001,
+      "truncation_seed": 9000002
+    },
+    {
+      "model": "party_list",
+      "replicate": 1,
+      "seed": 90001,
+      "flip_seed": 9000101,
+      "truncation_seed": 9000102
+    },
+    {
+      "model": "party_list",
+      "replicate": 2,
+      "seed": 90002,
+      "flip_seed": 9000201,
+      "truncation_seed": 9000202
+    },
+    {
+      "model": "party_list",
+      "replicate": 3,
+      "seed": 90003,
+      "flip_seed": 9000301,
+      "truncation_seed": 9000302
+    },
+    {
+      "model": "party_list",
+      "replicate": 4,
+      "seed": 90004,
+      "flip_seed": 9000401,
+      "truncation_seed": 9000402
+    },
+    {
+      "model": "party_list",
+      "replicate": 5,
+      "seed": 90005,
+      "flip_seed": 9000501,
+      "truncation_seed": 9000502
+    },
+    {
+      "model": "party_list",
+      "replicate": 6,
+      "seed": 90006,
+      "flip_seed": 9000601,
+      "truncation_seed": 9000602
+    },
+    {
+      "model": "party_list",
+      "replicate": 7,
+      "seed": 90007,
+      "flip_seed": 9000701,
+      "truncation_seed": 9000702
+    },
+    {
+      "model": "party_list",
+      "replicate": 8,
+      "seed": 90008,
+      "flip_seed": 9000801,
+      "truncation_seed": 9000802
+    },
+    {
+      "model": "party_list",
+      "replicate": 9,
+      "seed": 90009,
+      "flip_seed": 9000901,
+      "truncation_seed": 9000902
+    },
+    {
+      "model": "party_list",
+      "replicate": 10,
+      "seed": 90010,
+      "flip_seed": 9001001,
+      "truncation_seed": 9001002
+    },
+    {
+      "model": "party_list",
+      "replicate": 11,
+      "seed": 90011,
+      "flip_seed": 9001101,
+      "truncation_seed": 9001102
+    },
+    {
+      "model": "party_list",
+      "replicate": 12,
+      "seed": 90012,
+      "flip_seed": 9001201,
+      "truncation_seed": 9001202
+    },
+    {
+      "model": "party_list",
+      "replicate": 13,
+      "seed": 90013,
+      "flip_seed": 9001301,
+      "truncation_seed": 9001302
+    },
+    {
+      "model": "party_list",
+      "replicate": 14,
+      "seed": 90014,
+      "flip_seed": 9001401,
+      "truncation_seed": 9001402
+    },
+    {
+      "model": "party_list",
+      "replicate": 15,
+      "seed": 90015,
+      "flip_seed": 9001501,
+      "truncation_seed": 9001502
+    },
+    {
+      "model": "party_list",
+      "replicate": 16,
+      "seed": 90016,
+      "flip_seed": 9001601,
+      "truncation_seed": 9001602
+    },
+    {
+      "model": "party_list",
+      "replicate": 17,
+      "seed": 90017,
+      "flip_seed": 9001701,
+      "truncation_seed": 9001702
+    },
+    {
+      "model": "party_list",
+      "replicate": 18,
+      "seed": 90018,
+      "flip_seed": 9001801,
+      "truncation_seed": 9001802
+    },
+    {
+      "model": "party_list",
+      "replicate": 19,
+      "seed": 90019,
+      "flip_seed": 9001901,
+      "truncation_seed": 9001902
+    },
+    {
+      "model": "party_list",
+      "replicate": 20,
+      "seed": 90020,
+      "flip_seed": 9002001,
+      "truncation_seed": 9002002
+    },
+    {
+      "model": "party_list",
+      "replicate": 21,
+      "seed": 90021,
+      "flip_seed": 9002101,
+      "truncation_seed": 9002102
+    },
+    {
+      "model": "party_list",
+      "replicate": 22,
+      "seed": 90022,
+      "flip_seed": 9002201,
+      "truncation_seed": 9002202
+    },
+    {
+      "model": "party_list",
+      "replicate": 23,
+      "seed": 90023,
+      "flip_seed": 9002301,
+      "truncation_seed": 9002302
+    },
+    {
+      "model": "party_list",
+      "replicate": 24,
+      "seed": 90024,
+      "flip_seed": 9002401,
+      "truncation_seed": 9002402
+    },
+    {
+      "model": "party_list",
+      "replicate": 25,
+      "seed": 90025,
+      "flip_seed": 9002501,
+      "truncation_seed": 9002502
+    },
+    {
+      "model": "party_list",
+      "replicate": 26,
+      "seed": 90026,
+      "flip_seed": 9002601,
+      "truncation_seed": 9002602
+    },
+    {
+      "model": "party_list",
+      "replicate": 27,
+      "seed": 90027,
+      "flip_seed": 9002701,
+      "truncation_seed": 9002702
+    },
+    {
+      "model": "party_list",
+      "replicate": 28,
+      "seed": 90028,
+      "flip_seed": 9002801,
+      "truncation_seed": 9002802
+    },
+    {
+      "model": "party_list",
+      "replicate": 29,
+      "seed": 90029,
+      "flip_seed": 9002901,
+      "truncation_seed": 9002902
+    },
+    {
+      "model": "party_list",
+      "replicate": 30,
+      "seed": 90030,
+      "flip_seed": 9003001,
+      "truncation_seed": 9003002
+    },
+    {
+      "model": "party_list",
+      "replicate": 31,
+      "seed": 90031,
+      "flip_seed": 9003101,
+      "truncation_seed": 9003102
+    },
+    {
+      "model": "party_list",
+      "replicate": 32,
+      "seed": 90032,
+      "flip_seed": 9003201,
+      "truncation_seed": 9003202
+    },
+    {
+      "model": "party_list",
+      "replicate": 33,
+      "seed": 90033,
+      "flip_seed": 9003301,
+      "truncation_seed": 9003302
+    },
+    {
+      "model": "party_list",
+      "replicate": 34,
+      "seed": 90034,
+      "flip_seed": 9003401,
+      "truncation_seed": 9003402
+    },
+    {
+      "model": "party_list",
+      "replicate": 35,
+      "seed": 90035,
+      "flip_seed": 9003501,
+      "truncation_seed": 9003502
+    },
+    {
+      "model": "party_list",
+      "replicate": 36,
+      "seed": 90036,
+      "flip_seed": 9003601,
+      "truncation_seed": 9003602
+    },
+    {
+      "model": "party_list",
+      "replicate": 37,
+      "seed": 90037,
+      "flip_seed": 9003701,
+      "truncation_seed": 9003702
+    },
+    {
+      "model": "party_list",
+      "replicate": 38,
+      "seed": 90038,
+      "flip_seed": 9003801,
+      "truncation_seed": 9003802
+    },
+    {
+      "model": "party_list",
+      "replicate": 39,
+      "seed": 90039,
+      "flip_seed": 9003901,
+      "truncation_seed": 9003902
+    },
+    {
+      "model": "euclidean_2d",
+      "replicate": 0,
+      "seed": 91000,
+      "flip_seed": 9100001,
+      "truncation_seed": 9100002
+    },
+    {
+      "model": "euclidean_2d",
+      "replicate": 1,
+      "seed": 91001,
+      "flip_seed": 9100101,
+      "truncation_seed": 9100102
+    },
+    {
+      "model": "euclidean_2d",
+      "replicate": 2,
+      "seed": 91002,
+      "flip_seed": 9100201,
+      "truncation_seed": 9100202
+    },
+    {
+      "model": "euclidean_2d",
+      "replicate": 3,
+      "seed": 91003,
+      "flip_seed": 9100301,
+      "truncation_seed": 9100302
+    },
+    {
+      "model": "euclidean_2d",
+      "replicate": 4,
+      "seed": 91004,
+      "flip_seed": 9100401,
+      "truncation_seed": 9100402
+    },
+    {
+      "model": "euclidean_2d",
+      "replicate": 5,
+      "seed": 91005,
+      "flip_seed": 9100501,
+      "truncation_seed": 9100502
+    },
+    {
+      "model": "euclidean_2d",
+      "replicate": 6,
+      "seed": 91006,
+      "flip_seed": 9100601,
+      "truncation_seed": 9100602
+    },
+    {
+      "model": "euclidean_2d",
+      "replicate": 7,
+      "seed": 91007,
+      "flip_seed": 9100701,
+      "truncation_seed": 9100702
+    },
+    {
+      "model": "euclidean_2d",
+      "replicate": 8,
+      "seed": 91008,
+      "flip_seed": 9100801,
+      "truncation_seed": 9100802
+    },
+    {
+      "model": "euclidean_2d",
+      "replicate": 9,
+      "seed": 91009,
+      "flip_seed": 9100901,
+      "truncation_seed": 9100902
+    },
+    {
+      "model": "euclidean_2d",
+      "replicate": 10,
+      "seed": 91010,
+      "flip_seed": 9101001,
+      "truncation_seed": 9101002
+    },
+    {
+      "model": "euclidean_2d",
+      "replicate": 11,
+      "seed": 91011,
+      "flip_seed": 9101101,
+      "truncation_seed": 9101102
+    },
+    {
+      "model": "euclidean_2d",
+      "replicate": 12,
+      "seed": 91012,
+      "flip_seed": 9101201,
+      "truncation_seed": 9101202
+    },
+    {
+      "model": "euclidean_2d",
+      "replicate": 13,
+      "seed": 91013,
+      "flip_seed": 9101301,
+      "truncation_seed": 9101302
+    },
+    {
+      "model": "euclidean_2d",
+      "replicate": 14,
+      "seed": 91014,
+      "flip_seed": 9101401,
+      "truncation_seed": 9101402
+    },
+    {
+      "model": "euclidean_2d",
+      "replicate": 15,
+      "seed": 91015,
+      "flip_seed": 9101501,
+      "truncation_seed": 9101502
+    },
+    {
+      "model": "euclidean_2d",
+      "replicate": 16,
+      "seed": 91016,
+      "flip_seed": 9101601,
+      "truncation_seed": 9101602
+    },
+    {
+      "model": "euclidean_2d",
+      "replicate": 17,
+      "seed": 91017,
+      "flip_seed": 9101701,
+      "truncation_seed": 9101702
+    },
+    {
+      "model": "euclidean_2d",
+      "replicate": 18,
+      "seed": 91018,
+      "flip_seed": 9101801,
+      "truncation_seed": 9101802
+    },
+    {
+      "model": "euclidean_2d",
+      "replicate": 19,
+      "seed": 91019,
+      "flip_seed": 9101901,
+      "truncation_seed": 9101902
+    },
+    {
+      "model": "euclidean_2d",
+      "replicate": 20,
+      "seed": 91020,
+      "flip_seed": 9102001,
+      "truncation_seed": 9102002
+    },
+    {
+      "model": "euclidean_2d",
+      "replicate": 21,
+      "seed": 91021,
+      "flip_seed": 9102101,
+      "truncation_seed": 9102102
+    },
+    {
+      "model": "euclidean_2d",
+      "replicate": 22,
+      "seed": 91022,
+      "flip_seed": 9102201,
+      "truncation_seed": 9102202
+    },
+    {
+      "model": "euclidean_2d",
+      "replicate": 23,
+      "seed": 91023,
+      "flip_seed": 9102301,
+      "truncation_seed": 9102302
+    },
+    {
+      "model": "euclidean_2d",
+      "replicate": 24,
+      "seed": 91024,
+      "flip_seed": 9102401,
+      "truncation_seed": 9102402
+    },
+    {
+      "model": "euclidean_2d",
+      "replicate": 25,
+      "seed": 91025,
+      "flip_seed": 9102501,
+      "truncation_seed": 9102502
+    },
+    {
+      "model": "euclidean_2d",
+      "replicate": 26,
+      "seed": 91026,
+      "flip_seed": 9102601,
+      "truncation_seed": 9102602
+    },
+    {
+      "model": "euclidean_2d",
+      "replicate": 27,
+      "seed": 91027,
+      "flip_seed": 9102701,
+      "truncation_seed": 9102702
+    },
+    {
+      "model": "euclidean_2d",
+      "replicate": 28,
+      "seed": 91028,
+      "flip_seed": 9102801,
+      "truncation_seed": 9102802
+    },
+    {
+      "model": "euclidean_2d",
+      "replicate": 29,
+      "seed": 91029,
+      "flip_seed": 9102901,
+      "truncation_seed": 9102902
+    },
+    {
+      "model": "euclidean_2d",
+      "replicate": 30,
+      "seed": 91030,
+      "flip_seed": 9103001,
+      "truncation_seed": 9103002
+    },
+    {
+      "model": "euclidean_2d",
+      "replicate": 31,
+      "seed": 91031,
+      "flip_seed": 9103101,
+      "truncation_seed": 9103102
+    },
+    {
+      "model": "euclidean_2d",
+      "replicate": 32,
+      "seed": 91032,
+      "flip_seed": 9103201,
+      "truncation_seed": 9103202
+    },
+    {
+      "model": "euclidean_2d",
+      "replicate": 33,
+      "seed": 91033,
+      "flip_seed": 9103301,
+      "truncation_seed": 9103302
+    },
+    {
+      "model": "euclidean_2d",
+      "replicate": 34,
+      "seed": 91034,
+      "flip_seed": 9103401,
+      "truncation_seed": 9103402
+    },
+    {
+      "model": "euclidean_2d",
+      "replicate": 35,
+      "seed": 91035,
+      "flip_seed": 9103501,
+      "truncation_seed": 9103502
+    },
+    {
+      "model": "euclidean_2d",
+      "replicate": 36,
+      "seed": 91036,
+      "flip_seed": 9103601,
+      "truncation_seed": 9103602
+    },
+    {
+      "model": "euclidean_2d",
+      "replicate": 37,
+      "seed": 91037,
+      "flip_seed": 9103701,
+      "truncation_seed": 9103702
+    },
+    {
+      "model": "euclidean_2d",
+      "replicate": 38,
+      "seed": 91038,
+      "flip_seed": 9103801,
+      "truncation_seed": 9103802
+    },
+    {
+      "model": "euclidean_2d",
+      "replicate": 39,
+      "seed": 91039,
+      "flip_seed": 9103901,
+      "truncation_seed": 9103902
+    },
+    {
+      "model": "impartial_culture",
+      "replicate": 0,
+      "seed": 92000,
+      "flip_seed": 9200001,
+      "truncation_seed": 9200002
+    },
+    {
+      "model": "impartial_culture",
+      "replicate": 1,
+      "seed": 92001,
+      "flip_seed": 9200101,
+      "truncation_seed": 9200102
+    },
+    {
+      "model": "impartial_culture",
+      "replicate": 2,
+      "seed": 92002,
+      "flip_seed": 9200201,
+      "truncation_seed": 9200202
+    },
+    {
+      "model": "impartial_culture",
+      "replicate": 3,
+      "seed": 92003,
+      "flip_seed": 9200301,
+      "truncation_seed": 9200302
+    },
+    {
+      "model": "impartial_culture",
+      "replicate": 4,
+      "seed": 92004,
+      "flip_seed": 9200401,
+      "truncation_seed": 9200402
+    },
+    {
+      "model": "impartial_culture",
+      "replicate": 5,
+      "seed": 92005,
+      "flip_seed": 9200501,
+      "truncation_seed": 9200502
+    },
+    {
+      "model": "impartial_culture",
+      "replicate": 6,
+      "seed": 92006,
+      "flip_seed": 9200601,
+      "truncation_seed": 9200602
+    },
+    {
+      "model": "impartial_culture",
+      "replicate": 7,
+      "seed": 92007,
+      "flip_seed": 9200701,
+      "truncation_seed": 9200702
+    },
+    {
+      "model": "impartial_culture",
+      "replicate": 8,
+      "seed": 92008,
+      "flip_seed": 9200801,
+      "truncation_seed": 9200802
+    },
+    {
+      "model": "impartial_culture",
+      "replicate": 9,
+      "seed": 92009,
+      "flip_seed": 9200901,
+      "truncation_seed": 9200902
+    },
+    {
+      "model": "impartial_culture",
+      "replicate": 10,
+      "seed": 92010,
+      "flip_seed": 9201001,
+      "truncation_seed": 9201002
+    },
+    {
+      "model": "impartial_culture",
+      "replicate": 11,
+      "seed": 92011,
+      "flip_seed": 9201101,
+      "truncation_seed": 9201102
+    },
+    {
+      "model": "impartial_culture",
+      "replicate": 12,
+      "seed": 92012,
+      "flip_seed": 9201201,
+      "truncation_seed": 9201202
+    },
+    {
+      "model": "impartial_culture",
+      "replicate": 13,
+      "seed": 92013,
+      "flip_seed": 9201301,
+      "truncation_seed": 9201302
+    },
+    {
+      "model": "impartial_culture",
+      "replicate": 14,
+      "seed": 92014,
+      "flip_seed": 9201401,
+      "truncation_seed": 9201402
+    },
+    {
+      "model": "impartial_culture",
+      "replicate": 15,
+      "seed": 92015,
+      "flip_seed": 9201501,
+      "truncation_seed": 9201502
+    },
+    {
+      "model": "impartial_culture",
+      "replicate": 16,
+      "seed": 92016,
+      "flip_seed": 9201601,
+      "truncation_seed": 9201602
+    },
+    {
+      "model": "impartial_culture",
+      "replicate": 17,
+      "seed": 92017,
+      "flip_seed": 9201701,
+      "truncation_seed": 9201702
+    },
+    {
+      "model": "impartial_culture",
+      "replicate": 18,
+      "seed": 92018,
+      "flip_seed": 9201801,
+      "truncation_seed": 9201802
+    },
+    {
+      "model": "impartial_culture",
+      "replicate": 19,
+      "seed": 92019,
+      "flip_seed": 9201901,
+      "truncation_seed": 9201902
+    },
+    {
+      "model": "impartial_culture",
+      "replicate": 20,
+      "seed": 92020,
+      "flip_seed": 9202001,
+      "truncation_seed": 9202002
+    },
+    {
+      "model": "impartial_culture",
+      "replicate": 21,
+      "seed": 92021,
+      "flip_seed": 9202101,
+      "truncation_seed": 9202102
+    },
+    {
+      "model": "impartial_culture",
+      "replicate": 22,
+      "seed": 92022,
+      "flip_seed": 9202201,
+      "truncation_seed": 9202202
+    },
+    {
+      "model": "impartial_culture",
+      "replicate": 23,
+      "seed": 92023,
+      "flip_seed": 9202301,
+      "truncation_seed": 9202302
+    },
+    {
+      "model": "impartial_culture",
+      "replicate": 24,
+      "seed": 92024,
+      "flip_seed": 9202401,
+      "truncation_seed": 9202402
+    },
+    {
+      "model": "impartial_culture",
+      "replicate": 25,
+      "seed": 92025,
+      "flip_seed": 9202501,
+      "truncation_seed": 9202502
+    },
+    {
+      "model": "impartial_culture",
+      "replicate": 26,
+      "seed": 92026,
+      "flip_seed": 9202601,
+      "truncation_seed": 9202602
+    },
+    {
+      "model": "impartial_culture",
+      "replicate": 27,
+      "seed": 92027,
+      "flip_seed": 9202701,
+      "truncation_seed": 9202702
+    },
+    {
+      "model": "impartial_culture",
+      "replicate": 28,
+      "seed": 92028,
+      "flip_seed": 9202801,
+      "truncation_seed": 9202802
+    },
+    {
+      "model": "impartial_culture",
+      "replicate": 29,
+      "seed": 92029,
+      "flip_seed": 9202901,
+      "truncation_seed": 9202902
+    },
+    {
+      "model": "impartial_culture",
+      "replicate": 30,
+      "seed": 92030,
+      "flip_seed": 9203001,
+      "truncation_seed": 9203002
+    },
+    {
+      "model": "impartial_culture",
+      "replicate": 31,
+      "seed": 92031,
+      "flip_seed": 9203101,
+      "truncation_seed": 9203102
+    },
+    {
+      "model": "impartial_culture",
+      "replicate": 32,
+      "seed": 92032,
+      "flip_seed": 9203201,
+      "truncation_seed": 9203202
+    },
+    {
+      "model": "impartial_culture",
+      "replicate": 33,
+      "seed": 92033,
+      "flip_seed": 9203301,
+      "truncation_seed": 9203302
+    },
+    {
+      "model": "impartial_culture",
+      "replicate": 34,
+      "seed": 92034,
+      "flip_seed": 9203401,
+      "truncation_seed": 9203402
+    },
+    {
+      "model": "impartial_culture",
+      "replicate": 35,
+      "seed": 92035,
+      "flip_seed": 9203501,
+      "truncation_seed": 9203502
+    },
+    {
+      "model": "impartial_culture",
+      "replicate": 36,
+      "seed": 92036,
+      "flip_seed": 9203601,
+      "truncation_seed": 9203602
+    },
+    {
+      "model": "impartial_culture",
+      "replicate": 37,
+      "seed": 92037,
+      "flip_seed": 9203701,
+      "truncation_seed": 9203702
+    },
+    {
+      "model": "impartial_culture",
+      "replicate": 38,
+      "seed": 92038,
+      "flip_seed": 9203801,
+      "truncation_seed": 9203802
+    },
+    {
+      "model": "impartial_culture",
+      "replicate": 39,
+      "seed": 92039,
+      "flip_seed": 9203901,
+      "truncation_seed": 9203902
+    }
+  ],
+  "started_utc": "2026-12-08T04:17:35.524842+00:00",
+  "ended_utc": "2026-12-08T04:17:43.297182+00:00",
+  "wall_seconds": 7.77234,
+  "python": "3.11.14",
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "versions": {
+    "numpy": "2.4.2",
+    "scipy": "1.17.1",
+    "matplotlib": "3.10.8",
+    "pandas": "3.0.0"
+  },
+  "git_commit": "c573f3777ede3204dd20ea2f6fb14acf3690465b",
+  "sources": {
+    "method/__init__.py": "cc2e3a26a8c8e5ae2bd147f6d42c0a1484cf8922a52f05f78c7c777867c4988c",
+    "method/api.py": "4c7a504342d5805b80337e5466f027ca13e189b4ad5d8a6cc9b92a8634a68e33",
+    "method/axioms/__init__.py": "d819494d28ee56d4a5497a923fe4a03dc911d8374caf692c7ac0948b2c16a474",
+    "method/axioms/diversity.py": "d3bc744bf9c972b965e8fdf4712bb38186a0c2b1cec747dd54b4fd60afe1f422",
+    "method/axioms/endogenous/__init__.py": "f05823de218cfcf787ca8552d940afb7980c66640ed317485f0655bdeffa3586",
+    "method/axioms/endogenous/_checks.py": "7a945d95836d530964d619d39e91b6309386fff1b86e1dc866f7ef56e1e438f6",
+    "method/axioms/exogenous.py": "f9bf2161773b6b2463a88d2da852e20cf82d3f51ae4d32c8aa2eac38f38b374a",
+    "method/core/__init__.py": "0d8927562fb1bf840305295cfa9684dd3d5dc9138dab5ba4e4a49251decd3747",
+    "method/core/instance.py": "1dcfeaee8002427b39c376f07bb38c23a57d0e0246e6ee5ebb5afe9421803208",
+    "method/core/registry.py": "c5123e69377dcf381597b00a00cd2bbcd44383cd1e89be375b112da19d98fcf5",
+    "method/core/results.py": "bd167e38e3f75a2b8699c9a3271c976de25f3c0cd87663179c7c7c1793d59759",
+    "method/core/thresholds.py": "7216a3121babcc8e41f768efca2031f9b640911373aaad7d39704adf57e80704",
+    "method/objectives/__init__.py": "dc7ecdfdba8b34bd1a3ecab1dd6cbeae8fba4b627464771e5f0b571f4dff36ee",
+    "method/objectives/basic.py": "479d034f439daa620e2ca206130b716fe53cf10ded83ac882d802af5ecb01ad6",
+    "method/objectives/metrics.py": "a7f254ba5fd227ed356b803186580dab3539f05d2ef9e6065aa27f2ef51567c9",
+    "method/objectives/thiele.py": "cbfe8db48f7866356b7bd5f5ded5ee786f92542199721b2be6e6ca1199b683a3",
+    "method/optimize/__init__.py": "c05a38e5fa76091e019bdee3217ae85da33b377cf1ac1456ff3519629d4c904c",
+    "method/optimize/brute.py": "1e700e1c122211f00d32d1b706491ae451f81ba85f0b0df6f7b3d4c8d4b213b9",
+    "method/optimize/explain.py": "69ee4d1527b7030563800c4123644d2b20e6f6ee8ef462876d8a6836cf060a29",
+    "method/optimize/frontier.py": "c8836b6c19bcccf02dbe5380554fc16453e6e77bd59ac56f022d069e16755e7a",
+    "method/optimize/ilp.py": "06da9f0abdd6d62572fc957a9d9eb24650cebedfbab4fd60deb1d7cc18e995f7",
+    "method/optimize/price.py": "485bd5aad19c36fc184fbdf1f4c795b5f0b7b4e50c5bd7110bc73585712bd42f",
+    "method/rules/__init__.py": "16a97d93a5072299f47140552f8678d458f4a6878f985ec7cb7c3a9f9e87fc75",
+    "method/rules/av.py": "b7cd4ed225bae21c0c9b4a1f773443421752bc869887bbe98f543627cc11dd4c",
+    "method/rules/cc.py": "ea7d85fdf2c1ee4a54f39711d5672456769923a31a6e34532dfdd917b6094503",
+    "method/rules/completion.py": "6f382aed3574b932fffc830783410424986ad03bdbac9db5fc812eb72eb72b33",
+    "method/rules/div.py": "79aa3768c0c4a55b9838edff0c1785dd27af38814ea70790161eda4a555f3659",
+    "method/rules/exo.py": "af55d97cb2ee3ee9c4e402e7d8042ce5ecde927b1c97a4ec319052b90bbfccda",
+    "method/rules/gcr.py": "9dd423e6fd8801c6da6e14702a07efc2a27c3bd9efcb484e03dab4429e45e44b",
+    "method/rules/gjcr.py": "18d9eb6260e0b4198690c443108dd21453b5c00679e1355864af8042f4ce86ff",
+    "method/rules/greedy_cc.py": "a3acfa07bdc3caeb416d9833d5f2a34a311a8c50e2f3c66aa4853ade0f126d61",
+    "method/rules/mes.py": "a8472279a4fee40c546d390efa2f1dfb8e85bfbeb61650eae3fceb82715e099b",
+    "method/rules/phragmen.py": "11f762729c1e6d72371e46320ae572f523f864b724a202162057eef01811041e",
+    "method/rules/random.py": "671840eadaf05e89fdb8d34cba4b59c1d131632c72cc31f4f11981798ba2475b",
+    "method/rules/thiele.py": "cb5566add13e8a20f7c9e06576095c458891ef56ff4d0b650b8a794dc098afbe",
+    "synthetic_exp/common.py": "3df69184cd0c07d9fa508e7249dab760e061d7c5486e1a7f31f977c7efe2451f",
+    "synthetic_exp/experiments/e09_noise.py": "aaef19299bda222467704439f8eb9b55d80c789ffcc7ab03b49bc079072c98f5",
+    "synthetic_exp/generators/__init__.py": "34b17fc01cd03ce28a0f897f4465da4698ffd29e5ab93c191a8221c30b65cd03",
+    "synthetic_exp/generators/_sampling.py": "28cfb82edb6e302bd6a6f20ce1075826f16f70f6d554882f71c6b1e283c11a61",
+    "synthetic_exp/generators/attributes.py": "b4e1c00d233353562ee6bc805a234b6758aa4aa04ebb4db6588fec1a7e46c012",
+    "synthetic_exp/generators/perturb.py": "e851d2452a2752799aabb56c5f080c9aae52dc8a8757f8bf37c55b63f33badd8",
+    "synthetic_exp/generators/random_models.py": "c68368fff7f44f7c4a20e10d46a7550e7549bf01d4f56d704e64350bb07e1610",
+    "synthetic_exp/generators/worst_case.py": "781dcc8a5a894ca47125691e89acb3aa4c96010f951b2663b8ebb694200a1372",
+    "synthetic_exp/plotting.py": "76c1e087ce6bbbaf1e56d5d486dd1e2265511befd862cf37919a3bbc3d317d45"
+  },
+  "extra": {
+    "workers": 4,
+    "statuses": {
+      "ok": 12480
+    }
+  }
+}

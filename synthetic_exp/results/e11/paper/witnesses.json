@@ -1,0 +1,2767 @@
+{
+  "sw/jr/k2": {
+    "kind": "price",
+    "status": "ok",
+    "objective": "sw",
+    "axiom": "jr",
+    "instance": {
+      "num_candidates": 3,
+      "k": 2,
+      "approvals": [
+        [
+          0
+        ]
+      ],
+      "voter_attributes": {},
+      "candidate_attributes": {},
+      "candidate_names": null,
+      "meta": {}
+    },
+    "seed": 11000000,
+    "restart": 0,
+    "unconstrained_committee": [
+      0,
+      1
+    ],
+    "constrained_committee": [
+      0,
+      1
+    ],
+    "unconstrained_value": 1,
+    "constrained_value": 1,
+    "price_numerator": 1,
+    "price_denominator": 1,
+    "exact_price": "1"
+  },
+  "sw/pjr/k2": {
+    "kind": "price",
+    "status": "ok",
+    "objective": "sw",
+    "axiom": "pjr",
+    "instance": {
+      "num_candidates": 3,
+      "k": 2,
+      "approvals": [
+        [
+          2
+        ]
+      ],
+      "voter_attributes": {},
+      "candidate_attributes": {},
+      "candidate_names": null,
+      "meta": {}
+    },
+    "seed": 11100000,
+    "restart": 0,
+    "unconstrained_committee": [
+      0,
+      2
+    ],
+    "constrained_committee": [
+      0,
+      2
+    ],
+    "unconstrained_value": 1,
+    "constrained_value": 1,
+    "price_numerator": 1,
+    "price_denominator": 1,
+    "exact_price": "1"
+  },
+  "sw/ejr/k2": {
+    "kind": "price",
+    "status": "ok",
+    "objective": "sw",
+    "axiom": "ejr",
+    "instance": {
+      "num_candidates": 3,
+      "k": 2,
+      "approvals": [
+        [
+          0,
+          2
+        ]
+      ],
+      "voter_attributes": {},
+      "candidate_attributes": {},
+      "candidate_names": null,
+      "meta": {}
+    },
+    "seed": 11200000,
+    "restart": 0,
+    "unconstrained_committee": [
+      0,
+      2
+    ],
+    "constrained_committee": [
+      0,
+      2
+    ],
+    "unconstrained_value": 2,
+    "constrained_value": 2,
+    "price_numerator": 1,
+    "price_denominator": 1,
+    "exact_price": "1"
+  },
+  "sw/pjr+/k2": {
+    "kind": "price",
+    "status": "ok",
+    "objective": "sw",
+    "axiom": "pjr+",
+    "instance": {
+      "num_candidates": 3,
+      "k": 2,
+      "approvals": [
+        [
+          0
+        ]
+      ],
+      "voter_attributes": {},
+      "candidate_attributes": {},
+      "candidate_names": null,
+      "meta": {}
+    },
+    "seed": 11300000,
+    "restart": 0,
+    "unconstrained_committee": [
+      0,
+      1
+    ],
+    "constrained_committee": [
+      0,
+      1
+    ],
+    "unconstrained_value": 1,
+    "constrained_value": 1,
+    "price_numerator": 1,
+    "price_denominator": 1,
+    "exact_price": "1"
+  },
+  "sw/ejr+/k2": {
+    "kind": "price",
+    "status": "ok",
+    "objective": "sw",
+    "axiom": "ejr+",
+    "instance": {
+      "num_candidates": 3,
+      "k": 2,
+      "approvals": [
+        [
+          0,
+          2
+        ]
+      ],
+      "voter_attributes": {},
+      "candidate_attributes": {},
+      "candidate_names": null,
+      "meta": {}
+    },
+    "seed": 11400000,
+    "restart": 0,
+    "unconstrained_committee": [
+      0,
+      2
+    ],
+    "constrained_committee": [
+      0,
+      2
+    ],
+    "unconstrained_value": 2,
+    "constrained_value": 2,
+    "price_numerator": 1,
+    "price_denominator": 1,
+    "exact_price": "1"
+  },
+  "sw/fpjr/k2": {
+    "kind": "price",
+    "status": "ok",
+    "objective": "sw",
+    "axiom": "fpjr",
+    "instance": {
+      "num_candidates": 3,
+      "k": 2,
+      "approvals": [
+        [
+          1
+        ]
+      ],
+      "voter_attributes": {},
+      "candidate_attributes": {},
+      "candidate_names": null,
+      "meta": {}
+    },
+    "seed": 11500000,
+    "restart": 0,
+    "unconstrained_committee": [
+      0,
+      1
+    ],
+    "constrained_committee": [
+      0,
+      1
+    ],
+    "unconstrained_value": 1,
+    "constrained_value": 1,
+    "price_numerator": 1,
+    "price_denominator": 1,
+    "exact_price": "1"
+  },
+  "sw/fjr/k2": {
+    "kind": "price",
+    "status": "ok",
+    "objective": "sw",
+    "axiom": "fjr",
+    "instance": {
+      "num_candidates": 3,
+      "k": 2,
+      "approvals": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "voter_attributes": {},
+      "candidate_attributes": {},
+      "candidate_names": null,
+      "meta": {}
+    },
+    "seed": 11600000,
+    "restart": 0,
+    "unconstrained_committee": [
+      0,
+      1
+    ],
+    "constrained_committee": [
+      0,
+      1
+    ],
+    "unconstrained_value": 2,
+    "constrained_value": 2,
+    "price_numerator": 1,
+    "price_denominator": 1,
+    "exact_price": "1"
+  },
+  "sw/exo+jr/k2": {
+    "kind": "price",
+    "status": "ok",
+    "objective": "sw",
+    "axiom": "exo+jr",
+    "instance": {
+      "num_candidates": 3,
+      "k": 2,
+      "approvals": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2
+        ],
+        [],
+        [],
+        []
+      ],
+      "voter_attributes": {
+        "group": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "candidate_attributes": {},
+      "candidate_names": null,
+      "meta": {}
+    },
+    "seed": 11700006,
+    "restart": 6,
+    "unconstrained_committee": [
+      0,
+      1
+    ],
+    "constrained_committee": [
+      0,
+      2
+    ],
+    "unconstrained_value": 8,
+    "constrained_value": 5,
+    "price_numerator": 8,
+    "price_denominator": 5,
+    "exact_price": "8/5"
+  },
+  "cov/jr/k2": {
+    "kind": "price",
+    "status": "ok",
+    "objective": "cov",
+    "axiom": "jr",
+    "instance": {
+      "num_candidates": 3,
+      "k": 2,
+      "approvals": [
+        [
+          2
+        ]
+      ],
+      "voter_attributes": {},
+      "candidate_attributes": {},
+      "candidate_names": null,
+      "meta": {}
+    },
+    "seed": 11800000,
+    "restart": 0,
+    "unconstrained_committee": [
+      0,
+      2
+    ],
+    "constrained_committee": [
+      0,
+      2
+    ],
+    "unconstrained_value": 1,
+    "constrained_value": 1,
+    "price_numerator": 1,
+    "price_denominator": 1,
+    "exact_price": "1"
+  },
+  "cov/pjr/k2": {
+    "kind": "price",
+    "status": "ok",
+    "objective": "cov",
+    "axiom": "pjr",
+    "instance": {
+      "num_candidates": 3,
+      "k": 2,
+      "approvals": [
+        []
+      ],
+      "voter_attributes": {},
+      "candidate_attributes": {},
+      "candidate_names": null,
+      "meta": {}
+    },
+    "seed": 11900000,
+    "restart": 0,
+    "unconstrained_committee": [
+      0,
+      1
+    ],
+    "constrained_committee": [
+      0,
+      1
+    ],
+    "unconstrained_value": 0,
+    "constrained_value": 0,
+    "price_numerator": 1,
+    "price_denominator": 1,
+    "exact_price": "1"
+  },
+  "cov/ejr/k2": {
+    "kind": "price",
+    "status": "ok",
+    "objective": "cov",
+    "axiom": "ejr",
+    "instance": {
+      "num_candidates": 3,
+      "k": 2,
+      "approvals": [
+        []
+      ],
+      "voter_attributes": {},
+      "candidate_attributes": {},
+      "candidate_names": null,
+      "meta": {}
+    },
+    "seed": 12000000,
+    "restart": 0,
+    "unconstrained_committee": [
+      0,
+      1
+    ],
+    "constrained_committee": [
+      0,
+      1
+    ],
+    "unconstrained_value": 0,
+    "constrained_value": 0,
+    "price_numerator": 1,
+    "price_denominator": 1,
+    "exact_price": "1"
+  },
+  "cov/pjr+/k2": {
+    "kind": "price",
+    "status": "ok",
+    "objective": "cov",
+    "axiom": "pjr+",
+    "instance": {
+      "num_candidates": 3,
+      "k": 2,
+      "approvals": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "voter_attributes": {},
+      "candidate_attributes": {},
+      "candidate_names": null,
+      "meta": {}
+    },
+    "seed": 12100000,
+    "restart": 0,
+    "unconstrained_committee": [
+      0,
+      1
+    ],
+    "constrained_committee": [
+      0,
+      1
+    ],
+    "unconstrained_value": 1,
+    "constrained_value": 1,
+    "price_numerator": 1,
+    "price_denominator": 1,
+    "exact_price": "1"
+  },
+  "cov/ejr+/k2": {
+    "kind": "price",
+    "status": "ok",
+    "objective": "cov",
+    "axiom": "ejr+",
+    "instance": {
+      "num_candidates": 3,
+      "k": 2,
+      "approvals": [
+        [
+          0,
+          2
+        ]
+      ],
+      "voter_attributes": {},
+      "candidate_attributes": {},
+      "candidate_names": null,
+      "meta": {}
+    },
+    "seed": 12200000,
+    "restart": 0,
+    "unconstrained_committee": [
+      0,
+      1
+    ],
+    "constrained_committee": [
+      0,
+      2
+    ],
+    "unconstrained_value": 1,
+    "constrained_value": 1,
+    "price_numerator": 1,
+    "price_denominator": 1,
+    "exact_price": "1"
+  },
+  "cov/fpjr/k2": {
+    "kind": "price",
+    "status": "ok",
+    "objective": "cov",
+    "axiom": "fpjr",
+    "instance": {
+      "num_candidates": 3,
+      "k": 2,
+      "approvals": [
+        []
+      ],
+      "voter_attributes": {},
+      "candidate_attributes": {},
+      "candidate_names": null,
+      "meta": {}
+    },
+    "seed": 12300000,
+    "restart": 0,
+    "unconstrained_committee": [
+      0,
+      1
+    ],
+    "constrained_committee": [
+      0,
+      1
+    ],
+    "unconstrained_value": 0,
+    "constrained_value": 0,
+    "price_numerator": 1,
+    "price_denominator": 1,
+    "exact_price": "1"
+  },
+  "cov/fjr/k2": {
+    "kind": "price",
+    "status": "ok",
+    "objective": "cov",
+    "axiom": "fjr",
+    "instance": {
+      "num_candidates": 3,
+      "k": 2,
+      "approvals": [
+        [
+          2
+        ]
+      ],
+      "voter_attributes": {},
+      "candidate_attributes": {},
+      "candidate_names": null,
+      "meta": {}
+    },
+    "seed": 12400000,
+    "restart": 0,
+    "unconstrained_committee": [
+      0,
+      2
+    ],
+    "constrained_committee": [
+      0,
+      2
+    ],
+    "unconstrained_value": 1,
+    "constrained_value": 1,
+    "price_numerator": 1,
+    "price_denominator": 1,
+    "exact_price": "1"
+  },
+  "cov/exo/k2": {
+    "kind": "price",
+    "status": "ok",
+    "objective": "cov",
+    "axiom": "exo",
+    "instance": {
+      "num_candidates": 3,
+      "k": 2,
+      "approvals": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2
+        ],
+        [
+          2
+        ],
+        [
+          2
+        ]
+      ],
+      "voter_attributes": {
+        "group": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "candidate_attributes": {},
+      "candidate_names": null,
+      "meta": {}
+    },
+    "seed": 12500719,
+    "restart": 719,
+    "unconstrained_committee": [
+      0,
+      2
+    ],
+    "constrained_committee": [
+      0,
+      1
+    ],
+    "unconstrained_value": 7,
+    "constrained_value": 4,
+    "price_numerator": 7,
+    "price_denominator": 4,
+    "exact_price": "7/4"
+  },
+  "sw/jr/k3": {
+    "kind": "price",
+    "status": "ok",
+    "objective": "sw",
+    "axiom": "jr",
+    "instance": {
+      "num_candidates": 4,
+      "k": 3,
+      "approvals": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "voter_attributes": {},
+      "candidate_attributes": {},
+      "candidate_names": null,
+      "meta": {}
+    },
+    "seed": 12600001,
+    "restart": 1,
+    "unconstrained_committee": [
+      0,
+      1,
+      2
+    ],
+    "constrained_committee": [
+      0,
+      1,
+      3
+    ],
+    "unconstrained_value": 6,
+    "constrained_value": 5,
+    "price_numerator": 6,
+    "price_denominator": 5,
+    "exact_price": "6/5"
+  },
+  "sw/pjr/k3": {
+    "kind": "price",
+    "status": "ok",
+    "objective": "sw",
+    "axiom": "pjr",
+    "instance": {
+      "num_candidates": 4,
+      "k": 3,
+      "approvals": [
+        [
+          3
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "voter_attributes": {},
+      "candidate_attributes": {},
+      "candidate_names": null,
+      "meta": {}
+    },
+    "seed": 12700000,
+    "restart": 0,
+    "unconstrained_committee": [
+      0,
+      1,
+      2
+    ],
+    "constrained_committee": [
+      0,
+      1,
+      3
+    ],
+    "unconstrained_value": 6,
+    "constrained_value": 5,
+    "price_numerator": 6,
+    "price_denominator": 5,
+    "exact_price": "6/5"
+  },
+  "sw/ejr/k3": {
+    "kind": "price",
+    "status": "ok",
+    "objective": "sw",
+    "axiom": "ejr",
+    "instance": {
+      "num_candidates": 4,
+      "k": 3,
+      "approvals": [
+        [
+          3
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "voter_attributes": {},
+      "candidate_attributes": {},
+      "candidate_names": null,
+      "meta": {}
+    },
+    "seed": 12800000,
+    "restart": 0,
+    "unconstrained_committee": [
+      0,
+      1,
+      2
+    ],
+    "constrained_committee": [
+      0,
+      1,
+      3
+    ],
+    "unconstrained_value": 6,
+    "constrained_value": 5,
+    "price_numerator": 6,
+    "price_denominator": 5,
+    "exact_price": "6/5"
+  },
+  "sw/pjr+/k3": {
+    "kind": "price",
+    "status": "ok",
+    "objective": "sw",
+    "axiom": "pjr+",
+    "instance": {
+      "num_candidates": 4,
+      "k": 3,
+      "approvals": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "voter_attributes": {},
+      "candidate_attributes": {},
+      "candidate_names": null,
+      "meta": {}
+    },
+    "seed": 12900001,
+    "restart": 1,
+    "unconstrained_committee": [
+      0,
+      1,
+      2
+    ],
+    "constrained_committee": [
+      0,
+      1,
+      3
+    ],
+    "unconstrained_value": 6,
+    "constrained_value": 5,
+    "price_numerator": 6,
+    "price_denominator": 5,
+    "exact_price": "6/5"
+  },
+  "sw/ejr+/k3": {
+    "kind": "price",
+    "status": "ok",
+    "objective": "sw",
+    "axiom": "ejr+",
+    "instance": {
+      "num_candidates": 4,
+      "k": 3,
+      "approvals": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "voter_attributes": {},
+      "candidate_attributes": {},
+      "candidate_names": null,
+      "meta": {}
+    },
+    "seed": 13000001,
+    "restart": 1,
+    "unconstrained_committee": [
+      0,
+      1,
+      2
+    ],
+    "constrained_committee": [
+      0,
+      1,
+      3
+    ],
+    "unconstrained_value": 6,
+    "constrained_value": 5,
+    "price_numerator": 6,
+    "price_denominator": 5,
+    "exact_price": "6/5"
+  },
+  "sw/fpjr/k3": {
+    "kind": "price",
+    "status": "ok",
+    "objective": "sw",
+    "axiom": "fpjr",
+    "instance": {
+      "num_candidates": 4,
+      "k": 3,
+      "approvals": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "voter_attributes": {},
+      "candidate_attributes": {},
+      "candidate_names": null,
+      "meta": {}
+    },
+    "seed": 13100001,
+    "restart": 1,
+    "unconstrained_committee": [
+      0,
+      1,
+      2
+    ],
+    "constrained_committee": [
+      0,
+      1,
+      3
+    ],
+    "unconstrained_value": 6,
+    "constrained_value": 5,
+    "price_numerator": 6,
+    "price_denominator": 5,
+    "exact_price": "6/5"
+  },
+  "sw/fjr/k3": {
+    "kind": "price",
+    "status": "ok",
+    "objective": "sw",
+    "axiom": "fjr",
+    "instance": {
+      "num_candidates": 4,
+      "k": 3,
+      "approvals": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          1
+        ],
+        [
+          0,
+          2,
+          3
+        ]
+      ],
+      "voter_attributes": {},
+      "candidate_attributes": {},
+      "candidate_names": null,
+      "meta": {}
+    },
+    "seed": 13200000,
+    "restart": 0,
+    "unconstrained_committee": [
+      0,
+      2,
+      3
+    ],
+    "constrained_committee": [
+      0,
+      1,
+      2
+    ],
+    "unconstrained_value": 6,
+    "constrained_value": 5,
+    "price_numerator": 6,
+    "price_denominator": 5,
+    "exact_price": "6/5"
+  },
+  "sw/exo+jr/k3": {
+    "kind": "price",
+    "status": "ok",
+    "objective": "sw",
+    "axiom": "exo+jr",
+    "instance": {
+      "num_candidates": 5,
+      "k": 3,
+      "approvals": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          3
+        ],
+        [],
+        [
+          4
+        ],
+        []
+      ],
+      "voter_attributes": {
+        "group": [
+          0,
+          0,
+          1,
+          1,
+          2,
+          2
+        ]
+      },
+      "candidate_attributes": {},
+      "candidate_names": null,
+      "meta": {}
+    },
+    "seed": 13300005,
+    "restart": 5,
+    "unconstrained_committee": [
+      0,
+      1,
+      2
+    ],
+    "constrained_committee": [
+      0,
+      3,
+      4
+    ],
+    "unconstrained_value": 6,
+    "constrained_value": 4,
+    "price_numerator": 3,
+    "price_denominator": 2,
+    "exact_price": "3/2"
+  },
+  "cov/jr/k3": {
+    "kind": "price",
+    "status": "ok",
+    "objective": "cov",
+    "axiom": "jr",
+    "instance": {
+      "num_candidates": 4,
+      "k": 3,
+      "approvals": [
+        [
+          0,
+          2,
+          3
+        ]
+      ],
+      "voter_attributes": {},
+      "candidate_attributes": {},
+      "candidate_names": null,
+      "meta": {}
+    },
+    "seed": 13400000,
+    "restart": 0,
+    "unconstrained_committee": [
+      0,
+      1,
+      2
+    ],
+    "constrained_committee": [
+      0,
+      1,
+      2
+    ],
+    "unconstrained_value": 1,
+    "constrained_value": 1,
+    "price_numerator": 1,
+    "price_denominator": 1,
+    "exact_price": "1"
+  },
+  "cov/pjr/k3": {
+    "kind": "price",
+    "status": "ok",
+    "objective": "cov",
+    "axiom": "pjr",
+    "instance": {
+      "num_candidates": 4,
+      "k": 3,
+      "approvals": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "voter_attributes": {},
+      "candidate_attributes": {},
+      "candidate_names": null,
+      "meta": {}
+    },
+    "seed": 13500000,
+    "restart": 0,
+    "unconstrained_committee": [
+      0,
+      2,
+      3
+    ],
+    "constrained_committee": [
+      0,
+      1,
+      2
+    ],
+    "unconstrained_value": 6,
+    "constrained_value": 5,
+    "price_numerator": 6,
+    "price_denominator": 5,
+    "exact_price": "6/5"
+  },
+  "cov/ejr/k3": {
+    "kind": "price",
+    "status": "ok",
+    "objective": "cov",
+    "axiom": "ejr",
+    "instance": {
+      "num_candidates": 4,
+      "k": 3,
+      "approvals": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "voter_attributes": {},
+      "candidate_attributes": {},
+      "candidate_names": null,
+      "meta": {}
+    },
+    "seed": 13600000,
+    "restart": 0,
+    "unconstrained_committee": [
+      0,
+      2,
+      3
+    ],
+    "constrained_committee": [
+      0,
+      1,
+      2
+    ],
+    "unconstrained_value": 6,
+    "constrained_value": 5,
+    "price_numerator": 6,
+    "price_denominator": 5,
+    "exact_price": "6/5"
+  },
+  "cov/pjr+/k3": {
+    "kind": "price",
+    "status": "ok",
+    "objective": "cov",
+    "axiom": "pjr+",
+    "instance": {
+      "num_candidates": 4,
+      "k": 3,
+      "approvals": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "voter_attributes": {},
+      "candidate_attributes": {},
+      "candidate_names": null,
+      "meta": {}
+    },
+    "seed": 13700000,
+    "restart": 0,
+    "unconstrained_committee": [
+      0,
+      2,
+      3
+    ],
+    "constrained_committee": [
+      0,
+      1,
+      2
+    ],
+    "unconstrained_value": 6,
+    "constrained_value": 5,
+    "price_numerator": 6,
+    "price_denominator": 5,
+    "exact_price": "6/5"
+  },
+  "cov/ejr+/k3": {
+    "kind": "price",
+    "status": "ok",
+    "objective": "cov",
+    "axiom": "ejr+",
+    "instance": {
+      "num_candidates": 4,
+      "k": 3,
+      "approvals": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "voter_attributes": {},
+      "candidate_attributes": {},
+      "candidate_names": null,
+      "meta": {}
+    },
+    "seed": 13800000,
+    "restart": 0,
+    "unconstrained_committee": [
+      0,
+      2,
+      3
+    ],
+    "constrained_committee": [
+      0,
+      1,
+      2
+    ],
+    "unconstrained_value": 6,
+    "constrained_value": 5,
+    "price_numerator": 6,
+    "price_denominator": 5,
+    "exact_price": "6/5"
+  },
+  "cov/fpjr/k3": {
+    "kind": "price",
+    "status": "ok",
+    "objective": "cov",
+    "axiom": "fpjr",
+    "instance": {
+      "num_candidates": 4,
+      "k": 3,
+      "approvals": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "voter_attributes": {},
+      "candidate_attributes": {},
+      "candidate_names": null,
+      "meta": {}
+    },
+    "seed": 13900000,
+    "restart": 0,
+    "unconstrained_committee": [
+      0,
+      2,
+      3
+    ],
+    "constrained_committee": [
+      0,
+      1,
+      2
+    ],
+    "unconstrained_value": 6,
+    "constrained_value": 5,
+    "price_numerator": 6,
+    "price_denominator": 5,
+    "exact_price": "6/5"
+  },
+  "cov/fjr/k3": {
+    "kind": "price",
+    "status": "ok",
+    "objective": "cov",
+    "axiom": "fjr",
+    "instance": {
+      "num_candidates": 4,
+      "k": 3,
+      "approvals": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "voter_attributes": {},
+      "candidate_attributes": {},
+      "candidate_names": null,
+      "meta": {}
+    },
+    "seed": 14000000,
+    "restart": 0,
+    "unconstrained_committee": [
+      0,
+      2,
+      3
+    ],
+    "constrained_committee": [
+      0,
+      1,
+      2
+    ],
+    "unconstrained_value": 6,
+    "constrained_value": 5,
+    "price_numerator": 6,
+    "price_denominator": 5,
+    "exact_price": "6/5"
+  },
+  "cov/exo/k3": {
+    "kind": "price",
+    "status": "ok",
+    "objective": "cov",
+    "axiom": "exo",
+    "instance": {
+      "num_candidates": 5,
+      "k": 3,
+      "approvals": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          4
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          4
+        ],
+        [
+          3
+        ],
+        [
+          3
+        ]
+      ],
+      "voter_attributes": {
+        "group": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "candidate_attributes": {},
+      "candidate_names": null,
+      "meta": {}
+    },
+    "seed": 14100299,
+    "restart": 299,
+    "unconstrained_committee": [
+      0,
+      3,
+      4
+    ],
+    "constrained_committee": [
+      0,
+      1,
+      2
+    ],
+    "unconstrained_value": 7,
+    "constrained_value": 3,
+    "price_numerator": 7,
+    "price_denominator": 3,
+    "exact_price": "7/3"
+  },
+  "sw/jr/k4": {
+    "kind": "price",
+    "status": "ok",
+    "objective": "sw",
+    "axiom": "jr",
+    "instance": {
+      "num_candidates": 6,
+      "k": 4,
+      "approvals": [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ]
+      ],
+      "voter_attributes": {},
+      "candidate_attributes": {},
+      "candidate_names": null,
+      "meta": {
+        "generator": "lackner_skowron",
+        "n": 4,
+        "m": 6,
+        "k": 4,
+        "s": 2,
+        "optimal_sw": 8,
+        "optimal_sw_jr": 6,
+        "price_sw_jr": 1.3333333333333333
+      }
+    },
+    "seed": 14200000,
+    "restart": 0,
+    "unconstrained_committee": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "constrained_committee": [
+      0,
+      1,
+      4,
+      5
+    ],
+    "unconstrained_value": 8,
+    "constrained_value": 6,
+    "price_numerator": 4,
+    "price_denominator": 3,
+    "exact_price": "4/3"
+  },
+  "sw/pjr/k4": {
+    "kind": "price",
+    "status": "ok",
+    "objective": "sw",
+    "axiom": "pjr",
+    "instance": {
+      "num_candidates": 6,
+      "k": 4,
+      "approvals": [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ]
+      ],
+      "voter_attributes": {},
+      "candidate_attributes": {},
+      "candidate_names": null,
+      "meta": {
+        "generator": "lackner_skowron",
+        "n": 4,
+        "m": 6,
+        "k": 4,
+        "s": 2,
+        "optimal_sw": 8,
+        "optimal_sw_jr": 6,
+        "price_sw_jr": 1.3333333333333333
+      }
+    },
+    "seed": 14300000,
+    "restart": 0,
+    "unconstrained_committee": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "constrained_committee": [
+      0,
+      1,
+      4,
+      5
+    ],
+    "unconstrained_value": 8,
+    "constrained_value": 6,
+    "price_numerator": 4,
+    "price_denominator": 3,
+    "exact_price": "4/3"
+  },
+  "sw/ejr/k4": {
+    "kind": "price",
+    "status": "ok",
+    "objective": "sw",
+    "axiom": "ejr",
+    "instance": {
+      "num_candidates": 6,
+      "k": 4,
+      "approvals": [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ]
+      ],
+      "voter_attributes": {},
+      "candidate_attributes": {},
+      "candidate_names": null,
+      "meta": {
+        "generator": "lackner_skowron",
+        "n": 4,
+        "m": 6,
+        "k": 4,
+        "s": 2,
+        "optimal_sw": 8,
+        "optimal_sw_jr": 6,
+        "price_sw_jr": 1.3333333333333333
+      }
+    },
+    "seed": 14400000,
+    "restart": 0,
+    "unconstrained_committee": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "constrained_committee": [
+      0,
+      1,
+      4,
+      5
+    ],
+    "unconstrained_value": 8,
+    "constrained_value": 6,
+    "price_numerator": 4,
+    "price_denominator": 3,
+    "exact_price": "4/3"
+  },
+  "sw/pjr+/k4": {
+    "kind": "price",
+    "status": "ok",
+    "objective": "sw",
+    "axiom": "pjr+",
+    "instance": {
+      "num_candidates": 6,
+      "k": 4,
+      "approvals": [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ]
+      ],
+      "voter_attributes": {},
+      "candidate_attributes": {},
+      "candidate_names": null,
+      "meta": {
+        "generator": "lackner_skowron",
+        "n": 4,
+        "m": 6,
+        "k": 4,
+        "s": 2,
+        "optimal_sw": 8,
+        "optimal_sw_jr": 6,
+        "price_sw_jr": 1.3333333333333333
+      }
+    },
+    "seed": 14500000,
+    "restart": 0,
+    "unconstrained_committee": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "constrained_committee": [
+      0,
+      1,
+      4,
+      5
+    ],
+    "unconstrained_value": 8,
+    "constrained_value": 6,
+    "price_numerator": 4,
+    "price_denominator": 3,
+    "exact_price": "4/3"
+  },
+  "sw/ejr+/k4": {
+    "kind": "price",
+    "status": "ok",
+    "objective": "sw",
+    "axiom": "ejr+",
+    "instance": {
+      "num_candidates": 6,
+      "k": 4,
+      "approvals": [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ]
+      ],
+      "voter_attributes": {},
+      "candidate_attributes": {},
+      "candidate_names": null,
+      "meta": {
+        "generator": "lackner_skowron",
+        "n": 4,
+        "m": 6,
+        "k": 4,
+        "s": 2,
+        "optimal_sw": 8,
+        "optimal_sw_jr": 6,
+        "price_sw_jr": 1.3333333333333333
+      }
+    },
+    "seed": 14600000,
+    "restart": 0,
+    "unconstrained_committee": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "constrained_committee": [
+      0,
+      1,
+      4,
+      5
+    ],
+    "unconstrained_value": 8,
+    "constrained_value": 6,
+    "price_numerator": 4,
+    "price_denominator": 3,
+    "exact_price": "4/3"
+  },
+  "sw/fpjr/k4": {
+    "kind": "price",
+    "status": "ok",
+    "objective": "sw",
+    "axiom": "fpjr",
+    "instance": {
+      "num_candidates": 6,
+      "k": 4,
+      "approvals": [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ]
+      ],
+      "voter_attributes": {},
+      "candidate_attributes": {},
+      "candidate_names": null,
+      "meta": {
+        "generator": "lackner_skowron",
+        "n": 4,
+        "m": 6,
+        "k": 4,
+        "s": 2,
+        "optimal_sw": 8,
+        "optimal_sw_jr": 6,
+        "price_sw_jr": 1.3333333333333333
+      }
+    },
+    "seed": 14700000,
+    "restart": 0,
+    "unconstrained_committee": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "constrained_committee": [
+      0,
+      1,
+      4,
+      5
+    ],
+    "unconstrained_value": 8,
+    "constrained_value": 6,
+    "price_numerator": 4,
+    "price_denominator": 3,
+    "exact_price": "4/3"
+  },
+  "sw/fjr/k4": {
+    "kind": "price",
+    "status": "ok",
+    "objective": "sw",
+    "axiom": "fjr",
+    "instance": {
+      "num_candidates": 6,
+      "k": 4,
+      "approvals": [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ]
+      ],
+      "voter_attributes": {},
+      "candidate_attributes": {},
+      "candidate_names": null,
+      "meta": {
+        "generator": "lackner_skowron",
+        "n": 4,
+        "m": 6,
+        "k": 4,
+        "s": 2,
+        "optimal_sw": 8,
+        "optimal_sw_jr": 6,
+        "price_sw_jr": 1.3333333333333333
+      }
+    },
+    "seed": 14800000,
+    "restart": 0,
+    "unconstrained_committee": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "constrained_committee": [
+      0,
+      1,
+      4,
+      5
+    ],
+    "unconstrained_value": 8,
+    "constrained_value": 6,
+    "price_numerator": 4,
+    "price_denominator": 3,
+    "exact_price": "4/3"
+  },
+  "sw/exo+jr/k4": {
+    "kind": "price",
+    "status": "ok",
+    "objective": "sw",
+    "axiom": "exo+jr",
+    "instance": {
+      "num_candidates": 6,
+      "k": 4,
+      "approvals": [
+        [
+          0,
+          2,
+          3,
+          4
+        ],
+        [
+          1
+        ],
+        [
+          0,
+          2,
+          3,
+          4
+        ],
+        [
+          5
+        ],
+        [],
+        [
+          0,
+          2,
+          3,
+          4
+        ],
+        [],
+        [
+          0,
+          2,
+          3,
+          4
+        ]
+      ],
+      "voter_attributes": {
+        "group": [
+          1,
+          0,
+          2,
+          0,
+          0,
+          2,
+          0,
+          2
+        ]
+      },
+      "candidate_attributes": {},
+      "candidate_names": null,
+      "meta": {}
+    },
+    "seed": 14900121,
+    "restart": 121,
+    "unconstrained_committee": [
+      0,
+      2,
+      3,
+      4
+    ],
+    "constrained_committee": [
+      0,
+      1,
+      2,
+      5
+    ],
+    "unconstrained_value": 16,
+    "constrained_value": 10,
+    "price_numerator": 8,
+    "price_denominator": 5,
+    "exact_price": "8/5"
+  },
+  "cov/jr/k4": {
+    "kind": "price",
+    "status": "ok",
+    "objective": "cov",
+    "axiom": "jr",
+    "instance": {
+      "num_candidates": 5,
+      "k": 4,
+      "approvals": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      ],
+      "voter_attributes": {},
+      "candidate_attributes": {},
+      "candidate_names": null,
+      "meta": {}
+    },
+    "seed": 15000010,
+    "restart": 10,
+    "unconstrained_committee": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "constrained_committee": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "unconstrained_value": 1,
+    "constrained_value": 1,
+    "price_numerator": 1,
+    "price_denominator": 1,
+    "exact_price": "1"
+  },
+  "cov/pjr/k4": {
+    "kind": "price",
+    "status": "ok",
+    "objective": "cov",
+    "axiom": "pjr",
+    "instance": {
+      "num_candidates": 6,
+      "k": 4,
+      "approvals": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ]
+      ],
+      "voter_attributes": {},
+      "candidate_attributes": {},
+      "candidate_names": null,
+      "meta": {}
+    },
+    "seed": 15100001,
+    "restart": 1,
+    "unconstrained_committee": [
+      0,
+      2,
+      4,
+      5
+    ],
+    "constrained_committee": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "unconstrained_value": 6,
+    "constrained_value": 5,
+    "price_numerator": 6,
+    "price_denominator": 5,
+    "exact_price": "6/5"
+  },
+  "cov/ejr/k4": {
+    "kind": "price",
+    "status": "ok",
+    "objective": "cov",
+    "axiom": "ejr",
+    "instance": {
+      "num_candidates": 6,
+      "k": 4,
+      "approvals": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ]
+      ],
+      "voter_attributes": {},
+      "candidate_attributes": {},
+      "candidate_names": null,
+      "meta": {}
+    },
+    "seed": 15200001,
+    "restart": 1,
+    "unconstrained_committee": [
+      0,
+      2,
+      4,
+      5
+    ],
+    "constrained_committee": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "unconstrained_value": 6,
+    "constrained_value": 5,
+    "price_numerator": 6,
+    "price_denominator": 5,
+    "exact_price": "6/5"
+  },
+  "cov/pjr+/k4": {
+    "kind": "price",
+    "status": "ok",
+    "objective": "cov",
+    "axiom": "pjr+",
+    "instance": {
+      "num_candidates": 6,
+      "k": 4,
+      "approvals": [
+        [
+          0,
+          1,
+          4
+        ],
+        [
+          0,
+          1,
+          4
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          5
+        ]
+      ],
+      "voter_attributes": {},
+      "candidate_attributes": {},
+      "candidate_names": null,
+      "meta": {}
+    },
+    "seed": 15300001,
+    "restart": 1,
+    "unconstrained_committee": [
+      0,
+      2,
+      3,
+      5
+    ],
+    "constrained_committee": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "unconstrained_value": 6,
+    "constrained_value": 5,
+    "price_numerator": 6,
+    "price_denominator": 5,
+    "exact_price": "6/5"
+  },
+  "cov/ejr+/k4": {
+    "kind": "price",
+    "status": "ok",
+    "objective": "cov",
+    "axiom": "ejr+",
+    "instance": {
+      "num_candidates": 6,
+      "k": 4,
+      "approvals": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          4
+        ],
+        [
+          0,
+          1,
+          4
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          5
+        ]
+      ],
+      "voter_attributes": {},
+      "candidate_attributes": {},
+      "candidate_names": null,
+      "meta": {}
+    },
+    "seed": 15400001,
+    "restart": 1,
+    "unconstrained_committee": [
+      0,
+      2,
+      3,
+      5
+    ],
+    "constrained_committee": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "unconstrained_value": 6,
+    "constrained_value": 5,
+    "price_numerator": 6,
+    "price_denominator": 5,
+    "exact_price": "6/5"
+  },
+  "cov/fpjr/k4": {
+    "kind": "price",
+    "status": "ok",
+    "objective": "cov",
+    "axiom": "fpjr",
+    "instance": {
+      "num_candidates": 6,
+      "k": 4,
+      "approvals": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          5
+        ]
+      ],
+      "voter_attributes": {},
+      "candidate_attributes": {},
+      "candidate_names": null,
+      "meta": {}
+    },
+    "seed": 15500001,
+    "restart": 1,
+    "unconstrained_committee": [
+      0,
+      2,
+      3,
+      5
+    ],
+    "constrained_committee": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "unconstrained_value": 6,
+    "constrained_value": 5,
+    "price_numerator": 6,
+    "price_denominator": 5,
+    "exact_price": "6/5"
+  },
+  "cov/fjr/k4": {
+    "kind": "price",
+    "status": "ok",
+    "objective": "cov",
+    "axiom": "fjr",
+    "instance": {
+      "num_candidates": 6,
+      "k": 4,
+      "approvals": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          2
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ]
+      ],
+      "voter_attributes": {},
+      "candidate_attributes": {},
+      "candidate_names": null,
+      "meta": {}
+    },
+    "seed": 15600001,
+    "restart": 1,
+    "unconstrained_committee": [
+      0,
+      2,
+      4,
+      5
+    ],
+    "constrained_committee": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "unconstrained_value": 6,
+    "constrained_value": 5,
+    "price_numerator": 6,
+    "price_denominator": 5,
+    "exact_price": "6/5"
+  },
+  "cov/exo/k4": {
+    "kind": "price",
+    "status": "ok",
+    "objective": "cov",
+    "axiom": "exo",
+    "instance": {
+      "num_candidates": 7,
+      "k": 4,
+      "approvals": [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ]
+      ],
+      "voter_attributes": {
+        "group": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "candidate_attributes": {},
+      "candidate_names": null,
+      "meta": {}
+    },
+    "seed": 15700719,
+    "restart": 719,
+    "unconstrained_committee": [
+      0,
+      4,
+      5,
+      6
+    ],
+    "constrained_committee": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "unconstrained_value": 8,
+    "constrained_value": 3,
+    "price_numerator": 8,
+    "price_denominator": 3,
+    "exact_price": "8/3"
+  },
+  "compatibility/jr/div": {
+    "kind": "compatibility",
+    "status": "ok",
+    "pair": [
+      "jr",
+      "div"
+    ],
+    "base_box": [
+      4,
+      4,
+      2
+    ],
+    "base_outcome": "incompatible",
+    "base_witness": {
+      "instance": {
+        "num_candidates": 2,
+        "k": 1,
+        "approvals": [
+          [
+            0
+          ]
+        ],
+        "voter_attributes": {},
+        "candidate_attributes": {
+          "class": [
+            "0",
+            "1"
+          ]
+        },
+        "candidate_names": null,
+        "meta": {}
+      },
+      "quotas": {
+        "class": {
+          "0": [
+            0,
+            0
+          ],
+          "1": [
+            0,
+            1
+          ]
+        }
+      },
+      "individual_committees": {
+        "jr": [
+          0
+        ],
+        "div": [
+          1
+        ]
+      },
+      "joint_committee": null,
+      "n": 1,
+      "m": 2,
+      "k": 1
+    },
+    "extended_box": [
+      5,
+      5,
+      3
+    ],
+    "outcome": "incompatible",
+    "witness": {
+      "instance": {
+        "num_candidates": 2,
+        "k": 1,
+        "approvals": [
+          [
+            0
+          ]
+        ],
+        "voter_attributes": {},
+        "candidate_attributes": {
+          "class": [
+            "0",
+            "1"
+          ]
+        },
+        "candidate_names": null,
+        "meta": {}
+      },
+      "quotas": {
+        "class": {
+          "0": [
+            0,
+            0
+          ],
+          "1": [
+            0,
+            1
+          ]
+        }
+      },
+      "individual_committees": {
+        "jr": [
+          0
+        ],
+        "div": [
+          1
+        ]
+      },
+      "joint_committee": null,
+      "n": 1,
+      "m": 2,
+      "k": 1
+    }
+  },
+  "compatibility/exo/div": {
+    "kind": "compatibility",
+    "status": "ok",
+    "pair": [
+      "exo",
+      "div"
+    ],
+    "base_box": [
+      4,
+      4,
+      2
+    ],
+    "base_outcome": "incompatible",
+    "base_witness": {
+      "instance": {
+        "num_candidates": 2,
+        "k": 1,
+        "approvals": [
+          [
+            0
+          ]
+        ],
+        "voter_attributes": {
+          "group": [
+            "0"
+          ]
+        },
+        "candidate_attributes": {
+          "class": [
+            "0",
+            "1"
+          ]
+        },
+        "candidate_names": null,
+        "meta": {}
+      },
+      "quotas": {
+        "class": {
+          "0": [
+            0,
+            0
+          ],
+          "1": [
+            0,
+            1
+          ]
+        }
+      },
+      "individual_committees": {
+        "exo": [
+          0
+        ],
+        "div": [
+          1
+        ]
+      },
+      "joint_committee": null,
+      "n": 1,
+      "m": 2,
+      "k": 1
+    },
+    "extended_box": [
+      5,
+      5,
+      3
+    ],
+    "outcome": "incompatible",
+    "witness": {
+      "instance": {
+        "num_candidates": 2,
+        "k": 1,
+        "approvals": [
+          [
+            0
+          ]
+        ],
+        "voter_attributes": {
+          "group": [
+            "0"
+          ]
+        },
+        "candidate_attributes": {
+          "class": [
+            "0",
+            "1"
+          ]
+        },
+        "candidate_names": null,
+        "meta": {}
+      },
+      "quotas": {
+        "class": {
+          "0": [
+            0,
+            0
+          ],
+          "1": [
+            0,
+            1
+          ]
+        }
+      },
+      "individual_committees": {
+        "exo": [
+          0
+        ],
+        "div": [
+          1
+        ]
+      },
+      "joint_committee": null,
+      "n": 1,
+      "m": 2,
+      "k": 1
+    }
+  },
+  "compatibility/exo/jr": {
+    "kind": "compatibility",
+    "status": "ok",
+    "pair": [
+      "exo",
+      "jr"
+    ],
+    "base_box": [
+      4,
+      4,
+      2
+    ],
+    "base_outcome": "none up to the bounds searched",
+    "base_witness": null,
+    "extended_box": [
+      5,
+      5,
+      3
+    ],
+    "outcome": "incompatible",
+    "witness": {
+      "instance": {
+        "num_candidates": 4,
+        "k": 3,
+        "approvals": [
+          [
+            0
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "voter_attributes": {
+          "group": [
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        "candidate_attributes": {},
+        "candidate_names": null,
+        "meta": {}
+      },
+      "quotas": null,
+      "individual_committees": {
+        "exo": [
+          1,
+          2,
+          3
+        ],
+        "jr": [
+          0,
+          1,
+          2
+        ]
+      },
+      "joint_committee": null,
+      "n": 3,
+      "m": 4,
+      "k": 3
+    }
+  },
+  "compatibility/exo/ejr+": {
+    "kind": "compatibility",
+    "status": "ok",
+    "pair": [
+      "exo",
+      "ejr+"
+    ],
+    "base_box": [
+      4,
+      4,
+      2
+    ],
+    "base_outcome": "none up to the bounds searched",
+    "base_witness": null,
+    "extended_box": [
+      5,
+      5,
+      3
+    ],
+    "outcome": "incompatible",
+    "witness": {
+      "instance": {
+        "num_candidates": 4,
+        "k": 3,
+        "approvals": [
+          [
+            0
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "voter_attributes": {
+          "group": [
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        "candidate_attributes": {},
+        "candidate_names": null,
+        "meta": {}
+      },
+      "quotas": null,
+      "individual_committees": {
+        "exo": [
+          1,
+          2,
+          3
+        ],
+        "ejr+": [
+          0,
+          1,
+          2
+        ]
+      },
+      "joint_committee": null,
+      "n": 3,
+      "m": 4,
+      "k": 3
+    }
+  }
+}

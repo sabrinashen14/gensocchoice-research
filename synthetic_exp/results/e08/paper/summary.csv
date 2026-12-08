@@ -1,0 +1,1297 @@
+part,n,m,k,skew,party_size,noise,basis,tightness,rule,constraint,objective,metric,status,count,mean,std,min,max,ci_low,ci_high
+impartial_culture,100,15,6,0,,,pool,0,,div,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0,,,pool,0,,div,sw,price,ok,50,1.0,0.0,1.0,1.0,1,1.0
+impartial_culture,100,15,6,0,,,pool,0,,div,sw,loss_pct,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,0,,,pool,0,,div,cov,price,ok,50,1.0,0.0,1.0,1.0,1,1.0
+impartial_culture,100,15,6,0,,,pool,0,,div,cov,loss_pct,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,0,,,pool,0,,div & jr,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0,,,pool,0,,div & jr,sw,price,ok,50,1.0,0.0,1.0,1.0,1,1.0
+impartial_culture,100,15,6,0,,,pool,0,,div & jr,sw,loss_pct,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,0,,,pool,0,,div & ejr+,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0,,,pool,0,,div & ejr+,sw,price,ok,50,1.0,0.0,1.0,1.0,1,1.0
+impartial_culture,100,15,6,0,,,pool,0,,div & ejr+,sw,loss_pct,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,0,,,pool,0,av,div,,missed_seats,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,0,,,pool,0,seq_pav,div,,missed_seats,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,0,,,pool,0,mes+av,div,,missed_seats,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,0,,,pool,0,div_av,div,sw,score_share,ok,50,1.0,0.0,1.0,1.0,1.0,1
+impartial_culture,100,15,6,0,,,pool,0,div_av,div,,satisfied,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0,,,pool,0,div_seq_cc,div,cov,score_share,ok,50,0.988914449539007,0.012422811452296663,0.9418604651162791,1.0,0.9853839255878479,0.992444973490166
+impartial_culture,100,15,6,0,,,pool,0,div_seq_cc,div,,satisfied,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0,,,pool,0.2,,div,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0,,,pool,0.2,,div,sw,price,ok,50,1.0,0.0,1.0,1.0,1,1.0
+impartial_culture,100,15,6,0,,,pool,0.2,,div,sw,loss_pct,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,0,,,pool,0.2,,div,cov,price,ok,50,1.0,0.0,1.0,1.0,1,1.0
+impartial_culture,100,15,6,0,,,pool,0.2,,div,cov,loss_pct,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,0,,,pool,0.2,,div & jr,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0,,,pool,0.2,,div & jr,sw,price,ok,50,1.0,0.0,1.0,1.0,1,1.0
+impartial_culture,100,15,6,0,,,pool,0.2,,div & jr,sw,loss_pct,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,0,,,pool,0.2,,div & ejr+,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0,,,pool,0.2,,div & ejr+,sw,price,ok,50,1.0,0.0,1.0,1.0,1,1.0
+impartial_culture,100,15,6,0,,,pool,0.2,,div & ejr+,sw,loss_pct,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,0,,,pool,0.2,av,div,,missed_seats,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,0,,,pool,0.2,seq_pav,div,,missed_seats,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,0,,,pool,0.2,mes+av,div,,missed_seats,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,0,,,pool,0.2,div_av,div,sw,score_share,ok,50,1.0,0.0,1.0,1.0,1.0,1
+impartial_culture,100,15,6,0,,,pool,0.2,div_av,div,,satisfied,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0,,,pool,0.2,div_seq_cc,div,cov,score_share,ok,50,0.988914449539007,0.012422811452296663,0.9418604651162791,1.0,0.9853839255878479,0.992444973490166
+impartial_culture,100,15,6,0,,,pool,0.2,div_seq_cc,div,,satisfied,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0,,,pool,0.4,,div,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0,,,pool,0.4,,div,sw,price,ok,50,1.0,0.0,1.0,1.0,1,1.0
+impartial_culture,100,15,6,0,,,pool,0.4,,div,sw,loss_pct,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,0,,,pool,0.4,,div,cov,price,ok,50,1.0,0.0,1.0,1.0,1,1.0
+impartial_culture,100,15,6,0,,,pool,0.4,,div,cov,loss_pct,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,0,,,pool,0.4,,div & jr,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0,,,pool,0.4,,div & jr,sw,price,ok,50,1.0,0.0,1.0,1.0,1,1.0
+impartial_culture,100,15,6,0,,,pool,0.4,,div & jr,sw,loss_pct,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,0,,,pool,0.4,,div & ejr+,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0,,,pool,0.4,,div & ejr+,sw,price,ok,50,1.0,0.0,1.0,1.0,1,1.0
+impartial_culture,100,15,6,0,,,pool,0.4,,div & ejr+,sw,loss_pct,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,0,,,pool,0.4,av,div,,missed_seats,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,0,,,pool,0.4,seq_pav,div,,missed_seats,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,0,,,pool,0.4,mes+av,div,,missed_seats,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,0,,,pool,0.4,div_av,div,sw,score_share,ok,50,1.0,0.0,1.0,1.0,1.0,1
+impartial_culture,100,15,6,0,,,pool,0.4,div_av,div,,satisfied,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0,,,pool,0.4,div_seq_cc,div,cov,score_share,ok,50,0.988914449539007,0.012422811452296663,0.9418604651162791,1.0,0.9853839255878479,0.992444973490166
+impartial_culture,100,15,6,0,,,pool,0.4,div_seq_cc,div,,satisfied,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0,,,pool,0.6,,div,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0,,,pool,0.6,,div,sw,price,ok,50,1.0002768994921913,0.001370510722799241,1.0,1.0070422535211268,1,1.000666394330034
+impartial_culture,100,15,6,0,,,pool,0.6,,div,sw,loss_pct,ok,50,0.027499527499527502,0.13610829167767702,0.0,0.6993006993006993,0,0.06618107600121893
+impartial_culture,100,15,6,0,,,pool,0.6,,div,cov,price,ok,50,1.0004791965566715,0.0023718064970246837,1.0,1.0121951219512195,1,1.0011532565049703
+impartial_culture,100,15,6,0,,,pool,0.6,,div,cov,loss_pct,ok,50,0.04735219949565705,0.23437107143859284,0.0,1.2048192771084338,0,0.11395972101767018
+impartial_culture,100,15,6,0,,,pool,0.6,,div & jr,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0,,,pool,0.6,,div & jr,sw,price,ok,50,1.0002768994921913,0.001370510722799241,1.0,1.0070422535211268,1,1.000666394330034
+impartial_culture,100,15,6,0,,,pool,0.6,,div & jr,sw,loss_pct,ok,50,0.027499527499527502,0.13610829167767702,0.0,0.6993006993006993,0,0.06618107600121893
+impartial_culture,100,15,6,0,,,pool,0.6,,div & ejr+,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0,,,pool,0.6,,div & ejr+,sw,price,ok,50,1.0002768994921913,0.001370510722799241,1.0,1.0070422535211268,1,1.000666394330034
+impartial_culture,100,15,6,0,,,pool,0.6,,div & ejr+,sw,loss_pct,ok,50,0.027499527499527502,0.13610829167767702,0.0,0.6993006993006993,0,0.06618107600121893
+impartial_culture,100,15,6,0,,,pool,0.6,av,div,,missed_seats,ok,50,0.04,0.19794866372215741,0.0,1.0,0,0.09625638777941879
+impartial_culture,100,15,6,0,,,pool,0.6,seq_pav,div,,missed_seats,ok,50,0.04,0.19794866372215741,0.0,1.0,0,0.09625638777941879
+impartial_culture,100,15,6,0,,,pool,0.6,mes+av,div,,missed_seats,ok,50,0.04,0.19794866372215741,0.0,1.0,0,0.09625638777941879
+impartial_culture,100,15,6,0,,,pool,0.6,div_av,div,sw,score_share,ok,50,1.0,0.0,1.0,1.0,1.0,1
+impartial_culture,100,15,6,0,,,pool,0.6,div_av,div,,satisfied,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0,,,pool,0.6,div_seq_cc,div,cov,score_share,ok,50,0.9893879715339636,0.012613026023366614,0.9418604651162791,1.0,0.985803389199837,0.9929725538680902
+impartial_culture,100,15,6,0,,,pool,0.6,div_seq_cc,div,,satisfied,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0,,,pool,0.8,,div,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0,,,pool,0.8,,div,sw,price,ok,50,1.001718558496779,0.0049537528473634525,1.0,1.0289855072463767,1.0003107175146553,1.0031263994789026
+impartial_culture,100,15,6,0,,,pool,0.8,,div,sw,loss_pct,ok,50,0.16921312274958697,0.48448779750100923,0.0,2.816901408450704,0.03152321417374823,0.30690303132542573
+impartial_culture,100,15,6,0,,,pool,0.8,,div,cov,price,ok,50,1.0014297826908853,0.003913054719544837,1.0,1.0123456790123457,1.000317704844208,1.0025418605375627
+impartial_culture,100,15,6,0,,,pool,0.8,,div,cov,loss_pct,ok,50,0.1412933743948102,0.3866899017944185,0.0,1.2195121951219512,0.03139732025288389,0.25118942853673654
+impartial_culture,100,15,6,0,,,pool,0.8,,div & jr,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0,,,pool,0.8,,div & jr,sw,price,ok,50,1.001718558496779,0.0049537528473634525,1.0,1.0289855072463767,1.0003107175146553,1.0031263994789026
+impartial_culture,100,15,6,0,,,pool,0.8,,div & jr,sw,loss_pct,ok,50,0.16921312274958697,0.48448779750100923,0.0,2.816901408450704,0.03152321417374823,0.30690303132542573
+impartial_culture,100,15,6,0,,,pool,0.8,,div & ejr+,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0,,,pool,0.8,,div & ejr+,sw,price,ok,50,1.001718558496779,0.0049537528473634525,1.0,1.0289855072463767,1.0003107175146553,1.0031263994789026
+impartial_culture,100,15,6,0,,,pool,0.8,,div & ejr+,sw,loss_pct,ok,50,0.16921312274958697,0.48448779750100923,0.0,2.816901408450704,0.03152321417374823,0.30690303132542573
+impartial_culture,100,15,6,0,,,pool,0.8,av,div,,missed_seats,ok,50,0.24,0.5554920598635309,0.0,2.0,0.0821309033339388,0.3978690966660612
+impartial_culture,100,15,6,0,,,pool,0.8,seq_pav,div,,missed_seats,ok,50,0.18,0.5225526045191966,0.0,2.0,0.03149219296454059,0.3285078070354594
+impartial_culture,100,15,6,0,,,pool,0.8,mes+av,div,,missed_seats,ok,50,0.26,0.5996597674804388,0.0,2.0,0.08957857971475877,0.4304214202852412
+impartial_culture,100,15,6,0,,,pool,0.8,div_av,div,sw,score_share,ok,50,1.0,0.0,1.0,1.0,1.0,1
+impartial_culture,100,15,6,0,,,pool,0.8,div_av,div,,satisfied,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0,,,pool,0.8,div_seq_cc,div,cov,score_share,ok,50,0.9889312588265972,0.013482452452058697,0.9418604651162791,1.0,0.9850995882353514,0.9927629294178429
+impartial_culture,100,15,6,0,,,pool,0.8,div_seq_cc,div,,satisfied,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0,,,pool,1,,div,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0,,,pool,1,,div,sw,price,ok,50,1.0096148686567774,0.01397040674338334,1.0,1.0676691729323309,1.0056445229903115,1.0135852143232433
+impartial_culture,100,15,6,0,,,pool,1,,div,sw,loss_pct,ok,50,0.9342300225050265,1.335069857658219,0.0,6.338028169014085,0.5548073670914291,1.313652677918624
+impartial_culture,100,15,6,0,,,pool,1,,div,cov,price,ok,50,1.0083834246483452,0.009746286865554666,1.0,1.0365853658536586,1.0056135605683951,1.0111532887282952
+impartial_culture,100,15,6,0,,,pool,1,,div,cov,loss_pct,ok,50,0.8223642082935327,0.9511175335985708,0.0,3.5294117647058822,0.5520595960379647,1.0926688205491009
+impartial_culture,100,15,6,0,,,pool,1,,div & jr,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0,,,pool,1,,div & jr,sw,price,ok,50,1.0096148686567774,0.01397040674338334,1.0,1.0676691729323309,1.0056445229903115,1.0135852143232433
+impartial_culture,100,15,6,0,,,pool,1,,div & jr,sw,loss_pct,ok,50,0.9342300225050265,1.335069857658219,0.0,6.338028169014085,0.5548073670914291,1.313652677918624
+impartial_culture,100,15,6,0,,,pool,1,,div & ejr+,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0,,,pool,1,,div & ejr+,sw,price,ok,50,1.0096148686567774,0.01397040674338334,1.0,1.0676691729323309,1.0056445229903115,1.0135852143232433
+impartial_culture,100,15,6,0,,,pool,1,,div & ejr+,sw,loss_pct,ok,50,0.9342300225050265,1.335069857658219,0.0,6.338028169014085,0.5548073670914291,1.313652677918624
+impartial_culture,100,15,6,0,,,pool,1,av,div,,missed_seats,ok,50,1.38,1.0859022393702795,0.0,4.0,1.071389998195195,1.6886100018048047
+impartial_culture,100,15,6,0,,,pool,1,seq_pav,div,,missed_seats,ok,50,1.06,1.057721849166444,0.0,4.0,0.7593987764777681,1.360601223522232
+impartial_culture,100,15,6,0,,,pool,1,mes+av,div,,missed_seats,ok,50,1.34,1.099350457575485,0.0,4.0,1.0275680568692553,1.6524319431307448
+impartial_culture,100,15,6,0,,,pool,1,div_av,div,sw,score_share,ok,50,1.0,0.0,1.0,1.0,1.0,1
+impartial_culture,100,15,6,0,,,pool,1,div_av,div,,satisfied,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0,,,pool,1,div_seq_cc,div,cov,score_share,ok,50,0.98769628897916,0.014881816191183677,0.9418604651162791,1.0,0.9834669236135601,0.9919256543447598
+impartial_culture,100,15,6,0,,,pool,1,div_seq_cc,div,,satisfied,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0,,,approvals,0,,div,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0,,,approvals,0,,div,sw,price,ok,50,1.0,0.0,1.0,1.0,1,1.0
+impartial_culture,100,15,6,0,,,approvals,0,,div,sw,loss_pct,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,0,,,approvals,0,,div,cov,price,ok,50,1.0,0.0,1.0,1.0,1,1.0
+impartial_culture,100,15,6,0,,,approvals,0,,div,cov,loss_pct,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,0,,,approvals,0,,div & jr,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0,,,approvals,0,,div & jr,sw,price,ok,50,1.0,0.0,1.0,1.0,1,1.0
+impartial_culture,100,15,6,0,,,approvals,0,,div & jr,sw,loss_pct,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,0,,,approvals,0,,div & ejr+,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0,,,approvals,0,,div & ejr+,sw,price,ok,50,1.0,0.0,1.0,1.0,1,1.0
+impartial_culture,100,15,6,0,,,approvals,0,,div & ejr+,sw,loss_pct,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,0,,,approvals,0,av,div,,missed_seats,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,0,,,approvals,0,seq_pav,div,,missed_seats,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,0,,,approvals,0,mes+av,div,,missed_seats,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,0,,,approvals,0,div_av,div,sw,score_share,ok,50,1.0,0.0,1.0,1.0,1.0,1
+impartial_culture,100,15,6,0,,,approvals,0,div_av,div,,satisfied,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0,,,approvals,0,div_seq_cc,div,cov,score_share,ok,50,0.988914449539007,0.012422811452296663,0.9418604651162791,1.0,0.9853839255878479,0.992444973490166
+impartial_culture,100,15,6,0,,,approvals,0,div_seq_cc,div,,satisfied,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0,,,approvals,0.2,,div,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0,,,approvals,0.2,,div,sw,price,ok,50,1.0,0.0,1.0,1.0,1,1.0
+impartial_culture,100,15,6,0,,,approvals,0.2,,div,sw,loss_pct,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,0,,,approvals,0.2,,div,cov,price,ok,50,1.0,0.0,1.0,1.0,1,1.0
+impartial_culture,100,15,6,0,,,approvals,0.2,,div,cov,loss_pct,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,0,,,approvals,0.2,,div & jr,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0,,,approvals,0.2,,div & jr,sw,price,ok,50,1.0,0.0,1.0,1.0,1,1.0
+impartial_culture,100,15,6,0,,,approvals,0.2,,div & jr,sw,loss_pct,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,0,,,approvals,0.2,,div & ejr+,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0,,,approvals,0.2,,div & ejr+,sw,price,ok,50,1.0,0.0,1.0,1.0,1,1.0
+impartial_culture,100,15,6,0,,,approvals,0.2,,div & ejr+,sw,loss_pct,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,0,,,approvals,0.2,av,div,,missed_seats,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,0,,,approvals,0.2,seq_pav,div,,missed_seats,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,0,,,approvals,0.2,mes+av,div,,missed_seats,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,0,,,approvals,0.2,div_av,div,sw,score_share,ok,50,1.0,0.0,1.0,1.0,1.0,1
+impartial_culture,100,15,6,0,,,approvals,0.2,div_av,div,,satisfied,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0,,,approvals,0.2,div_seq_cc,div,cov,score_share,ok,50,0.988914449539007,0.012422811452296663,0.9418604651162791,1.0,0.9853839255878479,0.992444973490166
+impartial_culture,100,15,6,0,,,approvals,0.2,div_seq_cc,div,,satisfied,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0,,,approvals,0.4,,div,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0,,,approvals,0.4,,div,sw,price,ok,50,1.0,0.0,1.0,1.0,1,1.0
+impartial_culture,100,15,6,0,,,approvals,0.4,,div,sw,loss_pct,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,0,,,approvals,0.4,,div,cov,price,ok,50,1.0,0.0,1.0,1.0,1,1.0
+impartial_culture,100,15,6,0,,,approvals,0.4,,div,cov,loss_pct,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,0,,,approvals,0.4,,div & jr,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0,,,approvals,0.4,,div & jr,sw,price,ok,50,1.0,0.0,1.0,1.0,1,1.0
+impartial_culture,100,15,6,0,,,approvals,0.4,,div & jr,sw,loss_pct,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,0,,,approvals,0.4,,div & ejr+,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0,,,approvals,0.4,,div & ejr+,sw,price,ok,50,1.0,0.0,1.0,1.0,1,1.0
+impartial_culture,100,15,6,0,,,approvals,0.4,,div & ejr+,sw,loss_pct,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,0,,,approvals,0.4,av,div,,missed_seats,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,0,,,approvals,0.4,seq_pav,div,,missed_seats,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,0,,,approvals,0.4,mes+av,div,,missed_seats,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,0,,,approvals,0.4,div_av,div,sw,score_share,ok,50,1.0,0.0,1.0,1.0,1.0,1
+impartial_culture,100,15,6,0,,,approvals,0.4,div_av,div,,satisfied,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0,,,approvals,0.4,div_seq_cc,div,cov,score_share,ok,50,0.988914449539007,0.012422811452296663,0.9418604651162791,1.0,0.9853839255878479,0.992444973490166
+impartial_culture,100,15,6,0,,,approvals,0.4,div_seq_cc,div,,satisfied,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0,,,approvals,0.6,,div,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0,,,approvals,0.6,,div,sw,price,ok,50,1.0001360544217688,0.000962050042430678,1.0,1.0068027210884354,1,1.000409466018657
+impartial_culture,100,15,6,0,,,approvals,0.6,,div,sw,loss_pct,ok,50,0.013513513513513513,0.09555497043061453,0.0,0.6756756756756757,0,0.04066993563688161
+impartial_culture,100,15,6,0,,,approvals,0.6,,div,cov,price,ok,50,1.0004791965566715,0.0023718064970246837,1.0,1.0121951219512195,1,1.0011532565049703
+impartial_culture,100,15,6,0,,,approvals,0.6,,div,cov,loss_pct,ok,50,0.04735219949565705,0.23437107143859284,0.0,1.2048192771084338,0,0.11395972101767018
+impartial_culture,100,15,6,0,,,approvals,0.6,,div & jr,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0,,,approvals,0.6,,div & jr,sw,price,ok,50,1.0001360544217688,0.000962050042430678,1.0,1.0068027210884354,1,1.000409466018657
+impartial_culture,100,15,6,0,,,approvals,0.6,,div & jr,sw,loss_pct,ok,50,0.013513513513513513,0.09555497043061453,0.0,0.6756756756756757,0,0.04066993563688161
+impartial_culture,100,15,6,0,,,approvals,0.6,,div & ejr+,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0,,,approvals,0.6,,div & ejr+,sw,price,ok,50,1.0001360544217688,0.000962050042430678,1.0,1.0068027210884354,1,1.000409466018657
+impartial_culture,100,15,6,0,,,approvals,0.6,,div & ejr+,sw,loss_pct,ok,50,0.013513513513513513,0.09555497043061453,0.0,0.6756756756756757,0,0.04066993563688161
+impartial_culture,100,15,6,0,,,approvals,0.6,av,div,,missed_seats,ok,50,0.02,0.1414213562373095,0.0,1.0,0,0.06019150474258478
+impartial_culture,100,15,6,0,,,approvals,0.6,seq_pav,div,,missed_seats,ok,50,0.04,0.19794866372215741,0.0,1.0,0,0.09625638777941879
+impartial_culture,100,15,6,0,,,approvals,0.6,mes+av,div,,missed_seats,ok,50,0.02,0.1414213562373095,0.0,1.0,0,0.06019150474258478
+impartial_culture,100,15,6,0,,,approvals,0.6,div_av,div,sw,score_share,ok,50,1.0,0.0,1.0,1.0,1.0,1
+impartial_culture,100,15,6,0,,,approvals,0.6,div_av,div,,satisfied,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0,,,approvals,0.6,div_seq_cc,div,cov,score_share,ok,50,0.9893879715339636,0.012613026023366614,0.9418604651162791,1.0,0.985803389199837,0.9929725538680902
+impartial_culture,100,15,6,0,,,approvals,0.6,div_seq_cc,div,,satisfied,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0,,,approvals,0.8,,div,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0,,,approvals,0.8,,div,sw,price,ok,50,1.0008642445055167,0.002777954522725081,1.0,1.014388489208633,1.0000747585654481,1.0016537304455853
+impartial_culture,100,15,6,0,,,approvals,0.8,,div,sw,loss_pct,ok,50,0.08560236730784561,0.27479731897079174,0.0,1.4184397163120568,0.00750583335768952,0.16369890125800168
+impartial_culture,100,15,6,0,,,approvals,0.8,,div,cov,price,ok,50,1.0019175875689341,0.005078021238473792,1.0,1.024390243902439,1.0004744299008193,1.003360745237049
+impartial_culture,100,15,6,0,,,approvals,0.8,,div,cov,loss_pct,ok,50,0.18891242201385783,0.49917595136299464,0.0,2.380952380952381,0.04704818629740537,0.3307766577303103
+impartial_culture,100,15,6,0,,,approvals,0.8,,div & jr,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0,,,approvals,0.8,,div & jr,sw,price,ok,50,1.0008642445055167,0.002777954522725081,1.0,1.014388489208633,1.0000747585654481,1.0016537304455853
+impartial_culture,100,15,6,0,,,approvals,0.8,,div & jr,sw,loss_pct,ok,50,0.08560236730784561,0.27479731897079174,0.0,1.4184397163120568,0.00750583335768952,0.16369890125800168
+impartial_culture,100,15,6,0,,,approvals,0.8,,div & ejr+,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0,,,approvals,0.8,,div & ejr+,sw,price,ok,50,1.0008642445055167,0.002777954522725081,1.0,1.014388489208633,1.0000747585654481,1.0016537304455853
+impartial_culture,100,15,6,0,,,approvals,0.8,,div & ejr+,sw,loss_pct,ok,50,0.08560236730784561,0.27479731897079174,0.0,1.4184397163120568,0.00750583335768952,0.16369890125800168
+impartial_culture,100,15,6,0,,,approvals,0.8,av,div,,missed_seats,ok,50,0.18,0.5225526045191966,0.0,2.0,0.03149219296454059,0.3285078070354594
+impartial_culture,100,15,6,0,,,approvals,0.8,seq_pav,div,,missed_seats,ok,50,0.12,0.47979587496419046,0.0,2.0,0,0.2563564789446453
+impartial_culture,100,15,6,0,,,approvals,0.8,mes+av,div,,missed_seats,ok,50,0.2,0.5345224838248488,0.0,2.0,0.04809039090521086,0.3519096090947892
+impartial_culture,100,15,6,0,,,approvals,0.8,div_av,div,sw,score_share,ok,50,1.0,0.0,1.0,1.0,1.0,1
+impartial_culture,100,15,6,0,,,approvals,0.8,div_av,div,,satisfied,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0,,,approvals,0.8,div_seq_cc,div,cov,score_share,ok,50,0.9889168433042907,0.013288173537525337,0.9418604651162791,1.0,0.9851403861696445,0.992693300438937
+impartial_culture,100,15,6,0,,,approvals,0.8,div_seq_cc,div,,satisfied,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0,,,approvals,1,,div,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0,,,approvals,1,,div,sw,price,ok,50,1.0062106128484196,0.010366212210338524,1.0,1.036764705882353,1.00326456793484,1.0091566577619993
+impartial_culture,100,15,6,0,,,approvals,1,,div,sw,loss_pct,ok,50,0.607063453676422,1.0068147062084682,0.0,3.5460992907801416,0.32092988010511825,0.8931970272477258
+impartial_culture,100,15,6,0,,,approvals,1,,div,cov,price,ok,50,1.0052846822826138,0.008106074019484578,1.0,1.0246913580246915,1.0029809615358607,1.007588403029367
+impartial_culture,100,15,6,0,,,approvals,1,,div,cov,loss_pct,ok,50,0.5194124623053727,0.7944378968241494,0.0,2.4096385542168677,0.2936357101413084,0.7451892144694371
+impartial_culture,100,15,6,0,,,approvals,1,,div & jr,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0,,,approvals,1,,div & jr,sw,price,ok,50,1.0062106128484196,0.010366212210338524,1.0,1.036764705882353,1.00326456793484,1.0091566577619993
+impartial_culture,100,15,6,0,,,approvals,1,,div & jr,sw,loss_pct,ok,50,0.607063453676422,1.0068147062084682,0.0,3.5460992907801416,0.32092988010511825,0.8931970272477258
+impartial_culture,100,15,6,0,,,approvals,1,,div & ejr+,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0,,,approvals,1,,div & ejr+,sw,price,ok,50,1.0062106128484196,0.010366212210338524,1.0,1.036764705882353,1.00326456793484,1.0091566577619993
+impartial_culture,100,15,6,0,,,approvals,1,,div & ejr+,sw,loss_pct,ok,50,0.607063453676422,1.0068147062084682,0.0,3.5460992907801416,0.32092988010511825,0.8931970272477258
+impartial_culture,100,15,6,0,,,approvals,1,av,div,,missed_seats,ok,50,0.86,0.9260405068938201,0.0,3.0,0.5968221998791046,1.1231778001208954
+impartial_culture,100,15,6,0,,,approvals,1,seq_pav,div,,missed_seats,ok,50,0.78,0.9538322275784914,0.0,3.0,0.5089238802517053,1.0510761197482947
+impartial_culture,100,15,6,0,,,approvals,1,mes+av,div,,missed_seats,ok,50,0.86,0.9478224237370497,0.0,3.0,0.5906318476055892,1.1293681523944108
+impartial_culture,100,15,6,0,,,approvals,1,div_av,div,sw,score_share,ok,50,1.0,0.0,1.0,1.0,1.0,1
+impartial_culture,100,15,6,0,,,approvals,1,div_av,div,,satisfied,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0,,,approvals,1,div_seq_cc,div,cov,score_share,ok,50,0.9877419570535363,0.015135877526318385,0.9418604651162791,1.0,0.9834403882553882,0.9920435258516844
+impartial_culture,100,15,6,0,,,approvals,1,div_seq_cc,div,,satisfied,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0.5,,,pool,0,,div,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0.5,,,pool,0,,div,sw,price,ok,50,1.0,0.0,1.0,1.0,1,1.0
+impartial_culture,100,15,6,0.5,,,pool,0,,div,sw,loss_pct,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,0.5,,,pool,0,,div,cov,price,ok,50,1.0,0.0,1.0,1.0,1,1.0
+impartial_culture,100,15,6,0.5,,,pool,0,,div,cov,loss_pct,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,0.5,,,pool,0,,div & jr,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0.5,,,pool,0,,div & jr,sw,price,ok,50,1.0,0.0,1.0,1.0,1,1.0
+impartial_culture,100,15,6,0.5,,,pool,0,,div & jr,sw,loss_pct,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,0.5,,,pool,0,,div & ejr+,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0.5,,,pool,0,,div & ejr+,sw,price,ok,50,1.0,0.0,1.0,1.0,1,1.0
+impartial_culture,100,15,6,0.5,,,pool,0,,div & ejr+,sw,loss_pct,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,0.5,,,pool,0,av,div,,missed_seats,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,0.5,,,pool,0,seq_pav,div,,missed_seats,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,0.5,,,pool,0,mes+av,div,,missed_seats,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,0.5,,,pool,0,div_av,div,sw,score_share,ok,50,1.0,0.0,1.0,1.0,1.0,1
+impartial_culture,100,15,6,0.5,,,pool,0,div_av,div,,satisfied,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0.5,,,pool,0,div_seq_cc,div,cov,score_share,ok,50,0.988914449539007,0.012422811452296663,0.9418604651162791,1.0,0.9853839255878479,0.992444973490166
+impartial_culture,100,15,6,0.5,,,pool,0,div_seq_cc,div,,satisfied,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0.5,,,pool,0.2,,div,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0.5,,,pool,0.2,,div,sw,price,ok,50,1.0,0.0,1.0,1.0,1,1.0
+impartial_culture,100,15,6,0.5,,,pool,0.2,,div,sw,loss_pct,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,0.5,,,pool,0.2,,div,cov,price,ok,50,1.0,0.0,1.0,1.0,1,1.0
+impartial_culture,100,15,6,0.5,,,pool,0.2,,div,cov,loss_pct,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,0.5,,,pool,0.2,,div & jr,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0.5,,,pool,0.2,,div & jr,sw,price,ok,50,1.0,0.0,1.0,1.0,1,1.0
+impartial_culture,100,15,6,0.5,,,pool,0.2,,div & jr,sw,loss_pct,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,0.5,,,pool,0.2,,div & ejr+,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0.5,,,pool,0.2,,div & ejr+,sw,price,ok,50,1.0,0.0,1.0,1.0,1,1.0
+impartial_culture,100,15,6,0.5,,,pool,0.2,,div & ejr+,sw,loss_pct,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,0.5,,,pool,0.2,av,div,,missed_seats,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,0.5,,,pool,0.2,seq_pav,div,,missed_seats,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,0.5,,,pool,0.2,mes+av,div,,missed_seats,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,0.5,,,pool,0.2,div_av,div,sw,score_share,ok,50,1.0,0.0,1.0,1.0,1.0,1
+impartial_culture,100,15,6,0.5,,,pool,0.2,div_av,div,,satisfied,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0.5,,,pool,0.2,div_seq_cc,div,cov,score_share,ok,50,0.988914449539007,0.012422811452296663,0.9418604651162791,1.0,0.9853839255878479,0.992444973490166
+impartial_culture,100,15,6,0.5,,,pool,0.2,div_seq_cc,div,,satisfied,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0.5,,,pool,0.4,,div,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0.5,,,pool,0.4,,div,sw,price,ok,50,1.0,0.0,1.0,1.0,1,1.0
+impartial_culture,100,15,6,0.5,,,pool,0.4,,div,sw,loss_pct,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,0.5,,,pool,0.4,,div,cov,price,ok,50,1.0,0.0,1.0,1.0,1,1.0
+impartial_culture,100,15,6,0.5,,,pool,0.4,,div,cov,loss_pct,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,0.5,,,pool,0.4,,div & jr,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0.5,,,pool,0.4,,div & jr,sw,price,ok,50,1.0,0.0,1.0,1.0,1,1.0
+impartial_culture,100,15,6,0.5,,,pool,0.4,,div & jr,sw,loss_pct,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,0.5,,,pool,0.4,,div & ejr+,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0.5,,,pool,0.4,,div & ejr+,sw,price,ok,50,1.0,0.0,1.0,1.0,1,1.0
+impartial_culture,100,15,6,0.5,,,pool,0.4,,div & ejr+,sw,loss_pct,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,0.5,,,pool,0.4,av,div,,missed_seats,ok,50,0.02,0.1414213562373095,0.0,1.0,0,0.06019150474258478
+impartial_culture,100,15,6,0.5,,,pool,0.4,seq_pav,div,,missed_seats,ok,50,0.02,0.1414213562373095,0.0,1.0,0,0.06019150474258478
+impartial_culture,100,15,6,0.5,,,pool,0.4,mes+av,div,,missed_seats,ok,50,0.02,0.1414213562373095,0.0,1.0,0,0.06019150474258478
+impartial_culture,100,15,6,0.5,,,pool,0.4,div_av,div,sw,score_share,ok,50,1.0,0.0,1.0,1.0,1.0,1
+impartial_culture,100,15,6,0.5,,,pool,0.4,div_av,div,,satisfied,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0.5,,,pool,0.4,div_seq_cc,div,cov,score_share,ok,50,0.9884325218281635,0.012918426529057024,0.9418604651162791,1.0,0.984761145630653,0.9921038980256741
+impartial_culture,100,15,6,0.5,,,pool,0.4,div_seq_cc,div,,satisfied,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0.5,,,pool,0.6,,div,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0.5,,,pool,0.6,,div,sw,price,ok,50,1.0018382226413634,0.00526076983544485,1.0,1.0275862068965518,1.000343128396643,1.0033333168860836
+impartial_culture,100,15,6,0.5,,,pool,0.6,,div,sw,loss_pct,ok,50,0.18083233760296533,0.5154826286377661,0.0,2.684563758389262,0.03433379548143917,0.3273308797244915
+impartial_culture,100,15,6,0.5,,,pool,0.6,,div,cov,price,ok,50,1.000485294117647,0.0024027313771534417,1.0,1.0125,1,1.0011681428196348
+impartial_culture,100,15,6,0.5,,,pool,0.6,,div,cov,loss_pct,ok,50,0.04794717197817973,0.2373877197244028,0.0,1.2345679012345678,0,0.11541201545715665
+impartial_culture,100,15,6,0.5,,,pool,0.6,,div & jr,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0.5,,,pool,0.6,,div & jr,sw,price,ok,50,1.0018382226413634,0.00526076983544485,1.0,1.0275862068965518,1.000343128396643,1.0033333168860836
+impartial_culture,100,15,6,0.5,,,pool,0.6,,div & jr,sw,loss_pct,ok,50,0.18083233760296533,0.5154826286377661,0.0,2.684563758389262,0.03433379548143917,0.3273308797244915
+impartial_culture,100,15,6,0.5,,,pool,0.6,,div & ejr+,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0.5,,,pool,0.6,,div & ejr+,sw,price,ok,50,1.0018382226413634,0.00526076983544485,1.0,1.0275862068965518,1.000343128396643,1.0033333168860836
+impartial_culture,100,15,6,0.5,,,pool,0.6,,div & ejr+,sw,loss_pct,ok,50,0.18083233760296533,0.5154826286377661,0.0,2.684563758389262,0.03433379548143917,0.3273308797244915
+impartial_culture,100,15,6,0.5,,,pool,0.6,av,div,,missed_seats,ok,50,0.2,0.45175395145262565,0.0,2.0,0.0716129475393932,0.32838705246060684
+impartial_culture,100,15,6,0.5,,,pool,0.6,seq_pav,div,,missed_seats,ok,50,0.18,0.38808793449160356,0.0,1.0,0.06970662936165346,0.29029337063834654
+impartial_culture,100,15,6,0.5,,,pool,0.6,mes+av,div,,missed_seats,ok,50,0.2,0.45175395145262565,0.0,2.0,0.0716129475393932,0.32838705246060684
+impartial_culture,100,15,6,0.5,,,pool,0.6,div_av,div,sw,score_share,ok,50,1.0,0.0,1.0,1.0,1.0,1
+impartial_culture,100,15,6,0.5,,,pool,0.6,div_av,div,,satisfied,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0.5,,,pool,0.6,div_seq_cc,div,cov,score_share,ok,50,0.9882002388517391,0.013674209324671113,0.9418604651162791,1.0,0.9843140715602772,0.9920864061432011
+impartial_culture,100,15,6,0.5,,,pool,0.6,div_seq_cc,div,,satisfied,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0.5,,,pool,0.8,,div,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0.5,,,pool,0.8,,div,sw,price,ok,50,1.0056519299931954,0.010175882030929066,1.0,1.044776119402985,1.0027599763181099,1.008543883668281
+impartial_culture,100,15,6,0.5,,,pool,0.8,,div,sw,loss_pct,ok,50,0.5522709172847519,0.9828797332157426,0.0,4.285714285714286,0.27293958777435595,0.8316022467951478
+impartial_culture,100,15,6,0.5,,,pool,0.8,,div,cov,price,ok,50,1.0026515251794605,0.006586150380659573,1.0,1.0246913580246915,1.0007797619514551,1.004523288407466
+impartial_culture,100,15,6,0.5,,,pool,0.8,,div,cov,loss_pct,ok,50,0.26029862979302326,0.645103051077896,0.0,2.4096385542168677,0.07696237120598404,0.4436348883800625
+impartial_culture,100,15,6,0.5,,,pool,0.8,,div & jr,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0.5,,,pool,0.8,,div & jr,sw,price,ok,50,1.0056519299931954,0.010175882030929066,1.0,1.044776119402985,1.0027599763181099,1.008543883668281
+impartial_culture,100,15,6,0.5,,,pool,0.8,,div & jr,sw,loss_pct,ok,50,0.5522709172847519,0.9828797332157426,0.0,4.285714285714286,0.27293958777435595,0.8316022467951478
+impartial_culture,100,15,6,0.5,,,pool,0.8,,div & ejr+,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0.5,,,pool,0.8,,div & ejr+,sw,price,ok,50,1.0056519299931954,0.010175882030929066,1.0,1.044776119402985,1.0027599763181099,1.008543883668281
+impartial_culture,100,15,6,0.5,,,pool,0.8,,div & ejr+,sw,loss_pct,ok,50,0.5522709172847519,0.9828797332157426,0.0,4.285714285714286,0.27293958777435595,0.8316022467951478
+impartial_culture,100,15,6,0.5,,,pool,0.8,av,div,,missed_seats,ok,50,0.68,0.978128158207068,0.0,4.0,0.40201905316572156,0.9579809468342786
+impartial_culture,100,15,6,0.5,,,pool,0.8,seq_pav,div,,missed_seats,ok,50,0.66,0.8715456595811225,0.0,4.0,0.4123094641260932,0.9076905358739069
+impartial_culture,100,15,6,0.5,,,pool,0.8,mes+av,div,,missed_seats,ok,50,0.7,0.9741558354989897,0.0,4.0,0.4231479747883716,0.9768520252116284
+impartial_culture,100,15,6,0.5,,,pool,0.8,div_av,div,sw,score_share,ok,50,1.0,0.0,1.0,1.0,1.0,1
+impartial_culture,100,15,6,0.5,,,pool,0.8,div_av,div,,satisfied,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0.5,,,pool,0.8,div_seq_cc,div,cov,score_share,ok,50,0.9870369390887856,0.014455077205302399,0.9411764705882353,1.0,0.9829288516010907,0.9911450265764806
+impartial_culture,100,15,6,0.5,,,pool,0.8,div_seq_cc,div,,satisfied,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0.5,,,pool,1,,div,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0.5,,,pool,1,,div,sw,price,ok,50,1.0250459455705474,0.023118436679728623,1.0,1.1023622047244095,1.0184757585621913,1.0316161325789035
+impartial_culture,100,15,6,0.5,,,pool,1,,div,sw,loss_pct,ok,50,2.3959679946940295,2.1469098408443172,0.0,9.285714285714286,1.7858229688932368,3.0061130204948223
+impartial_culture,100,15,6,0.5,,,pool,1,,div,cov,price,ok,50,1.0130085299478262,0.014025608367019986,1.0,1.0493827160493827,1.0090224961535046,1.0169945637421478
+impartial_culture,100,15,6,0.5,,,pool,1,,div,cov,loss_pct,ok,50,1.2658256134959638,1.3505014651335732,0.0,4.705882352941177,0.8820173437626262,1.6496338832293014
+impartial_culture,100,15,6,0.5,,,pool,1,,div & jr,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0.5,,,pool,1,,div & jr,sw,price,ok,50,1.0250459455705474,0.023118436679728623,1.0,1.1023622047244095,1.0184757585621913,1.0316161325789035
+impartial_culture,100,15,6,0.5,,,pool,1,,div & jr,sw,loss_pct,ok,50,2.3959679946940295,2.1469098408443172,0.0,9.285714285714286,1.7858229688932368,3.0061130204948223
+impartial_culture,100,15,6,0.5,,,pool,1,,div & ejr+,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0.5,,,pool,1,,div & ejr+,sw,price,ok,50,1.0250459455705474,0.023118436679728623,1.0,1.1023622047244095,1.0184757585621913,1.0316161325789035
+impartial_culture,100,15,6,0.5,,,pool,1,,div & ejr+,sw,loss_pct,ok,50,2.3959679946940295,2.1469098408443172,0.0,9.285714285714286,1.7858229688932368,3.0061130204948223
+impartial_culture,100,15,6,0.5,,,pool,1,av,div,,missed_seats,ok,50,2.24,1.4222718245318449,0.0,6.0,1.8357948198078755,2.644205180192125
+impartial_culture,100,15,6,0.5,,,pool,1,seq_pav,div,,missed_seats,ok,50,2.1,1.4880476182856899,0.0,5.0,1.677101546055297,2.5228984539447032
+impartial_culture,100,15,6,0.5,,,pool,1,mes+av,div,,missed_seats,ok,50,2.28,1.4433521074645816,0.0,6.0,1.8698038696854309,2.6901961303145687
+impartial_culture,100,15,6,0.5,,,pool,1,div_av,div,sw,score_share,ok,50,1.0,0.0,1.0,1.0,1.0,1
+impartial_culture,100,15,6,0.5,,,pool,1,div_av,div,,satisfied,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0.5,,,pool,1,div_seq_cc,div,cov,score_share,ok,50,0.9821000715814189,0.01690052244002625,0.9404761904761905,1.0,0.9772969962477284,0.9869031469151094
+impartial_culture,100,15,6,0.5,,,pool,1,div_seq_cc,div,,satisfied,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0.5,,,approvals,0,,div,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0.5,,,approvals,0,,div,sw,price,ok,50,1.0,0.0,1.0,1.0,1,1.0
+impartial_culture,100,15,6,0.5,,,approvals,0,,div,sw,loss_pct,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,0.5,,,approvals,0,,div,cov,price,ok,50,1.0,0.0,1.0,1.0,1,1.0
+impartial_culture,100,15,6,0.5,,,approvals,0,,div,cov,loss_pct,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,0.5,,,approvals,0,,div & jr,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0.5,,,approvals,0,,div & jr,sw,price,ok,50,1.0,0.0,1.0,1.0,1,1.0
+impartial_culture,100,15,6,0.5,,,approvals,0,,div & jr,sw,loss_pct,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,0.5,,,approvals,0,,div & ejr+,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0.5,,,approvals,0,,div & ejr+,sw,price,ok,50,1.0,0.0,1.0,1.0,1,1.0
+impartial_culture,100,15,6,0.5,,,approvals,0,,div & ejr+,sw,loss_pct,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,0.5,,,approvals,0,av,div,,missed_seats,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,0.5,,,approvals,0,seq_pav,div,,missed_seats,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,0.5,,,approvals,0,mes+av,div,,missed_seats,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,0.5,,,approvals,0,div_av,div,sw,score_share,ok,50,1.0,0.0,1.0,1.0,1.0,1
+impartial_culture,100,15,6,0.5,,,approvals,0,div_av,div,,satisfied,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0.5,,,approvals,0,div_seq_cc,div,cov,score_share,ok,50,0.988914449539007,0.012422811452296663,0.9418604651162791,1.0,0.9853839255878479,0.992444973490166
+impartial_culture,100,15,6,0.5,,,approvals,0,div_seq_cc,div,,satisfied,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0.5,,,approvals,0.2,,div,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0.5,,,approvals,0.2,,div,sw,price,ok,50,1.0,0.0,1.0,1.0,1,1.0
+impartial_culture,100,15,6,0.5,,,approvals,0.2,,div,sw,loss_pct,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,0.5,,,approvals,0.2,,div,cov,price,ok,50,1.0,0.0,1.0,1.0,1,1.0
+impartial_culture,100,15,6,0.5,,,approvals,0.2,,div,cov,loss_pct,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,0.5,,,approvals,0.2,,div & jr,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0.5,,,approvals,0.2,,div & jr,sw,price,ok,50,1.0,0.0,1.0,1.0,1,1.0
+impartial_culture,100,15,6,0.5,,,approvals,0.2,,div & jr,sw,loss_pct,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,0.5,,,approvals,0.2,,div & ejr+,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0.5,,,approvals,0.2,,div & ejr+,sw,price,ok,50,1.0,0.0,1.0,1.0,1,1.0
+impartial_culture,100,15,6,0.5,,,approvals,0.2,,div & ejr+,sw,loss_pct,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,0.5,,,approvals,0.2,av,div,,missed_seats,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,0.5,,,approvals,0.2,seq_pav,div,,missed_seats,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,0.5,,,approvals,0.2,mes+av,div,,missed_seats,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,0.5,,,approvals,0.2,div_av,div,sw,score_share,ok,50,1.0,0.0,1.0,1.0,1.0,1
+impartial_culture,100,15,6,0.5,,,approvals,0.2,div_av,div,,satisfied,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0.5,,,approvals,0.2,div_seq_cc,div,cov,score_share,ok,50,0.988914449539007,0.012422811452296663,0.9418604651162791,1.0,0.9853839255878479,0.992444973490166
+impartial_culture,100,15,6,0.5,,,approvals,0.2,div_seq_cc,div,,satisfied,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0.5,,,approvals,0.4,,div,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0.5,,,approvals,0.4,,div,sw,price,ok,50,1.0,0.0,1.0,1.0,1,1.0
+impartial_culture,100,15,6,0.5,,,approvals,0.4,,div,sw,loss_pct,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,0.5,,,approvals,0.4,,div,cov,price,ok,50,1.0,0.0,1.0,1.0,1,1.0
+impartial_culture,100,15,6,0.5,,,approvals,0.4,,div,cov,loss_pct,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,0.5,,,approvals,0.4,,div & jr,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0.5,,,approvals,0.4,,div & jr,sw,price,ok,50,1.0,0.0,1.0,1.0,1,1.0
+impartial_culture,100,15,6,0.5,,,approvals,0.4,,div & jr,sw,loss_pct,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,0.5,,,approvals,0.4,,div & ejr+,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0.5,,,approvals,0.4,,div & ejr+,sw,price,ok,50,1.0,0.0,1.0,1.0,1,1.0
+impartial_culture,100,15,6,0.5,,,approvals,0.4,,div & ejr+,sw,loss_pct,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,0.5,,,approvals,0.4,av,div,,missed_seats,ok,50,0.02,0.1414213562373095,0.0,1.0,0,0.06019150474258478
+impartial_culture,100,15,6,0.5,,,approvals,0.4,seq_pav,div,,missed_seats,ok,50,0.02,0.1414213562373095,0.0,1.0,0,0.06019150474258478
+impartial_culture,100,15,6,0.5,,,approvals,0.4,mes+av,div,,missed_seats,ok,50,0.02,0.1414213562373095,0.0,1.0,0,0.06019150474258478
+impartial_culture,100,15,6,0.5,,,approvals,0.4,div_av,div,sw,score_share,ok,50,1.0,0.0,1.0,1.0,1.0,1
+impartial_culture,100,15,6,0.5,,,approvals,0.4,div_av,div,,satisfied,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0.5,,,approvals,0.4,div_seq_cc,div,cov,score_share,ok,50,0.9884325218281635,0.012918426529057024,0.9418604651162791,1.0,0.984761145630653,0.9921038980256741
+impartial_culture,100,15,6,0.5,,,approvals,0.4,div_seq_cc,div,,satisfied,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0.5,,,approvals,0.6,,div,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0.5,,,approvals,0.6,,div,sw,price,ok,50,1.001014590851744,0.00329922767570802,1.0,1.0149253731343284,1.0000769607207434,1.0019522209827447
+impartial_culture,100,15,6,0.5,,,approvals,0.6,,div,sw,loss_pct,ok,50,0.10030414096738614,0.3257357074844864,0.0,1.4705882352941178,0.007731077177618242,0.19287720475715403
+impartial_culture,100,15,6,0.5,,,approvals,0.6,,div,cov,price,ok,50,1.000485294117647,0.0024027313771534417,1.0,1.0125,1,1.0011681428196348
+impartial_culture,100,15,6,0.5,,,approvals,0.6,,div,cov,loss_pct,ok,50,0.04794717197817973,0.2373877197244028,0.0,1.2345679012345678,0,0.11541201545715665
+impartial_culture,100,15,6,0.5,,,approvals,0.6,,div & jr,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0.5,,,approvals,0.6,,div & jr,sw,price,ok,50,1.001014590851744,0.00329922767570802,1.0,1.0149253731343284,1.0000769607207434,1.0019522209827447
+impartial_culture,100,15,6,0.5,,,approvals,0.6,,div & jr,sw,loss_pct,ok,50,0.10030414096738614,0.3257357074844864,0.0,1.4705882352941178,0.007731077177618242,0.19287720475715403
+impartial_culture,100,15,6,0.5,,,approvals,0.6,,div & ejr+,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0.5,,,approvals,0.6,,div & ejr+,sw,price,ok,50,1.001014590851744,0.00329922767570802,1.0,1.0149253731343284,1.0000769607207434,1.0019522209827447
+impartial_culture,100,15,6,0.5,,,approvals,0.6,,div & ejr+,sw,loss_pct,ok,50,0.10030414096738614,0.3257357074844864,0.0,1.4705882352941178,0.007731077177618242,0.19287720475715403
+impartial_culture,100,15,6,0.5,,,approvals,0.6,av,div,,missed_seats,ok,50,0.14,0.35050983275386566,0.0,1.0,0.040386207711017225,0.2396137922889828
+impartial_culture,100,15,6,0.5,,,approvals,0.6,seq_pav,div,,missed_seats,ok,50,0.12,0.32826072265931594,0.0,1.0,0.026709334837466528,0.21329066516253348
+impartial_culture,100,15,6,0.5,,,approvals,0.6,mes+av,div,,missed_seats,ok,50,0.14,0.35050983275386566,0.0,1.0,0.040386207711017225,0.2396137922889828
+impartial_culture,100,15,6,0.5,,,approvals,0.6,div_av,div,sw,score_share,ok,50,1.0,0.0,1.0,1.0,1.0,1
+impartial_culture,100,15,6,0.5,,,approvals,0.6,div_av,div,,satisfied,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0.5,,,approvals,0.6,div_seq_cc,div,cov,score_share,ok,50,0.9884355329693862,0.013359280029400103,0.9418604651162791,1.0,0.9846388675933438,0.9922321983454286
+impartial_culture,100,15,6,0.5,,,approvals,0.6,div_seq_cc,div,,satisfied,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0.5,,,approvals,0.8,,div,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0.5,,,approvals,0.8,,div,sw,price,ok,50,1.0040776496744672,0.008370886937939023,1.0,1.044776119402985,1.0016986699289947,1.0064566294199397
+impartial_culture,100,15,6,0.5,,,approvals,0.8,,div,sw,loss_pct,ok,50,0.3994851885219589,0.8108246071527987,0.0,4.285714285714286,0.16905138481057305,0.6299189922333448
+impartial_culture,100,15,6,0.5,,,approvals,0.8,,div,cov,price,ok,50,1.0021695974686171,0.0058222432363777355,1.0,1.0246913580246915,1.0005149342489073,1.003824260688327
+impartial_culture,100,15,6,0.5,,,approvals,0.8,,div,cov,loss_pct,ok,50,0.2132398062636115,0.5708857293696663,0.0,2.4096385542168677,0.050995877129366096,0.3754837353978569
+impartial_culture,100,15,6,0.5,,,approvals,0.8,,div & jr,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0.5,,,approvals,0.8,,div & jr,sw,price,ok,50,1.0040776496744672,0.008370886937939023,1.0,1.044776119402985,1.0016986699289947,1.0064566294199397
+impartial_culture,100,15,6,0.5,,,approvals,0.8,,div & jr,sw,loss_pct,ok,50,0.3994851885219589,0.8108246071527987,0.0,4.285714285714286,0.16905138481057305,0.6299189922333448
+impartial_culture,100,15,6,0.5,,,approvals,0.8,,div & ejr+,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0.5,,,approvals,0.8,,div & ejr+,sw,price,ok,50,1.0040776496744672,0.008370886937939023,1.0,1.044776119402985,1.0016986699289947,1.0064566294199397
+impartial_culture,100,15,6,0.5,,,approvals,0.8,,div & ejr+,sw,loss_pct,ok,50,0.3994851885219589,0.8108246071527987,0.0,4.285714285714286,0.16905138481057305,0.6299189922333448
+impartial_culture,100,15,6,0.5,,,approvals,0.8,av,div,,missed_seats,ok,50,0.54,0.885483840989242,0.0,4.0,0.2883482767985766,0.7916517232014235
+impartial_culture,100,15,6,0.5,,,approvals,0.8,seq_pav,div,,missed_seats,ok,50,0.54,0.7879189847507244,0.0,4.0,0.31607590214845627,0.7639240978515438
+impartial_culture,100,15,6,0.5,,,approvals,0.8,mes+av,div,,missed_seats,ok,50,0.56,0.8843307166024093,0.0,4.0,0.30867599112330996,0.8113240088766902
+impartial_culture,100,15,6,0.5,,,approvals,0.8,div_av,div,sw,score_share,ok,50,1.0,0.0,1.0,1.0,1.0,1
+impartial_culture,100,15,6,0.5,,,approvals,0.8,div_av,div,,satisfied,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0.5,,,approvals,0.8,div_seq_cc,div,cov,score_share,ok,50,0.986101432355972,0.014733136942801189,0.9411764705882353,1.0,0.9819143211652399,0.9902885435467041
+impartial_culture,100,15,6,0.5,,,approvals,0.8,div_seq_cc,div,,satisfied,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0.5,,,approvals,1,,div,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0.5,,,approvals,1,,div,sw,price,ok,50,1.0131149868278793,0.014694987619554912,1.0,1.0606060606060606,1.008938717554853,1.0172912561009055
+impartial_culture,100,15,6,0.5,,,approvals,1,,div,sw,loss_pct,ok,50,1.274532415599007,1.4064005442318197,0.0,5.714285714285714,0.8748378033608407,1.6742270278371731
+impartial_culture,100,15,6,0.5,,,approvals,1,,div,cov,price,ok,50,1.0053226327087053,0.00990484226867197,1.0,1.0493827160493827,1.0025077076817674,1.008137557735643
+impartial_culture,100,15,6,0.5,,,approvals,1,,div,cov,loss_pct,ok,50,0.5201906566353928,0.9586165349296765,0.0,4.705882352941177,0.24775485178216622,0.7926264614886194
+impartial_culture,100,15,6,0.5,,,approvals,1,,div & jr,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0.5,,,approvals,1,,div & jr,sw,price,ok,50,1.0131149868278793,0.014694987619554912,1.0,1.0606060606060606,1.008938717554853,1.0172912561009055
+impartial_culture,100,15,6,0.5,,,approvals,1,,div & jr,sw,loss_pct,ok,50,1.274532415599007,1.4064005442318197,0.0,5.714285714285714,0.8748378033608407,1.6742270278371731
+impartial_culture,100,15,6,0.5,,,approvals,1,,div & ejr+,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0.5,,,approvals,1,,div & ejr+,sw,price,ok,50,1.0131149868278793,0.014694987619554912,1.0,1.0606060606060606,1.008938717554853,1.0172912561009055
+impartial_culture,100,15,6,0.5,,,approvals,1,,div & ejr+,sw,loss_pct,ok,50,1.274532415599007,1.4064005442318197,0.0,5.714285714285714,0.8748378033608407,1.6742270278371731
+impartial_culture,100,15,6,0.5,,,approvals,1,av,div,,missed_seats,ok,50,1.42,1.1264899430695041,0.0,4.0,1.0998551004320831,1.7401448995679167
+impartial_culture,100,15,6,0.5,,,approvals,1,seq_pav,div,,missed_seats,ok,50,1.32,1.2027180102770965,0.0,4.0,0.9781913234311683,1.6618086765688318
+impartial_culture,100,15,6,0.5,,,approvals,1,mes+av,div,,missed_seats,ok,50,1.46,1.1104328995890729,0.0,4.0,1.14441846169778,1.77558153830222
+impartial_culture,100,15,6,0.5,,,approvals,1,div_av,div,sw,score_share,ok,50,1.0,0.0,1.0,1.0,1.0,1
+impartial_culture,100,15,6,0.5,,,approvals,1,div_av,div,,satisfied,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,0.5,,,approvals,1,div_seq_cc,div,cov,score_share,ok,50,0.9860367453024159,0.015445879079079966,0.9411764705882353,1.0,0.9816470750377742,0.9904264155670577
+impartial_culture,100,15,6,0.5,,,approvals,1,div_seq_cc,div,,satisfied,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,1,,,pool,0,,div,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,1,,,pool,0,,div,sw,price,ok,50,1.0,0.0,1.0,1.0,1,1.0
+impartial_culture,100,15,6,1,,,pool,0,,div,sw,loss_pct,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,1,,,pool,0,,div,cov,price,ok,50,1.0,0.0,1.0,1.0,1,1.0
+impartial_culture,100,15,6,1,,,pool,0,,div,cov,loss_pct,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,1,,,pool,0,,div & jr,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,1,,,pool,0,,div & jr,sw,price,ok,50,1.0,0.0,1.0,1.0,1,1.0
+impartial_culture,100,15,6,1,,,pool,0,,div & jr,sw,loss_pct,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,1,,,pool,0,,div & ejr+,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,1,,,pool,0,,div & ejr+,sw,price,ok,50,1.0,0.0,1.0,1.0,1,1.0
+impartial_culture,100,15,6,1,,,pool,0,,div & ejr+,sw,loss_pct,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,1,,,pool,0,av,div,,missed_seats,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,1,,,pool,0,seq_pav,div,,missed_seats,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,1,,,pool,0,mes+av,div,,missed_seats,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,1,,,pool,0,div_av,div,sw,score_share,ok,50,1.0,0.0,1.0,1.0,1.0,1
+impartial_culture,100,15,6,1,,,pool,0,div_av,div,,satisfied,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,1,,,pool,0,div_seq_cc,div,cov,score_share,ok,50,0.988914449539007,0.012422811452296663,0.9418604651162791,1.0,0.9853839255878479,0.992444973490166
+impartial_culture,100,15,6,1,,,pool,0,div_seq_cc,div,,satisfied,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,1,,,pool,0.2,,div,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,1,,,pool,0.2,,div,sw,price,ok,50,1.0,0.0,1.0,1.0,1,1.0
+impartial_culture,100,15,6,1,,,pool,0.2,,div,sw,loss_pct,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,1,,,pool,0.2,,div,cov,price,ok,50,1.0,0.0,1.0,1.0,1,1.0
+impartial_culture,100,15,6,1,,,pool,0.2,,div,cov,loss_pct,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,1,,,pool,0.2,,div & jr,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,1,,,pool,0.2,,div & jr,sw,price,ok,50,1.0,0.0,1.0,1.0,1,1.0
+impartial_culture,100,15,6,1,,,pool,0.2,,div & jr,sw,loss_pct,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,1,,,pool,0.2,,div & ejr+,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,1,,,pool,0.2,,div & ejr+,sw,price,ok,50,1.0,0.0,1.0,1.0,1,1.0
+impartial_culture,100,15,6,1,,,pool,0.2,,div & ejr+,sw,loss_pct,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,1,,,pool,0.2,av,div,,missed_seats,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,1,,,pool,0.2,seq_pav,div,,missed_seats,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,1,,,pool,0.2,mes+av,div,,missed_seats,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,1,,,pool,0.2,div_av,div,sw,score_share,ok,50,1.0,0.0,1.0,1.0,1.0,1
+impartial_culture,100,15,6,1,,,pool,0.2,div_av,div,,satisfied,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,1,,,pool,0.2,div_seq_cc,div,cov,score_share,ok,50,0.988914449539007,0.012422811452296663,0.9418604651162791,1.0,0.9853839255878479,0.992444973490166
+impartial_culture,100,15,6,1,,,pool,0.2,div_seq_cc,div,,satisfied,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,1,,,pool,0.4,,div,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,1,,,pool,0.4,,div,sw,price,ok,50,1.0,0.0,1.0,1.0,1,1.0
+impartial_culture,100,15,6,1,,,pool,0.4,,div,sw,loss_pct,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,1,,,pool,0.4,,div,cov,price,ok,50,1.0,0.0,1.0,1.0,1,1.0
+impartial_culture,100,15,6,1,,,pool,0.4,,div,cov,loss_pct,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,1,,,pool,0.4,,div & jr,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,1,,,pool,0.4,,div & jr,sw,price,ok,50,1.0,0.0,1.0,1.0,1,1.0
+impartial_culture,100,15,6,1,,,pool,0.4,,div & jr,sw,loss_pct,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,1,,,pool,0.4,,div & ejr+,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,1,,,pool,0.4,,div & ejr+,sw,price,ok,50,1.0,0.0,1.0,1.0,1,1.0
+impartial_culture,100,15,6,1,,,pool,0.4,,div & ejr+,sw,loss_pct,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,1,,,pool,0.4,av,div,,missed_seats,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,1,,,pool,0.4,seq_pav,div,,missed_seats,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,1,,,pool,0.4,mes+av,div,,missed_seats,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,1,,,pool,0.4,div_av,div,sw,score_share,ok,50,1.0,0.0,1.0,1.0,1.0,1
+impartial_culture,100,15,6,1,,,pool,0.4,div_av,div,,satisfied,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,1,,,pool,0.4,div_seq_cc,div,cov,score_share,ok,50,0.988914449539007,0.012422811452296663,0.9418604651162791,1.0,0.9853839255878479,0.992444973490166
+impartial_culture,100,15,6,1,,,pool,0.4,div_seq_cc,div,,satisfied,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,1,,,pool,0.6,,div,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,1,,,pool,0.6,,div,sw,price,ok,50,1.027517147557925,0.010767955297568734,1.0077519379844961,1.056338028169014,1.0244569285222374,1.0305773665936127
+impartial_culture,100,15,6,1,,,pool,0.6,,div,sw,loss_pct,ok,50,2.6676084613564526,1.0141964982700193,0.7692307692307693,5.333333333333333,2.3793770056933328,2.9558399170195724
+impartial_culture,100,15,6,1,,,pool,0.6,,div,cov,price,ok,50,1.0033522591498245,0.007268563888442013,1.0,1.0246913580246915,1.0012865561487594,1.0054179621508896
+impartial_culture,100,15,6,1,,,pool,0.6,,div,cov,loss_pct,ok,50,0.32905197382726614,0.7118938401092062,0.0,2.4096385542168677,0.12673398302144984,0.5313699646330825
+impartial_culture,100,15,6,1,,,pool,0.6,,div & jr,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,1,,,pool,0.6,,div & jr,sw,price,ok,50,1.027517147557925,0.010767955297568734,1.0077519379844961,1.056338028169014,1.0244569285222374,1.0305773665936127
+impartial_culture,100,15,6,1,,,pool,0.6,,div & jr,sw,loss_pct,ok,50,2.6676084613564526,1.0141964982700193,0.7692307692307693,5.333333333333333,2.3793770056933328,2.9558399170195724
+impartial_culture,100,15,6,1,,,pool,0.6,,div & ejr+,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,1,,,pool,0.6,,div & ejr+,sw,price,ok,50,1.027517147557925,0.010767955297568734,1.0077519379844961,1.056338028169014,1.0244569285222374,1.0305773665936127
+impartial_culture,100,15,6,1,,,pool,0.6,,div & ejr+,sw,loss_pct,ok,50,2.6676084613564526,1.0141964982700193,0.7692307692307693,5.333333333333333,2.3793770056933328,2.9558399170195724
+impartial_culture,100,15,6,1,,,pool,0.6,av,div,,missed_seats,ok,50,2.0,0.0,2.0,2.0,2.0,2.0
+impartial_culture,100,15,6,1,,,pool,0.6,seq_pav,div,,missed_seats,ok,50,1.22,0.648074069840786,0.0,2.0,1.0358193872229287,1.4041806127770713
+impartial_culture,100,15,6,1,,,pool,0.6,mes+av,div,,missed_seats,ok,50,2.0,0.0,2.0,2.0,2.0,2.0
+impartial_culture,100,15,6,1,,,pool,0.6,div_av,div,sw,score_share,ok,50,1.0,0.0,1.0,1.0,1.0,1
+impartial_culture,100,15,6,1,,,pool,0.6,div_av,div,,satisfied,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,1,,,pool,0.6,div_seq_cc,div,cov,score_share,ok,50,0.9846128211053379,0.015401070808890744,0.9418604651162791,1.0,0.980235885210184,0.9889897570004917
+impartial_culture,100,15,6,1,,,pool,0.6,div_seq_cc,div,,satisfied,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,1,,,pool,0.8,,div,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,1,,,pool,0.8,,div,sw,price,ok,50,1.0437013482527486,0.018538476371616888,1.0077519379844961,1.094890510948905,1.0384327715622532,1.048969924943244
+impartial_culture,100,15,6,1,,,pool,0.8,,div,sw,loss_pct,ok,50,4.158037139671656,1.672999036753514,0.7692307692307693,8.666666666666666,3.682576074178922,4.63349820516439
+impartial_culture,100,15,6,1,,,pool,0.8,,div,cov,price,ok,50,1.0045484725749538,0.008336633609953641,1.0,1.0246913580246915,1.002179227517585,1.0069177176323227
+impartial_culture,100,15,6,1,,,pool,0.8,,div,cov,loss_pct,ok,50,0.4461518370283606,0.815947929771035,0.0,2.4096385542168677,0.2142620011391818,0.6780416729175394
+impartial_culture,100,15,6,1,,,pool,0.8,,div & jr,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,1,,,pool,0.8,,div & jr,sw,price,ok,50,1.0437013482527486,0.018538476371616888,1.0077519379844961,1.094890510948905,1.0384327715622532,1.048969924943244
+impartial_culture,100,15,6,1,,,pool,0.8,,div & jr,sw,loss_pct,ok,50,4.158037139671656,1.672999036753514,0.7692307692307693,8.666666666666666,3.682576074178922,4.63349820516439
+impartial_culture,100,15,6,1,,,pool,0.8,,div & ejr+,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,1,,,pool,0.8,,div & ejr+,sw,price,ok,50,1.0437013482527486,0.018538476371616888,1.0077519379844961,1.094890510948905,1.0384327715622532,1.048969924943244
+impartial_culture,100,15,6,1,,,pool,0.8,,div & ejr+,sw,loss_pct,ok,50,4.158037139671656,1.672999036753514,0.7692307692307693,8.666666666666666,3.682576074178922,4.63349820516439
+impartial_culture,100,15,6,1,,,pool,0.8,av,div,,missed_seats,ok,50,3.0,0.0,3.0,3.0,3.0,3.0
+impartial_culture,100,15,6,1,,,pool,0.8,seq_pav,div,,missed_seats,ok,50,2.14,0.7561988724494884,0.0,3.0,1.925090658320439,2.3549093416795612
+impartial_culture,100,15,6,1,,,pool,0.8,mes+av,div,,missed_seats,ok,50,3.0,0.0,3.0,3.0,3.0,3.0
+impartial_culture,100,15,6,1,,,pool,0.8,div_av,div,sw,score_share,ok,50,1.0,0.0,1.0,1.0,1.0,1
+impartial_culture,100,15,6,1,,,pool,0.8,div_av,div,,satisfied,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,1,,,pool,0.8,div_seq_cc,div,cov,score_share,ok,50,0.9832288192227361,0.01732599522768517,0.9411764705882353,1.0,0.9783048258606939,0.9881528125847783
+impartial_culture,100,15,6,1,,,pool,0.8,div_seq_cc,div,,satisfied,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,1,,,pool,1,,div,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,1,,,pool,1,,div,sw,price,ok,50,1.093665958236659,0.03092953064652903,1.0317460317460319,1.171875,1.0848758828849567,1.1024560335883613
+impartial_culture,100,15,6,1,,,pool,1,,div,sw,loss_pct,ok,50,8.493769996762122,2.550316307764554,3.076923076923077,14.666666666666666,7.768978121575956,9.218561871948289
+impartial_culture,100,15,6,1,,,pool,1,,div,cov,price,ok,50,1.023335158789976,0.017463332044078374,1.0,1.0617283950617284,1.018372134736571,1.0282981828433808
+impartial_culture,100,15,6,1,,,pool,1,,div,cov,loss_pct,ok,50,2.2525295476722214,1.6610604028695175,0.0,5.813953488372093,1.7804614043882343,2.7245976909562084
+impartial_culture,100,15,6,1,,,pool,1,,div & jr,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,1,,,pool,1,,div & jr,sw,price,ok,50,1.093665958236659,0.03092953064652903,1.0317460317460319,1.171875,1.0848758828849567,1.1024560335883613
+impartial_culture,100,15,6,1,,,pool,1,,div & jr,sw,loss_pct,ok,50,8.493769996762122,2.550316307764554,3.076923076923077,14.666666666666666,7.768978121575956,9.218561871948289
+impartial_culture,100,15,6,1,,,pool,1,,div & ejr+,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,1,,,pool,1,,div & ejr+,sw,price,ok,50,1.093665958236659,0.03092953064652903,1.0317460317460319,1.171875,1.0848758828849567,1.1024560335883613
+impartial_culture,100,15,6,1,,,pool,1,,div & ejr+,sw,loss_pct,ok,50,8.493769996762122,2.550316307764554,3.076923076923077,14.666666666666666,7.768978121575956,9.218561871948289
+impartial_culture,100,15,6,1,,,pool,1,av,div,,missed_seats,ok,50,6.0,0.0,6.0,6.0,6.0,6.0
+impartial_culture,100,15,6,1,,,pool,1,seq_pav,div,,missed_seats,ok,50,4.64,1.0253919111386491,2.0,6.0,4.3485868432036385,4.931413156796361
+impartial_culture,100,15,6,1,,,pool,1,mes+av,div,,missed_seats,ok,50,6.0,0.0,6.0,6.0,6.0,6.0
+impartial_culture,100,15,6,1,,,pool,1,div_av,div,sw,score_share,ok,50,1.0,0.0,1.0,1.0,1.0,1
+impartial_culture,100,15,6,1,,,pool,1,div_av,div,,satisfied,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,1,,,pool,1,div_seq_cc,div,cov,score_share,ok,50,0.9754887414301853,0.023310507527204975,0.9135802469135802,1.0,0.968863968490944,0.9821135143694265
+impartial_culture,100,15,6,1,,,pool,1,div_seq_cc,div,,satisfied,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,1,,,approvals,0,,div,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,1,,,approvals,0,,div,sw,price,ok,50,1.0,0.0,1.0,1.0,1,1.0
+impartial_culture,100,15,6,1,,,approvals,0,,div,sw,loss_pct,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,1,,,approvals,0,,div,cov,price,ok,50,1.0,0.0,1.0,1.0,1,1.0
+impartial_culture,100,15,6,1,,,approvals,0,,div,cov,loss_pct,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,1,,,approvals,0,,div & jr,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,1,,,approvals,0,,div & jr,sw,price,ok,50,1.0,0.0,1.0,1.0,1,1.0
+impartial_culture,100,15,6,1,,,approvals,0,,div & jr,sw,loss_pct,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,1,,,approvals,0,,div & ejr+,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,1,,,approvals,0,,div & ejr+,sw,price,ok,50,1.0,0.0,1.0,1.0,1,1.0
+impartial_culture,100,15,6,1,,,approvals,0,,div & ejr+,sw,loss_pct,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,1,,,approvals,0,av,div,,missed_seats,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,1,,,approvals,0,seq_pav,div,,missed_seats,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,1,,,approvals,0,mes+av,div,,missed_seats,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,1,,,approvals,0,div_av,div,sw,score_share,ok,50,1.0,0.0,1.0,1.0,1.0,1
+impartial_culture,100,15,6,1,,,approvals,0,div_av,div,,satisfied,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,1,,,approvals,0,div_seq_cc,div,cov,score_share,ok,50,0.988914449539007,0.012422811452296663,0.9418604651162791,1.0,0.9853839255878479,0.992444973490166
+impartial_culture,100,15,6,1,,,approvals,0,div_seq_cc,div,,satisfied,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,1,,,approvals,0.2,,div,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,1,,,approvals,0.2,,div,sw,price,ok,50,1.0,0.0,1.0,1.0,1,1.0
+impartial_culture,100,15,6,1,,,approvals,0.2,,div,sw,loss_pct,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,1,,,approvals,0.2,,div,cov,price,ok,50,1.0,0.0,1.0,1.0,1,1.0
+impartial_culture,100,15,6,1,,,approvals,0.2,,div,cov,loss_pct,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,1,,,approvals,0.2,,div & jr,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,1,,,approvals,0.2,,div & jr,sw,price,ok,50,1.0,0.0,1.0,1.0,1,1.0
+impartial_culture,100,15,6,1,,,approvals,0.2,,div & jr,sw,loss_pct,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,1,,,approvals,0.2,,div & ejr+,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,1,,,approvals,0.2,,div & ejr+,sw,price,ok,50,1.0,0.0,1.0,1.0,1,1.0
+impartial_culture,100,15,6,1,,,approvals,0.2,,div & ejr+,sw,loss_pct,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,1,,,approvals,0.2,av,div,,missed_seats,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,1,,,approvals,0.2,seq_pav,div,,missed_seats,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,1,,,approvals,0.2,mes+av,div,,missed_seats,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,1,,,approvals,0.2,div_av,div,sw,score_share,ok,50,1.0,0.0,1.0,1.0,1.0,1
+impartial_culture,100,15,6,1,,,approvals,0.2,div_av,div,,satisfied,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,1,,,approvals,0.2,div_seq_cc,div,cov,score_share,ok,50,0.988914449539007,0.012422811452296663,0.9418604651162791,1.0,0.9853839255878479,0.992444973490166
+impartial_culture,100,15,6,1,,,approvals,0.2,div_seq_cc,div,,satisfied,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,1,,,approvals,0.4,,div,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,1,,,approvals,0.4,,div,sw,price,ok,50,1.0,0.0,1.0,1.0,1,1.0
+impartial_culture,100,15,6,1,,,approvals,0.4,,div,sw,loss_pct,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,1,,,approvals,0.4,,div,cov,price,ok,50,1.0,0.0,1.0,1.0,1,1.0
+impartial_culture,100,15,6,1,,,approvals,0.4,,div,cov,loss_pct,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,1,,,approvals,0.4,,div & jr,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,1,,,approvals,0.4,,div & jr,sw,price,ok,50,1.0,0.0,1.0,1.0,1,1.0
+impartial_culture,100,15,6,1,,,approvals,0.4,,div & jr,sw,loss_pct,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,1,,,approvals,0.4,,div & ejr+,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,1,,,approvals,0.4,,div & ejr+,sw,price,ok,50,1.0,0.0,1.0,1.0,1,1.0
+impartial_culture,100,15,6,1,,,approvals,0.4,,div & ejr+,sw,loss_pct,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,1,,,approvals,0.4,av,div,,missed_seats,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,1,,,approvals,0.4,seq_pav,div,,missed_seats,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,1,,,approvals,0.4,mes+av,div,,missed_seats,ok,50,0.0,0.0,0.0,0.0,0,0.0
+impartial_culture,100,15,6,1,,,approvals,0.4,div_av,div,sw,score_share,ok,50,1.0,0.0,1.0,1.0,1.0,1
+impartial_culture,100,15,6,1,,,approvals,0.4,div_av,div,,satisfied,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,1,,,approvals,0.4,div_seq_cc,div,cov,score_share,ok,50,0.988914449539007,0.012422811452296663,0.9418604651162791,1.0,0.9853839255878479,0.992444973490166
+impartial_culture,100,15,6,1,,,approvals,0.4,div_seq_cc,div,,satisfied,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,1,,,approvals,0.6,,div,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,1,,,approvals,0.6,,div,sw,price,ok,50,1.0130034035900517,0.009916802832803981,1.0,1.0335570469798658,1.0101850794083977,1.0158217277717057
+impartial_culture,100,15,6,1,,,approvals,0.6,,div,sw,loss_pct,ok,50,1.2744174700347728,0.9622469266707088,0.0,3.2467532467532467,1.0009499192645273,1.5478850208050183
+impartial_culture,100,15,6,1,,,approvals,0.6,,div,cov,price,ok,50,1.0009495798319328,0.00404550643050332,1.0,1.0238095238095237,1,1.0020993000383696
+impartial_culture,100,15,6,1,,,approvals,0.6,,div,cov,loss_pct,ok,50,0.093296853625171,0.39665126134379813,0.0,2.3255813953488373,0,0.20602389482749336
+impartial_culture,100,15,6,1,,,approvals,0.6,,div & jr,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,1,,,approvals,0.6,,div & jr,sw,price,ok,50,1.0130034035900517,0.009916802832803981,1.0,1.0335570469798658,1.0101850794083977,1.0158217277717057
+impartial_culture,100,15,6,1,,,approvals,0.6,,div & jr,sw,loss_pct,ok,50,1.2744174700347728,0.9622469266707088,0.0,3.2467532467532467,1.0009499192645273,1.5478850208050183
+impartial_culture,100,15,6,1,,,approvals,0.6,,div & ejr+,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,1,,,approvals,0.6,,div & ejr+,sw,price,ok,50,1.0130034035900517,0.009916802832803981,1.0,1.0335570469798658,1.0101850794083977,1.0158217277717057
+impartial_culture,100,15,6,1,,,approvals,0.6,,div & ejr+,sw,loss_pct,ok,50,1.2744174700347728,0.9622469266707088,0.0,3.2467532467532467,1.0009499192645273,1.5478850208050183
+impartial_culture,100,15,6,1,,,approvals,0.6,av,div,,missed_seats,ok,50,1.3,0.4629100498862757,1.0,2.0,1.168442419444949,1.4315575805550511
+impartial_culture,100,15,6,1,,,approvals,0.6,seq_pav,div,,missed_seats,ok,50,0.58,0.7024737630368141,0.0,2.0,0.3803591654766849,0.779640834523315
+impartial_culture,100,15,6,1,,,approvals,0.6,mes+av,div,,missed_seats,ok,50,1.3,0.4629100498862757,1.0,2.0,1.168442419444949,1.4315575805550511
+impartial_culture,100,15,6,1,,,approvals,0.6,div_av,div,sw,score_share,ok,50,1.0,0.0,1.0,1.0,1.0,1
+impartial_culture,100,15,6,1,,,approvals,0.6,div_av,div,,satisfied,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,1,,,approvals,0.6,div_seq_cc,div,cov,score_share,ok,50,0.9862360510128194,0.014675303817883137,0.9418604651162791,1.0,0.9820653758143325,0.9904067262113063
+impartial_culture,100,15,6,1,,,approvals,0.6,div_seq_cc,div,,satisfied,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,1,,,approvals,0.8,,div,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,1,,,approvals,0.8,,div,sw,price,ok,50,1.0276823088482476,0.010776236381833842,1.0077519379844961,1.056338028169014,1.0246197363544518,1.0307448813420435
+impartial_culture,100,15,6,1,,,approvals,0.8,,div,sw,loss_pct,ok,50,2.6832334613564526,1.0151228738678442,0.7692307692307693,5.333333333333333,2.394738732661423,2.9717281900514823
+impartial_culture,100,15,6,1,,,approvals,0.8,,div,cov,price,ok,50,1.0033522591498245,0.007268563888442013,1.0,1.0246913580246915,1.0012865561487594,1.0054179621508896
+impartial_culture,100,15,6,1,,,approvals,0.8,,div,cov,loss_pct,ok,50,0.32905197382726614,0.7118938401092062,0.0,2.4096385542168677,0.12673398302144984,0.5313699646330825
+impartial_culture,100,15,6,1,,,approvals,0.8,,div & jr,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,1,,,approvals,0.8,,div & jr,sw,price,ok,50,1.0276823088482476,0.010776236381833842,1.0077519379844961,1.056338028169014,1.0246197363544518,1.0307448813420435
+impartial_culture,100,15,6,1,,,approvals,0.8,,div & jr,sw,loss_pct,ok,50,2.6832334613564526,1.0151228738678442,0.7692307692307693,5.333333333333333,2.394738732661423,2.9717281900514823
+impartial_culture,100,15,6,1,,,approvals,0.8,,div & ejr+,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,1,,,approvals,0.8,,div & ejr+,sw,price,ok,50,1.0276823088482476,0.010776236381833842,1.0077519379844961,1.056338028169014,1.0246197363544518,1.0307448813420435
+impartial_culture,100,15,6,1,,,approvals,0.8,,div & ejr+,sw,loss_pct,ok,50,2.6832334613564526,1.0151228738678442,0.7692307692307693,5.333333333333333,2.394738732661423,2.9717281900514823
+impartial_culture,100,15,6,1,,,approvals,0.8,av,div,,missed_seats,ok,50,2.04,0.19794866372215741,2.0,3.0,1.9837436122205812,2.0962563877794187
+impartial_culture,100,15,6,1,,,approvals,0.8,seq_pav,div,,missed_seats,ok,50,1.26,0.6642473107178669,0.0,2.0,1.0712230030224872,1.4487769969775128
+impartial_culture,100,15,6,1,,,approvals,0.8,mes+av,div,,missed_seats,ok,50,2.04,0.19794866372215741,2.0,3.0,1.9837436122205812,2.0962563877794187
+impartial_culture,100,15,6,1,,,approvals,0.8,div_av,div,sw,score_share,ok,50,1.0,0.0,1.0,1.0,1.0,1
+impartial_culture,100,15,6,1,,,approvals,0.8,div_av,div,,satisfied,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,1,,,approvals,0.8,div_seq_cc,div,cov,score_share,ok,50,0.9846128211053379,0.015401070808890744,0.9418604651162791,1.0,0.980235885210184,0.9889897570004917
+impartial_culture,100,15,6,1,,,approvals,0.8,div_seq_cc,div,,satisfied,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,1,,,approvals,1,,div,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,1,,,approvals,1,,div,sw,price,ok,50,1.0437013482527486,0.018538476371616888,1.0077519379844961,1.094890510948905,1.0384327715622532,1.048969924943244
+impartial_culture,100,15,6,1,,,approvals,1,,div,sw,loss_pct,ok,50,4.158037139671656,1.672999036753514,0.7692307692307693,8.666666666666666,3.682576074178922,4.63349820516439
+impartial_culture,100,15,6,1,,,approvals,1,,div,cov,price,ok,50,1.0072156101206182,0.009779204389859316,1.0,1.0365853658536586,1.0044363909837701,1.0099948292574663
+impartial_culture,100,15,6,1,,,approvals,1,,div,cov,loss_pct,ok,50,0.7073150612911868,0.9539873120039021,0.0,3.5294117647058822,0.4361948670368541,0.9784352555455196
+impartial_culture,100,15,6,1,,,approvals,1,,div & jr,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,1,,,approvals,1,,div & jr,sw,price,ok,50,1.0437013482527486,0.018538476371616888,1.0077519379844961,1.094890510948905,1.0384327715622532,1.048969924943244
+impartial_culture,100,15,6,1,,,approvals,1,,div & jr,sw,loss_pct,ok,50,4.158037139671656,1.672999036753514,0.7692307692307693,8.666666666666666,3.682576074178922,4.63349820516439
+impartial_culture,100,15,6,1,,,approvals,1,,div & ejr+,,feasible,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,1,,,approvals,1,,div & ejr+,sw,price,ok,50,1.0437013482527486,0.018538476371616888,1.0077519379844961,1.094890510948905,1.0384327715622532,1.048969924943244
+impartial_culture,100,15,6,1,,,approvals,1,,div & ejr+,sw,loss_pct,ok,50,4.158037139671656,1.672999036753514,0.7692307692307693,8.666666666666666,3.682576074178922,4.63349820516439
+impartial_culture,100,15,6,1,,,approvals,1,av,div,,missed_seats,ok,50,3.4,0.4948716593053935,3.0,4.0,3.259359030551453,3.540640969448547
+impartial_culture,100,15,6,1,,,approvals,1,seq_pav,div,,missed_seats,ok,50,2.3,0.9529760045804524,0.0,4.0,2.029167216135351,2.5708327838646485
+impartial_culture,100,15,6,1,,,approvals,1,mes+av,div,,missed_seats,ok,50,3.4,0.4948716593053935,3.0,4.0,3.259359030551453,3.540640969448547
+impartial_culture,100,15,6,1,,,approvals,1,div_av,div,sw,score_share,ok,50,1.0,0.0,1.0,1.0,1.0,1
+impartial_culture,100,15,6,1,,,approvals,1,div_av,div,,satisfied,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+impartial_culture,100,15,6,1,,,approvals,1,div_seq_cc,div,cov,score_share,ok,50,0.9839175407517949,0.01779128792852366,0.9285714285714286,1.0,0.9788613126672894,0.9889737688363005
+impartial_culture,100,15,6,1,,,approvals,1,div_seq_cc,div,,satisfied,ok,50,1.0,0.0,1.0,1.0,0.9286524008666414,1
+party_list,120,15,6,,balanced,0.05,pool,0,,div,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.05,pool,0,,div & jr,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.05,pool,0,,div & ejr+,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.05,pool,0,,div & ejr+,sw,price,ok,300,1.0136351217171806,0.013126128125313215,1.0,1.0633802816901408,1.0121437510908178,1.0151264923435435
+party_list,120,15,6,,balanced,0.05,pool,0,,div & ejr+,sw,loss_pct,ok,300,1.3289030743419348,1.2606116276607409,0.0,5.960264900662252,1.185674306894587,1.4721318417892826
+party_list,120,15,6,,balanced,0.05,pool,0,,div,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,balanced,0.05,pool,0,,div,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,balanced,0.05,pool,0,,ejr+,sw,price,ok,300,1.0136351217171806,0.013126128125313215,1.0,1.0633802816901408,1.0121437510908178,1.0151264923435435
+party_list,120,15,6,,balanced,0.05,pool,0,,ejr+,sw,loss_pct,ok,300,1.3289030743419348,1.2606116276607409,0.0,5.960264900662252,1.185674306894587,1.4721318417892826
+party_list,120,15,6,,balanced,0.05,pool,0.2,,div,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.05,pool,0.2,,div & jr,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.05,pool,0.2,,div & ejr+,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.05,pool,0.2,,div & ejr+,sw,price,ok,300,1.0136351217171806,0.013126128125313215,1.0,1.0633802816901408,1.0121437510908178,1.0151264923435435
+party_list,120,15,6,,balanced,0.05,pool,0.2,,div & ejr+,sw,loss_pct,ok,300,1.3289030743419348,1.2606116276607409,0.0,5.960264900662252,1.185674306894587,1.4721318417892826
+party_list,120,15,6,,balanced,0.05,pool,0.2,,div,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,balanced,0.05,pool,0.2,,div,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,balanced,0.05,pool,0.2,,ejr+,sw,price,ok,300,1.0136351217171806,0.013126128125313215,1.0,1.0633802816901408,1.0121437510908178,1.0151264923435435
+party_list,120,15,6,,balanced,0.05,pool,0.2,,ejr+,sw,loss_pct,ok,300,1.3289030743419348,1.2606116276607409,0.0,5.960264900662252,1.185674306894587,1.4721318417892826
+party_list,120,15,6,,balanced,0.05,pool,0.4,,div,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.05,pool,0.4,,div & jr,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.05,pool,0.4,,div & ejr+,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.05,pool,0.4,,div & ejr+,sw,price,ok,300,1.0136351217171806,0.013126128125313215,1.0,1.0633802816901408,1.0121437510908178,1.0151264923435435
+party_list,120,15,6,,balanced,0.05,pool,0.4,,div & ejr+,sw,loss_pct,ok,300,1.3289030743419348,1.2606116276607409,0.0,5.960264900662252,1.185674306894587,1.4721318417892826
+party_list,120,15,6,,balanced,0.05,pool,0.4,,div,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,balanced,0.05,pool,0.4,,div,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,balanced,0.05,pool,0.4,,ejr+,sw,price,ok,300,1.0136351217171806,0.013126128125313215,1.0,1.0633802816901408,1.0121437510908178,1.0151264923435435
+party_list,120,15,6,,balanced,0.05,pool,0.4,,ejr+,sw,loss_pct,ok,300,1.3289030743419348,1.2606116276607409,0.0,5.960264900662252,1.185674306894587,1.4721318417892826
+party_list,120,15,6,,balanced,0.05,pool,0.6,,div,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.05,pool,0.6,,div & jr,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.05,pool,0.6,,div & ejr+,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.05,pool,0.6,,div & ejr+,sw,price,ok,300,1.0175316082657533,0.015027955616277957,1.0,1.0633802816901408,1.0158241549050644,1.0192390616264422
+party_list,120,15,6,,balanced,0.05,pool,0.6,,div & ejr+,sw,loss_pct,ok,300,1.7018152463038945,1.4363171794625418,0.0,5.960264900662252,1.5386230824654412,1.8650074101423477
+party_list,120,15,6,,balanced,0.05,pool,0.6,,div,sw,price,ok,300,1.0175316082657533,0.015027955616277957,1.0,1.0633802816901408,1.0158241549050644,1.0192390616264422
+party_list,120,15,6,,balanced,0.05,pool,0.6,,div,sw,loss_pct,ok,300,1.7018152463038945,1.4363171794625418,0.0,5.960264900662252,1.5386230824654412,1.8650074101423477
+party_list,120,15,6,,balanced,0.05,pool,0.6,,ejr+,sw,price,ok,300,1.0136351217171806,0.013126128125313215,1.0,1.0633802816901408,1.0121437510908178,1.0151264923435435
+party_list,120,15,6,,balanced,0.05,pool,0.6,,ejr+,sw,loss_pct,ok,300,1.3289030743419348,1.2606116276607409,0.0,5.960264900662252,1.185674306894587,1.4721318417892826
+party_list,120,15,6,,balanced,0.05,pool,0.8,,div,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.05,pool,0.8,,div & jr,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.05,pool,0.8,,div & ejr+,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.05,pool,0.8,,div & ejr+,sw,price,ok,300,1.0284392425048665,0.024986975209700123,1.0,1.1258741258741258,1.0256002605511907,1.0312782244585423
+party_list,120,15,6,,balanced,0.05,pool,0.8,,div & ejr+,sw,loss_pct,ok,300,2.7094393021165875,2.30722117357469,0.0,11.180124223602485,2.4472963568442623,2.9715822473889126
+party_list,120,15,6,,balanced,0.05,pool,0.8,,div,sw,price,ok,300,1.0284392425048665,0.024986975209700123,1.0,1.1258741258741258,1.0256002605511907,1.0312782244585423
+party_list,120,15,6,,balanced,0.05,pool,0.8,,div,sw,loss_pct,ok,300,2.7094393021165875,2.30722117357469,0.0,11.180124223602485,2.4472963568442623,2.9715822473889126
+party_list,120,15,6,,balanced,0.05,pool,0.8,,ejr+,sw,price,ok,300,1.0136351217171806,0.013126128125313215,1.0,1.0633802816901408,1.0121437510908178,1.0151264923435435
+party_list,120,15,6,,balanced,0.05,pool,0.8,,ejr+,sw,loss_pct,ok,300,1.3289030743419348,1.2606116276607409,0.0,5.960264900662252,1.185674306894587,1.4721318417892826
+party_list,120,15,6,,balanced,0.05,pool,1,,div,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.05,pool,1,,div & jr,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.05,pool,1,,div & ejr+,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.05,pool,1,,div & ejr+,sw,price,ok,300,1.0608583295898424,0.043815126540228636,1.0,1.2243346007604563,1.0558801218435345,1.0658365373361502
+party_list,120,15,6,,balanced,0.05,pool,1,,div & ejr+,sw,loss_pct,ok,300,5.581460661556935,3.7761440159046513,0.0,18.322981366459626,5.15242094683898,6.010500376274891
+party_list,120,15,6,,balanced,0.05,pool,1,,div,sw,price,ok,300,1.0608583295898424,0.043815126540228636,1.0,1.2243346007604563,1.0558801218435345,1.0658365373361502
+party_list,120,15,6,,balanced,0.05,pool,1,,div,sw,loss_pct,ok,300,5.581460661556935,3.7761440159046513,0.0,18.322981366459626,5.15242094683898,6.010500376274891
+party_list,120,15,6,,balanced,0.05,pool,1,,ejr+,sw,price,ok,300,1.0136351217171806,0.013126128125313215,1.0,1.0633802816901408,1.0121437510908178,1.0151264923435435
+party_list,120,15,6,,balanced,0.05,pool,1,,ejr+,sw,loss_pct,ok,300,1.3289030743419348,1.2606116276607409,0.0,5.960264900662252,1.185674306894587,1.4721318417892826
+party_list,120,15,6,,balanced,0.05,approvals,0,,div,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.05,approvals,0,,div & jr,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.05,approvals,0,,div & ejr+,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.05,approvals,0,,div & ejr+,sw,price,ok,300,1.0136351217171806,0.013126128125313215,1.0,1.0633802816901408,1.0121437510908178,1.0151264923435435
+party_list,120,15,6,,balanced,0.05,approvals,0,,div & ejr+,sw,loss_pct,ok,300,1.3289030743419348,1.2606116276607409,0.0,5.960264900662252,1.185674306894587,1.4721318417892826
+party_list,120,15,6,,balanced,0.05,approvals,0,,div,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,balanced,0.05,approvals,0,,div,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,balanced,0.05,approvals,0,,ejr+,sw,price,ok,300,1.0136351217171806,0.013126128125313215,1.0,1.0633802816901408,1.0121437510908178,1.0151264923435435
+party_list,120,15,6,,balanced,0.05,approvals,0,,ejr+,sw,loss_pct,ok,300,1.3289030743419348,1.2606116276607409,0.0,5.960264900662252,1.185674306894587,1.4721318417892826
+party_list,120,15,6,,balanced,0.05,approvals,0.2,,div,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.05,approvals,0.2,,div & jr,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.05,approvals,0.2,,div & ejr+,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.05,approvals,0.2,,div & ejr+,sw,price,ok,300,1.0136351217171806,0.013126128125313215,1.0,1.0633802816901408,1.0121437510908178,1.0151264923435435
+party_list,120,15,6,,balanced,0.05,approvals,0.2,,div & ejr+,sw,loss_pct,ok,300,1.3289030743419348,1.2606116276607409,0.0,5.960264900662252,1.185674306894587,1.4721318417892826
+party_list,120,15,6,,balanced,0.05,approvals,0.2,,div,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,balanced,0.05,approvals,0.2,,div,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,balanced,0.05,approvals,0.2,,ejr+,sw,price,ok,300,1.0136351217171806,0.013126128125313215,1.0,1.0633802816901408,1.0121437510908178,1.0151264923435435
+party_list,120,15,6,,balanced,0.05,approvals,0.2,,ejr+,sw,loss_pct,ok,300,1.3289030743419348,1.2606116276607409,0.0,5.960264900662252,1.185674306894587,1.4721318417892826
+party_list,120,15,6,,balanced,0.05,approvals,0.4,,div,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.05,approvals,0.4,,div & jr,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.05,approvals,0.4,,div & ejr+,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.05,approvals,0.4,,div & ejr+,sw,price,ok,300,1.0136351217171806,0.013126128125313215,1.0,1.0633802816901408,1.0121437510908178,1.0151264923435435
+party_list,120,15,6,,balanced,0.05,approvals,0.4,,div & ejr+,sw,loss_pct,ok,300,1.3289030743419348,1.2606116276607409,0.0,5.960264900662252,1.185674306894587,1.4721318417892826
+party_list,120,15,6,,balanced,0.05,approvals,0.4,,div,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,balanced,0.05,approvals,0.4,,div,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,balanced,0.05,approvals,0.4,,ejr+,sw,price,ok,300,1.0136351217171806,0.013126128125313215,1.0,1.0633802816901408,1.0121437510908178,1.0151264923435435
+party_list,120,15,6,,balanced,0.05,approvals,0.4,,ejr+,sw,loss_pct,ok,300,1.3289030743419348,1.2606116276607409,0.0,5.960264900662252,1.185674306894587,1.4721318417892826
+party_list,120,15,6,,balanced,0.05,approvals,0.6,,div,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.05,approvals,0.6,,div & jr,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.05,approvals,0.6,,div & ejr+,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.05,approvals,0.6,,div & ejr+,sw,price,ok,300,1.0147619080753407,0.013038965715075373,1.0,1.0633802816901408,1.0132804407088816,1.0162433754417999
+party_list,120,15,6,,balanced,0.05,approvals,0.6,,div & ejr+,sw,loss_pct,ok,300,1.4386921876815417,1.2514461669338364,0.0,5.960264900662252,1.2965047858809933,1.5808795894820902
+party_list,120,15,6,,balanced,0.05,approvals,0.6,,div,sw,price,ok,300,1.0122189884520758,0.010734028509324442,1.0,1.053156146179402,1.0109994045299537,1.0134385723741979
+party_list,120,15,6,,balanced,0.05,approvals,0.6,,div,sw,loss_pct,ok,300,1.1961544612578026,1.0403069153703322,0.0,5.047318611987381,1.077956378687407,1.3143525438281982
+party_list,120,15,6,,balanced,0.05,approvals,0.6,,ejr+,sw,price,ok,300,1.0136351217171806,0.013126128125313215,1.0,1.0633802816901408,1.0121437510908178,1.0151264923435435
+party_list,120,15,6,,balanced,0.05,approvals,0.6,,ejr+,sw,loss_pct,ok,300,1.3289030743419348,1.2606116276607409,0.0,5.960264900662252,1.185674306894587,1.4721318417892826
+party_list,120,15,6,,balanced,0.05,approvals,0.8,,div,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.05,approvals,0.8,,div & jr,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.05,approvals,0.8,,div & ejr+,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.05,approvals,0.8,,div & ejr+,sw,price,ok,300,1.0199318160759596,0.014453068510864395,1.0,1.0633802816901408,1.0182896805100006,1.0215739516419187
+party_list,120,15,6,,balanced,0.05,approvals,0.8,,div & ejr+,sw,loss_pct,ok,300,1.9347435884975608,1.3799423107697808,0.0,5.960264900662252,1.7779566511227518,2.0915305258723698
+party_list,120,15,6,,balanced,0.05,approvals,0.8,,div,sw,price,ok,300,1.0199318160759596,0.014453068510864395,1.0,1.0633802816901408,1.0182896805100006,1.0215739516419187
+party_list,120,15,6,,balanced,0.05,approvals,0.8,,div,sw,loss_pct,ok,300,1.9347435884975608,1.3799423107697808,0.0,5.960264900662252,1.7779566511227518,2.0915305258723698
+party_list,120,15,6,,balanced,0.05,approvals,0.8,,ejr+,sw,price,ok,300,1.0136351217171806,0.013126128125313215,1.0,1.0633802816901408,1.0121437510908178,1.0151264923435435
+party_list,120,15,6,,balanced,0.05,approvals,0.8,,ejr+,sw,loss_pct,ok,300,1.3289030743419348,1.2606116276607409,0.0,5.960264900662252,1.185674306894587,1.4721318417892826
+party_list,120,15,6,,balanced,0.05,approvals,1,,div,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.05,approvals,1,,div & jr,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.05,approvals,1,,div & ejr+,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.05,approvals,1,,div & ejr+,sw,price,ok,300,1.0284516337398901,0.02497557997663525,1.0,1.1258741258741258,1.025613946495188,1.0312893209845924
+party_list,120,15,6,,balanced,0.05,approvals,1,,div & ejr+,sw,loss_pct,ok,300,2.710664792312666,2.3060705124756264,0.0,11.180124223602485,2.4486525833966875,2.9726770012286448
+party_list,120,15,6,,balanced,0.05,approvals,1,,div,sw,price,ok,300,1.0284516337398901,0.02497557997663525,1.0,1.1258741258741258,1.025613946495188,1.0312893209845924
+party_list,120,15,6,,balanced,0.05,approvals,1,,div,sw,loss_pct,ok,300,2.710664792312666,2.3060705124756264,0.0,11.180124223602485,2.4486525833966875,2.9726770012286448
+party_list,120,15,6,,balanced,0.05,approvals,1,,ejr+,sw,price,ok,300,1.0136351217171806,0.013126128125313215,1.0,1.0633802816901408,1.0121437510908178,1.0151264923435435
+party_list,120,15,6,,balanced,0.05,approvals,1,,ejr+,sw,loss_pct,ok,300,1.3289030743419348,1.2606116276607409,0.0,5.960264900662252,1.185674306894587,1.4721318417892826
+party_list,120,15,6,,balanced,0.05,voters,0,,div,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.05,voters,0,,div & jr,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.05,voters,0,,div & ejr+,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.05,voters,0,,div & ejr+,sw,price,ok,300,1.0136351217171806,0.013126128125313215,1.0,1.0633802816901408,1.0121437510908178,1.0151264923435435
+party_list,120,15,6,,balanced,0.05,voters,0,,div & ejr+,sw,loss_pct,ok,300,1.3289030743419348,1.2606116276607409,0.0,5.960264900662252,1.185674306894587,1.4721318417892826
+party_list,120,15,6,,balanced,0.05,voters,0,,div,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,balanced,0.05,voters,0,,div,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,balanced,0.05,voters,0,,ejr+,sw,price,ok,300,1.0136351217171806,0.013126128125313215,1.0,1.0633802816901408,1.0121437510908178,1.0151264923435435
+party_list,120,15,6,,balanced,0.05,voters,0,,ejr+,sw,loss_pct,ok,300,1.3289030743419348,1.2606116276607409,0.0,5.960264900662252,1.185674306894587,1.4721318417892826
+party_list,120,15,6,,balanced,0.05,voters,0.2,,div,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.05,voters,0.2,,div & jr,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.05,voters,0.2,,div & ejr+,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.05,voters,0.2,,div & ejr+,sw,price,ok,300,1.0136351217171806,0.013126128125313215,1.0,1.0633802816901408,1.0121437510908178,1.0151264923435435
+party_list,120,15,6,,balanced,0.05,voters,0.2,,div & ejr+,sw,loss_pct,ok,300,1.3289030743419348,1.2606116276607409,0.0,5.960264900662252,1.185674306894587,1.4721318417892826
+party_list,120,15,6,,balanced,0.05,voters,0.2,,div,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,balanced,0.05,voters,0.2,,div,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,balanced,0.05,voters,0.2,,ejr+,sw,price,ok,300,1.0136351217171806,0.013126128125313215,1.0,1.0633802816901408,1.0121437510908178,1.0151264923435435
+party_list,120,15,6,,balanced,0.05,voters,0.2,,ejr+,sw,loss_pct,ok,300,1.3289030743419348,1.2606116276607409,0.0,5.960264900662252,1.185674306894587,1.4721318417892826
+party_list,120,15,6,,balanced,0.05,voters,0.4,,div,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.05,voters,0.4,,div & jr,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.05,voters,0.4,,div & ejr+,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.05,voters,0.4,,div & ejr+,sw,price,ok,300,1.0136351217171806,0.013126128125313215,1.0,1.0633802816901408,1.0121437510908178,1.0151264923435435
+party_list,120,15,6,,balanced,0.05,voters,0.4,,div & ejr+,sw,loss_pct,ok,300,1.3289030743419348,1.2606116276607409,0.0,5.960264900662252,1.185674306894587,1.4721318417892826
+party_list,120,15,6,,balanced,0.05,voters,0.4,,div,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,balanced,0.05,voters,0.4,,div,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,balanced,0.05,voters,0.4,,ejr+,sw,price,ok,300,1.0136351217171806,0.013126128125313215,1.0,1.0633802816901408,1.0121437510908178,1.0151264923435435
+party_list,120,15,6,,balanced,0.05,voters,0.4,,ejr+,sw,loss_pct,ok,300,1.3289030743419348,1.2606116276607409,0.0,5.960264900662252,1.185674306894587,1.4721318417892826
+party_list,120,15,6,,balanced,0.05,voters,0.6,,div,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.05,voters,0.6,,div & jr,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.05,voters,0.6,,div & ejr+,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.05,voters,0.6,,div & ejr+,sw,price,ok,300,1.0144738729970888,0.013015637839999247,1.0,1.0633802816901408,1.0129950561081604,1.0159526898860172
+party_list,120,15,6,,balanced,0.05,voters,0.6,,div & ejr+,sw,loss_pct,ok,300,1.4107666044928007,1.2491141159356849,0.0,5.960264900662252,1.2688441667642634,1.552689042221338
+party_list,120,15,6,,balanced,0.05,voters,0.6,,div,sw,price,ok,300,1.0105533254918877,0.01018073945174939,1.0,1.0439189189189189,1.009396605427293,1.0117100455564825
+party_list,120,15,6,,balanced,0.05,voters,0.6,,div,sw,loss_pct,ok,300,1.0343767765090064,0.989497188664364,0.0,4.207119741100324,0.9219516174709256,1.146801935547087
+party_list,120,15,6,,balanced,0.05,voters,0.6,,ejr+,sw,price,ok,300,1.0136351217171806,0.013126128125313215,1.0,1.0633802816901408,1.0121437510908178,1.0151264923435435
+party_list,120,15,6,,balanced,0.05,voters,0.6,,ejr+,sw,loss_pct,ok,300,1.3289030743419348,1.2606116276607409,0.0,5.960264900662252,1.185674306894587,1.4721318417892826
+party_list,120,15,6,,balanced,0.05,voters,0.8,,div,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.05,voters,0.8,,div & jr,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.05,voters,0.8,,div & ejr+,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.05,voters,0.8,,div & ejr+,sw,price,ok,300,1.019386214094576,0.014436022672824693,1.0,1.0633802816901408,1.017746015250696,1.0210264129384559
+party_list,120,15,6,,balanced,0.05,voters,0.8,,div & ejr+,sw,loss_pct,ok,300,1.8822946729040995,1.3788564565575825,0.0,5.960264900662252,1.725631108626149,2.0389582371820496
+party_list,120,15,6,,balanced,0.05,voters,0.8,,div,sw,price,ok,300,1.019386214094576,0.014436022672824693,1.0,1.0633802816901408,1.017746015250696,1.0210264129384559
+party_list,120,15,6,,balanced,0.05,voters,0.8,,div,sw,loss_pct,ok,300,1.8822946729040995,1.3788564565575825,0.0,5.960264900662252,1.725631108626149,2.0389582371820496
+party_list,120,15,6,,balanced,0.05,voters,0.8,,ejr+,sw,price,ok,300,1.0136351217171806,0.013126128125313215,1.0,1.0633802816901408,1.0121437510908178,1.0151264923435435
+party_list,120,15,6,,balanced,0.05,voters,0.8,,ejr+,sw,loss_pct,ok,300,1.3289030743419348,1.2606116276607409,0.0,5.960264900662252,1.185674306894587,1.4721318417892826
+party_list,120,15,6,,balanced,0.05,voters,1,,div,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.05,voters,1,,div & jr,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.05,voters,1,,div & ejr+,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.05,voters,1,,div & ejr+,sw,price,ok,300,1.0286165472750508,0.02482203137612744,1.0,1.1258741258741258,1.0257963059877804,1.0314367885623212
+party_list,120,15,6,,balanced,0.05,voters,1,,div & ejr+,sw,loss_pct,ok,300,2.7269789825586654,2.2905332435806236,0.0,11.180124223602485,2.466732094400087,2.987225870717244
+party_list,120,15,6,,balanced,0.05,voters,1,,div,sw,price,ok,300,1.0286165472750508,0.02482203137612744,1.0,1.1258741258741258,1.0257963059877804,1.0314367885623212
+party_list,120,15,6,,balanced,0.05,voters,1,,div,sw,loss_pct,ok,300,2.7269789825586654,2.2905332435806236,0.0,11.180124223602485,2.466732094400087,2.987225870717244
+party_list,120,15,6,,balanced,0.05,voters,1,,ejr+,sw,price,ok,300,1.0136351217171806,0.013126128125313215,1.0,1.0633802816901408,1.0121437510908178,1.0151264923435435
+party_list,120,15,6,,balanced,0.05,voters,1,,ejr+,sw,loss_pct,ok,300,1.3289030743419348,1.2606116276607409,0.0,5.960264900662252,1.185674306894587,1.4721318417892826
+party_list,120,15,6,,balanced,0.15,pool,0,,div,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.15,pool,0,,div & jr,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.15,pool,0,,div & ejr+,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.15,pool,0,,div & ejr+,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,balanced,0.15,pool,0,,div & ejr+,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,balanced,0.15,pool,0,,div,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,balanced,0.15,pool,0,,div,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,balanced,0.15,pool,0,,ejr+,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,balanced,0.15,pool,0,,ejr+,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,balanced,0.15,pool,0.2,,div,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.15,pool,0.2,,div & jr,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.15,pool,0.2,,div & ejr+,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.15,pool,0.2,,div & ejr+,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,balanced,0.15,pool,0.2,,div & ejr+,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,balanced,0.15,pool,0.2,,div,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,balanced,0.15,pool,0.2,,div,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,balanced,0.15,pool,0.2,,ejr+,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,balanced,0.15,pool,0.2,,ejr+,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,balanced,0.15,pool,0.4,,div,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.15,pool,0.4,,div & jr,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.15,pool,0.4,,div & ejr+,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.15,pool,0.4,,div & ejr+,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,balanced,0.15,pool,0.4,,div & ejr+,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,balanced,0.15,pool,0.4,,div,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,balanced,0.15,pool,0.4,,div,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,balanced,0.15,pool,0.4,,ejr+,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,balanced,0.15,pool,0.4,,ejr+,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,balanced,0.15,pool,0.6,,div,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.15,pool,0.6,,div & jr,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.15,pool,0.6,,div & ejr+,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.15,pool,0.6,,div & ejr+,sw,price,ok,300,1.0067949977632487,0.009364554964259971,1.0,1.0526315789473684,1.0057310113333338,1.0078589841931636
+party_list,120,15,6,,balanced,0.15,pool,0.6,,div & ejr+,sw,loss_pct,ok,300,0.6664869237003805,0.9091102234827718,0.0,5.0,0.5631952088485618,0.7697786385521993
+party_list,120,15,6,,balanced,0.15,pool,0.6,,div,sw,price,ok,300,1.0067949977632487,0.009364554964259971,1.0,1.0526315789473684,1.0057310113333338,1.0078589841931636
+party_list,120,15,6,,balanced,0.15,pool,0.6,,div,sw,loss_pct,ok,300,0.6664869237003805,0.9091102234827718,0.0,5.0,0.5631952088485618,0.7697786385521993
+party_list,120,15,6,,balanced,0.15,pool,0.6,,ejr+,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,balanced,0.15,pool,0.6,,ejr+,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,balanced,0.15,pool,0.8,,div,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.15,pool,0.8,,div & jr,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.15,pool,0.8,,div & ejr+,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.15,pool,0.8,,div & ejr+,sw,price,ok,300,1.0118874028345548,0.01507253430939135,1.0,1.1015873015873017,1.0101748845108518,1.0135999211582578
+party_list,120,15,6,,balanced,0.15,pool,0.8,,div & ejr+,sw,loss_pct,ok,300,1.153621376215375,1.4255891276372952,0.0,9.221902017291066,0.9916481172373288,1.3155946351934213
+party_list,120,15,6,,balanced,0.15,pool,0.8,,div,sw,price,ok,300,1.0118874028345548,0.01507253430939135,1.0,1.1015873015873017,1.0101748845108518,1.0135999211582578
+party_list,120,15,6,,balanced,0.15,pool,0.8,,div,sw,loss_pct,ok,300,1.153621376215375,1.4255891276372952,0.0,9.221902017291066,0.9916481172373288,1.3155946351934213
+party_list,120,15,6,,balanced,0.15,pool,0.8,,ejr+,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,balanced,0.15,pool,0.8,,ejr+,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,balanced,0.15,pool,1,,div,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.15,pool,1,,div & jr,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.15,pool,1,,div & ejr+,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.15,pool,1,,div & ejr+,sw,price,ok,300,1.0332770820228445,0.029125650898621753,1.0,1.1722972972972974,1.0299678700595594,1.0365862939861297
+party_list,120,15,6,,balanced,0.15,pool,1,,div & ejr+,sw,loss_pct,ok,300,3.146783163663197,2.628166680745958,0.0,14.697406340057636,2.84817488013661,3.4453914471897837
+party_list,120,15,6,,balanced,0.15,pool,1,,div,sw,price,ok,300,1.0332770820228445,0.029125650898621753,1.0,1.1722972972972974,1.0299678700595594,1.0365862939861297
+party_list,120,15,6,,balanced,0.15,pool,1,,div,sw,loss_pct,ok,300,3.146783163663197,2.628166680745958,0.0,14.697406340057636,2.84817488013661,3.4453914471897837
+party_list,120,15,6,,balanced,0.15,pool,1,,ejr+,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,balanced,0.15,pool,1,,ejr+,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,balanced,0.15,approvals,0,,div,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.15,approvals,0,,div & jr,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.15,approvals,0,,div & ejr+,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.15,approvals,0,,div & ejr+,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,balanced,0.15,approvals,0,,div & ejr+,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,balanced,0.15,approvals,0,,div,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,balanced,0.15,approvals,0,,div,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,balanced,0.15,approvals,0,,ejr+,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,balanced,0.15,approvals,0,,ejr+,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,balanced,0.15,approvals,0.2,,div,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.15,approvals,0.2,,div & jr,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.15,approvals,0.2,,div & ejr+,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.15,approvals,0.2,,div & ejr+,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,balanced,0.15,approvals,0.2,,div & ejr+,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,balanced,0.15,approvals,0.2,,div,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,balanced,0.15,approvals,0.2,,div,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,balanced,0.15,approvals,0.2,,ejr+,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,balanced,0.15,approvals,0.2,,ejr+,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,balanced,0.15,approvals,0.4,,div,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.15,approvals,0.4,,div & jr,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.15,approvals,0.4,,div & ejr+,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.15,approvals,0.4,,div & ejr+,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,balanced,0.15,approvals,0.4,,div & ejr+,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,balanced,0.15,approvals,0.4,,div,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,balanced,0.15,approvals,0.4,,div,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,balanced,0.15,approvals,0.4,,ejr+,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,balanced,0.15,approvals,0.4,,ejr+,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,balanced,0.15,approvals,0.6,,div,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.15,approvals,0.6,,div & jr,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.15,approvals,0.6,,div & ejr+,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.15,approvals,0.6,,div & ejr+,sw,price,ok,300,1.00555441482527,0.008012708263266591,1.0,1.0483383685800605,1.0046440231524654,1.0064648064980746
+party_list,120,15,6,,balanced,0.15,approvals,0.6,,div & ejr+,sw,loss_pct,ok,300,0.5461664789877765,0.7815974178149642,0.0,4.610951008645533,0.45736257432968414,0.6349703836458689
+party_list,120,15,6,,balanced,0.15,approvals,0.6,,div,sw,price,ok,300,1.00555441482527,0.008012708263266591,1.0,1.0483383685800605,1.0046440231524654,1.0064648064980746
+party_list,120,15,6,,balanced,0.15,approvals,0.6,,div,sw,loss_pct,ok,300,0.5461664789877765,0.7815974178149642,0.0,4.610951008645533,0.45736257432968414,0.6349703836458689
+party_list,120,15,6,,balanced,0.15,approvals,0.6,,ejr+,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,balanced,0.15,approvals,0.6,,ejr+,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,balanced,0.15,approvals,0.8,,div,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.15,approvals,0.8,,div & jr,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.15,approvals,0.8,,div & ejr+,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.15,approvals,0.8,,div & ejr+,sw,price,ok,300,1.0086470636526024,0.00965737687198366,1.0,1.0526315789473684,1.0075498072448414,1.0097443200603633
+party_list,120,15,6,,balanced,0.15,approvals,0.8,,div & ejr+,sw,loss_pct,ok,300,0.8483474559807319,0.9375608170856166,0.0,5.0,0.7418232281443689,0.954871683817095
+party_list,120,15,6,,balanced,0.15,approvals,0.8,,div,sw,price,ok,300,1.0086470636526024,0.00965737687198366,1.0,1.0526315789473684,1.0075498072448414,1.0097443200603633
+party_list,120,15,6,,balanced,0.15,approvals,0.8,,div,sw,loss_pct,ok,300,0.8483474559807319,0.9375608170856166,0.0,5.0,0.7418232281443689,0.954871683817095
+party_list,120,15,6,,balanced,0.15,approvals,0.8,,ejr+,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,balanced,0.15,approvals,0.8,,ejr+,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,balanced,0.15,approvals,1,,div,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.15,approvals,1,,div & jr,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.15,approvals,1,,div & ejr+,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.15,approvals,1,,div & ejr+,sw,price,ok,300,1.0119437880565716,0.015041829448689833,1.0,1.1015873015873017,1.0102347583722373,1.0136528177409059
+party_list,120,15,6,,balanced,0.15,approvals,1,,div & ejr+,sw,loss_pct,ok,300,1.1592180589261518,1.4224898775272068,0.0,9.221902017291066,0.9975969320112555,1.3208391858410482
+party_list,120,15,6,,balanced,0.15,approvals,1,,div,sw,price,ok,300,1.0119437880565716,0.015041829448689833,1.0,1.1015873015873017,1.0102347583722373,1.0136528177409059
+party_list,120,15,6,,balanced,0.15,approvals,1,,div,sw,loss_pct,ok,300,1.1592180589261518,1.4224898775272068,0.0,9.221902017291066,0.9975969320112555,1.3208391858410482
+party_list,120,15,6,,balanced,0.15,approvals,1,,ejr+,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,balanced,0.15,approvals,1,,ejr+,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,balanced,0.15,voters,0,,div,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.15,voters,0,,div & jr,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.15,voters,0,,div & ejr+,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.15,voters,0,,div & ejr+,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,balanced,0.15,voters,0,,div & ejr+,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,balanced,0.15,voters,0,,div,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,balanced,0.15,voters,0,,div,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,balanced,0.15,voters,0,,ejr+,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,balanced,0.15,voters,0,,ejr+,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,balanced,0.15,voters,0.2,,div,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.15,voters,0.2,,div & jr,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.15,voters,0.2,,div & ejr+,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.15,voters,0.2,,div & ejr+,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,balanced,0.15,voters,0.2,,div & ejr+,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,balanced,0.15,voters,0.2,,div,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,balanced,0.15,voters,0.2,,div,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,balanced,0.15,voters,0.2,,ejr+,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,balanced,0.15,voters,0.2,,ejr+,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,balanced,0.15,voters,0.4,,div,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.15,voters,0.4,,div & jr,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.15,voters,0.4,,div & ejr+,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.15,voters,0.4,,div & ejr+,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,balanced,0.15,voters,0.4,,div & ejr+,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,balanced,0.15,voters,0.4,,div,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,balanced,0.15,voters,0.4,,div,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,balanced,0.15,voters,0.4,,ejr+,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,balanced,0.15,voters,0.4,,ejr+,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,balanced,0.15,voters,0.6,,div,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.15,voters,0.6,,div & jr,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.15,voters,0.6,,div & ejr+,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.15,voters,0.6,,div & ejr+,sw,price,ok,300,1.0031096037715577,0.005586967834538044,1.0,1.028301886792453,1.0024748210207481,1.0037443865223672
+party_list,120,15,6,,balanced,0.15,voters,0.6,,div & ejr+,sw,loss_pct,ok,300,0.30695167541338697,0.5485108809675796,0.0,2.7522935779816513,0.244630707013127,0.36927264381364694
+party_list,120,15,6,,balanced,0.15,voters,0.6,,div,sw,price,ok,300,1.0031096037715577,0.005586967834538044,1.0,1.028301886792453,1.0024748210207481,1.0037443865223672
+party_list,120,15,6,,balanced,0.15,voters,0.6,,div,sw,loss_pct,ok,300,0.30695167541338697,0.5485108809675796,0.0,2.7522935779816513,0.244630707013127,0.36927264381364694
+party_list,120,15,6,,balanced,0.15,voters,0.6,,ejr+,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,balanced,0.15,voters,0.6,,ejr+,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,balanced,0.15,voters,0.8,,div,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.15,voters,0.8,,div & jr,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.15,voters,0.8,,div & ejr+,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.15,voters,0.8,,div & ejr+,sw,price,ok,300,1.007737907683792,0.009423942872490099,1.0,1.0526315789473684,1.006667173690464,1.00880864167712
+party_list,120,15,6,,balanced,0.15,voters,0.8,,div & ejr+,sw,loss_pct,ok,300,0.7593251017412842,0.9146699454340784,0.0,5.0,0.6554016997742884,0.86324850370828
+party_list,120,15,6,,balanced,0.15,voters,0.8,,div,sw,price,ok,300,1.007737907683792,0.009423942872490099,1.0,1.0526315789473684,1.006667173690464,1.00880864167712
+party_list,120,15,6,,balanced,0.15,voters,0.8,,div,sw,loss_pct,ok,300,0.7593251017412842,0.9146699454340784,0.0,5.0,0.6554016997742884,0.86324850370828
+party_list,120,15,6,,balanced,0.15,voters,0.8,,ejr+,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,balanced,0.15,voters,0.8,,ejr+,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,balanced,0.15,voters,1,,div,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.15,voters,1,,div & jr,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.15,voters,1,,div & ejr+,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,balanced,0.15,voters,1,,div & ejr+,sw,price,ok,300,1.0125645805134136,0.014818409177855497,1.0,1.1015873015873017,1.0108809354989587,1.0142482255278684
+party_list,120,15,6,,balanced,0.15,voters,1,,div & ejr+,sw,loss_pct,ok,300,1.2204563791633125,1.4000380501378642,0.0,9.221902017291066,1.061386194579389,1.379526563747236
+party_list,120,15,6,,balanced,0.15,voters,1,,div,sw,price,ok,300,1.0125645805134136,0.014818409177855497,1.0,1.1015873015873017,1.0108809354989587,1.0142482255278684
+party_list,120,15,6,,balanced,0.15,voters,1,,div,sw,loss_pct,ok,300,1.2204563791633125,1.4000380501378642,0.0,9.221902017291066,1.061386194579389,1.379526563747236
+party_list,120,15,6,,balanced,0.15,voters,1,,ejr+,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,balanced,0.15,voters,1,,ejr+,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,skewed,0.05,pool,0,,div,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.05,pool,0,,div & jr,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.05,pool,0,,div & ejr+,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.05,pool,0,,div & ejr+,sw,price,ok,300,1.010278366187303,0.02231538470572356,1.0,1.0969899665551839,1.0077429262656157,1.0128138061089902
+party_list,120,15,6,,skewed,0.05,pool,0,,div & ejr+,sw,loss_pct,ok,300,0.971301160905183,2.0933683440164743,0.0,8.841463414634147,0.7334558474495575,1.2091464743608085
+party_list,120,15,6,,skewed,0.05,pool,0,,div,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,skewed,0.05,pool,0,,div,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,skewed,0.05,pool,0,,ejr+,sw,price,ok,300,1.010278366187303,0.02231538470572356,1.0,1.0969899665551839,1.0077429262656157,1.0128138061089902
+party_list,120,15,6,,skewed,0.05,pool,0,,ejr+,sw,loss_pct,ok,300,0.971301160905183,2.0933683440164743,0.0,8.841463414634147,0.7334558474495575,1.2091464743608085
+party_list,120,15,6,,skewed,0.05,pool,0.2,,div,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.05,pool,0.2,,div & jr,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.05,pool,0.2,,div & ejr+,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.05,pool,0.2,,div & ejr+,sw,price,ok,300,1.010278366187303,0.02231538470572356,1.0,1.0969899665551839,1.0077429262656157,1.0128138061089902
+party_list,120,15,6,,skewed,0.05,pool,0.2,,div & ejr+,sw,loss_pct,ok,300,0.971301160905183,2.0933683440164743,0.0,8.841463414634147,0.7334558474495575,1.2091464743608085
+party_list,120,15,6,,skewed,0.05,pool,0.2,,div,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,skewed,0.05,pool,0.2,,div,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,skewed,0.05,pool,0.2,,ejr+,sw,price,ok,300,1.010278366187303,0.02231538470572356,1.0,1.0969899665551839,1.0077429262656157,1.0128138061089902
+party_list,120,15,6,,skewed,0.05,pool,0.2,,ejr+,sw,loss_pct,ok,300,0.971301160905183,2.0933683440164743,0.0,8.841463414634147,0.7334558474495575,1.2091464743608085
+party_list,120,15,6,,skewed,0.05,pool,0.4,,div,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.05,pool,0.4,,div & jr,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.05,pool,0.4,,div & ejr+,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.05,pool,0.4,,div & ejr+,sw,price,ok,300,1.010278366187303,0.02231538470572356,1.0,1.0969899665551839,1.0077429262656157,1.0128138061089902
+party_list,120,15,6,,skewed,0.05,pool,0.4,,div & ejr+,sw,loss_pct,ok,300,0.971301160905183,2.0933683440164743,0.0,8.841463414634147,0.7334558474495575,1.2091464743608085
+party_list,120,15,6,,skewed,0.05,pool,0.4,,div,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,skewed,0.05,pool,0.4,,div,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,skewed,0.05,pool,0.4,,ejr+,sw,price,ok,300,1.010278366187303,0.02231538470572356,1.0,1.0969899665551839,1.0077429262656157,1.0128138061089902
+party_list,120,15,6,,skewed,0.05,pool,0.4,,ejr+,sw,loss_pct,ok,300,0.971301160905183,2.0933683440164743,0.0,8.841463414634147,0.7334558474495575,1.2091464743608085
+party_list,120,15,6,,skewed,0.05,pool,0.6,,div,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.05,pool,0.6,,div & jr,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.05,pool,0.6,,div & ejr+,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.05,pool,0.6,,div & ejr+,sw,price,ok,300,1.0849904455376582,0.022098909372322,1.0145454545454546,1.1402439024390243,1.0824796012126683,1.0875012898626482
+party_list,120,15,6,,skewed,0.05,pool,0.6,,div & ejr+,sw,loss_pct,ok,300,7.794864201152724,1.893662629359963,1.4336917562724014,12.29946524064171,7.5797091459295425,8.010019256375905
+party_list,120,15,6,,skewed,0.05,pool,0.6,,div,sw,price,ok,300,1.0849904455376582,0.022098909372322,1.0145454545454546,1.1402439024390243,1.0824796012126683,1.0875012898626482
+party_list,120,15,6,,skewed,0.05,pool,0.6,,div,sw,loss_pct,ok,300,7.794864201152724,1.893662629359963,1.4336917562724014,12.29946524064171,7.5797091459295425,8.010019256375905
+party_list,120,15,6,,skewed,0.05,pool,0.6,,ejr+,sw,price,ok,300,1.010278366187303,0.02231538470572356,1.0,1.0969899665551839,1.0077429262656157,1.0128138061089902
+party_list,120,15,6,,skewed,0.05,pool,0.6,,ejr+,sw,loss_pct,ok,300,0.971301160905183,2.0933683440164743,0.0,8.841463414634147,0.7334558474495575,1.2091464743608085
+party_list,120,15,6,,skewed,0.05,pool,0.8,,div,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.05,pool,0.8,,div & jr,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.05,pool,0.8,,div & ejr+,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.05,pool,0.8,,div & ejr+,sw,price,ok,300,1.1557309727494964,0.04858849574277828,1.029520295202952,1.2733333333333334,1.1502104220861071,1.1612515234128857
+party_list,120,15,6,,skewed,0.05,pool,0.8,,div & ejr+,sw,loss_pct,ok,300,13.320855035150506,3.676213861574438,2.867383512544803,21.465968586387433,12.903169231916058,13.738540838384955
+party_list,120,15,6,,skewed,0.05,pool,0.8,,div,sw,price,ok,300,1.1557309727494964,0.04858849574277828,1.029520295202952,1.2733333333333334,1.1502104220861071,1.1612515234128857
+party_list,120,15,6,,skewed,0.05,pool,0.8,,div,sw,loss_pct,ok,300,13.320855035150506,3.676213861574438,2.867383512544803,21.465968586387433,12.903169231916058,13.738540838384955
+party_list,120,15,6,,skewed,0.05,pool,0.8,,ejr+,sw,price,ok,300,1.010278366187303,0.02231538470572356,1.0,1.0969899665551839,1.0077429262656157,1.0128138061089902
+party_list,120,15,6,,skewed,0.05,pool,0.8,,ejr+,sw,loss_pct,ok,300,0.971301160905183,2.0933683440164743,0.0,8.841463414634147,0.7334558474495575,1.2091464743608085
+party_list,120,15,6,,skewed,0.05,pool,1,,div,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.05,pool,1,,div & jr,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.05,pool,1,,div & ejr+,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.05,pool,1,,div & ejr+,sw,price,ok,300,1.2949980073385592,0.08649706243900253,1.0568181818181819,1.4921875,1.2851703432355839,1.3048256714415345
+party_list,120,15,6,,skewed,0.05,pool,1,,div & ejr+,sw,loss_pct,ok,300,22.43055205251716,5.266631965916783,5.376344086021505,32.98429319371728,21.832165373761196,23.028938731273126
+party_list,120,15,6,,skewed,0.05,pool,1,,div,sw,price,ok,300,1.2949980073385592,0.08649706243900253,1.0568181818181819,1.4921875,1.2851703432355839,1.3048256714415345
+party_list,120,15,6,,skewed,0.05,pool,1,,div,sw,loss_pct,ok,300,22.43055205251716,5.266631965916783,5.376344086021505,32.98429319371728,21.832165373761196,23.028938731273126
+party_list,120,15,6,,skewed,0.05,pool,1,,ejr+,sw,price,ok,300,1.010278366187303,0.02231538470572356,1.0,1.0969899665551839,1.0077429262656157,1.0128138061089902
+party_list,120,15,6,,skewed,0.05,pool,1,,ejr+,sw,loss_pct,ok,300,0.971301160905183,2.0933683440164743,0.0,8.841463414634147,0.7334558474495575,1.2091464743608085
+party_list,120,15,6,,skewed,0.05,approvals,0,,div,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.05,approvals,0,,div & jr,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.05,approvals,0,,div & ejr+,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.05,approvals,0,,div & ejr+,sw,price,ok,300,1.010278366187303,0.02231538470572356,1.0,1.0969899665551839,1.0077429262656157,1.0128138061089902
+party_list,120,15,6,,skewed,0.05,approvals,0,,div & ejr+,sw,loss_pct,ok,300,0.971301160905183,2.0933683440164743,0.0,8.841463414634147,0.7334558474495575,1.2091464743608085
+party_list,120,15,6,,skewed,0.05,approvals,0,,div,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,skewed,0.05,approvals,0,,div,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,skewed,0.05,approvals,0,,ejr+,sw,price,ok,300,1.010278366187303,0.02231538470572356,1.0,1.0969899665551839,1.0077429262656157,1.0128138061089902
+party_list,120,15,6,,skewed,0.05,approvals,0,,ejr+,sw,loss_pct,ok,300,0.971301160905183,2.0933683440164743,0.0,8.841463414634147,0.7334558474495575,1.2091464743608085
+party_list,120,15,6,,skewed,0.05,approvals,0.2,,div,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.05,approvals,0.2,,div & jr,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.05,approvals,0.2,,div & ejr+,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.05,approvals,0.2,,div & ejr+,sw,price,ok,300,1.010278366187303,0.02231538470572356,1.0,1.0969899665551839,1.0077429262656157,1.0128138061089902
+party_list,120,15,6,,skewed,0.05,approvals,0.2,,div & ejr+,sw,loss_pct,ok,300,0.971301160905183,2.0933683440164743,0.0,8.841463414634147,0.7334558474495575,1.2091464743608085
+party_list,120,15,6,,skewed,0.05,approvals,0.2,,div,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,skewed,0.05,approvals,0.2,,div,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,skewed,0.05,approvals,0.2,,ejr+,sw,price,ok,300,1.010278366187303,0.02231538470572356,1.0,1.0969899665551839,1.0077429262656157,1.0128138061089902
+party_list,120,15,6,,skewed,0.05,approvals,0.2,,ejr+,sw,loss_pct,ok,300,0.971301160905183,2.0933683440164743,0.0,8.841463414634147,0.7334558474495575,1.2091464743608085
+party_list,120,15,6,,skewed,0.05,approvals,0.4,,div,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.05,approvals,0.4,,div & jr,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.05,approvals,0.4,,div & ejr+,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.05,approvals,0.4,,div & ejr+,sw,price,ok,300,1.010278366187303,0.02231538470572356,1.0,1.0969899665551839,1.0077429262656157,1.0128138061089902
+party_list,120,15,6,,skewed,0.05,approvals,0.4,,div & ejr+,sw,loss_pct,ok,300,0.971301160905183,2.0933683440164743,0.0,8.841463414634147,0.7334558474495575,1.2091464743608085
+party_list,120,15,6,,skewed,0.05,approvals,0.4,,div,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,skewed,0.05,approvals,0.4,,div,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,skewed,0.05,approvals,0.4,,ejr+,sw,price,ok,300,1.010278366187303,0.02231538470572356,1.0,1.0969899665551839,1.0077429262656157,1.0128138061089902
+party_list,120,15,6,,skewed,0.05,approvals,0.4,,ejr+,sw,loss_pct,ok,300,0.971301160905183,2.0933683440164743,0.0,8.841463414634147,0.7334558474495575,1.2091464743608085
+party_list,120,15,6,,skewed,0.05,approvals,0.6,,div,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.05,approvals,0.6,,div & jr,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.05,approvals,0.6,,div & ejr+,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.05,approvals,0.6,,div & ejr+,sw,price,ok,300,1.0120345286715544,0.02263730332936169,1.0,1.0969899665551839,1.0094625128476065,1.0146065444955024
+party_list,120,15,6,,skewed,0.05,approvals,0.6,,div & ejr+,sw,loss_pct,ok,300,1.1417341737348836,2.126909224719763,0.0,8.841463414634147,0.9000779966501916,1.3833903508195755
+party_list,120,15,6,,skewed,0.05,approvals,0.6,,div,sw,price,ok,300,1.0046395862925726,0.011451157052304133,1.0,1.0511945392491469,1.0033385233208696,1.0059406492642755
+party_list,120,15,6,,skewed,0.05,approvals,0.6,,div,sw,loss_pct,ok,300,0.44928256360186175,1.1033372923467182,0.0,4.87012987012987,0.3239230658834702,0.5746420613202533
+party_list,120,15,6,,skewed,0.05,approvals,0.6,,ejr+,sw,price,ok,300,1.010278366187303,0.02231538470572356,1.0,1.0969899665551839,1.0077429262656157,1.0128138061089902
+party_list,120,15,6,,skewed,0.05,approvals,0.6,,ejr+,sw,loss_pct,ok,300,0.971301160905183,2.0933683440164743,0.0,8.841463414634147,0.7334558474495575,1.2091464743608085
+party_list,120,15,6,,skewed,0.05,approvals,0.8,,div,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.05,approvals,0.8,,div & jr,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.05,approvals,0.8,,div & ejr+,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.05,approvals,0.8,,div & ejr+,sw,price,ok,300,1.0670618498707496,0.023434049990180863,1.0,1.1137026239067056,1.064399308908295,1.0697243908332041
+party_list,120,15,6,,skewed,0.05,approvals,0.8,,div & ejr+,sw,loss_pct,ok,300,6.239004962059587,2.0893816754017305,0.0,10.209424083769633,6.001612607802006,6.476397316317168
+party_list,120,15,6,,skewed,0.05,approvals,0.8,,div,sw,price,ok,300,1.0668236645217224,0.023346506341105317,1.0,1.1137026239067056,1.0641710701349458,1.069476258908499
+party_list,120,15,6,,skewed,0.05,approvals,0.8,,div,sw,loss_pct,ok,300,6.218404573695405,2.0819353803198846,0.0,10.209424083769633,5.981858256110198,6.454950891280611
+party_list,120,15,6,,skewed,0.05,approvals,0.8,,ejr+,sw,price,ok,300,1.010278366187303,0.02231538470572356,1.0,1.0969899665551839,1.0077429262656157,1.0128138061089902
+party_list,120,15,6,,skewed,0.05,approvals,0.8,,ejr+,sw,loss_pct,ok,300,0.971301160905183,2.0933683440164743,0.0,8.841463414634147,0.7334558474495575,1.2091464743608085
+party_list,120,15,6,,skewed,0.05,approvals,1,,div,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.05,approvals,1,,div & jr,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.05,approvals,1,,div & ejr+,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.05,approvals,1,,div & ejr+,sw,price,ok,300,1.1220115346449877,0.03515510717992057,1.0,1.1952861952861953,1.1180172650695095,1.126005804220466
+party_list,120,15,6,,skewed,0.05,approvals,1,,div & ejr+,sw,loss_pct,ok,300,10.786166282578955,2.82673937276564,0.0,16.338028169014084,10.464996473121136,11.107336092036775
+party_list,120,15,6,,skewed,0.05,approvals,1,,div,sw,price,ok,300,1.1220115346449877,0.03515510717992057,1.0,1.1952861952861953,1.1180172650695095,1.126005804220466
+party_list,120,15,6,,skewed,0.05,approvals,1,,div,sw,loss_pct,ok,300,10.786166282578955,2.82673937276564,0.0,16.338028169014084,10.464996473121136,11.107336092036775
+party_list,120,15,6,,skewed,0.05,approvals,1,,ejr+,sw,price,ok,300,1.010278366187303,0.02231538470572356,1.0,1.0969899665551839,1.0077429262656157,1.0128138061089902
+party_list,120,15,6,,skewed,0.05,approvals,1,,ejr+,sw,loss_pct,ok,300,0.971301160905183,2.0933683440164743,0.0,8.841463414634147,0.7334558474495575,1.2091464743608085
+party_list,120,15,6,,skewed,0.05,voters,0,,div,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.05,voters,0,,div & jr,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.05,voters,0,,div & ejr+,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.05,voters,0,,div & ejr+,sw,price,ok,300,1.010278366187303,0.02231538470572356,1.0,1.0969899665551839,1.0077429262656157,1.0128138061089902
+party_list,120,15,6,,skewed,0.05,voters,0,,div & ejr+,sw,loss_pct,ok,300,0.971301160905183,2.0933683440164743,0.0,8.841463414634147,0.7334558474495575,1.2091464743608085
+party_list,120,15,6,,skewed,0.05,voters,0,,div,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,skewed,0.05,voters,0,,div,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,skewed,0.05,voters,0,,ejr+,sw,price,ok,300,1.010278366187303,0.02231538470572356,1.0,1.0969899665551839,1.0077429262656157,1.0128138061089902
+party_list,120,15,6,,skewed,0.05,voters,0,,ejr+,sw,loss_pct,ok,300,0.971301160905183,2.0933683440164743,0.0,8.841463414634147,0.7334558474495575,1.2091464743608085
+party_list,120,15,6,,skewed,0.05,voters,0.2,,div,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.05,voters,0.2,,div & jr,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.05,voters,0.2,,div & ejr+,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.05,voters,0.2,,div & ejr+,sw,price,ok,300,1.010278366187303,0.02231538470572356,1.0,1.0969899665551839,1.0077429262656157,1.0128138061089902
+party_list,120,15,6,,skewed,0.05,voters,0.2,,div & ejr+,sw,loss_pct,ok,300,0.971301160905183,2.0933683440164743,0.0,8.841463414634147,0.7334558474495575,1.2091464743608085
+party_list,120,15,6,,skewed,0.05,voters,0.2,,div,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,skewed,0.05,voters,0.2,,div,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,skewed,0.05,voters,0.2,,ejr+,sw,price,ok,300,1.010278366187303,0.02231538470572356,1.0,1.0969899665551839,1.0077429262656157,1.0128138061089902
+party_list,120,15,6,,skewed,0.05,voters,0.2,,ejr+,sw,loss_pct,ok,300,0.971301160905183,2.0933683440164743,0.0,8.841463414634147,0.7334558474495575,1.2091464743608085
+party_list,120,15,6,,skewed,0.05,voters,0.4,,div,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.05,voters,0.4,,div & jr,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.05,voters,0.4,,div & ejr+,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.05,voters,0.4,,div & ejr+,sw,price,ok,300,1.010278366187303,0.02231538470572356,1.0,1.0969899665551839,1.0077429262656157,1.0128138061089902
+party_list,120,15,6,,skewed,0.05,voters,0.4,,div & ejr+,sw,loss_pct,ok,300,0.971301160905183,2.0933683440164743,0.0,8.841463414634147,0.7334558474495575,1.2091464743608085
+party_list,120,15,6,,skewed,0.05,voters,0.4,,div,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,skewed,0.05,voters,0.4,,div,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,skewed,0.05,voters,0.4,,ejr+,sw,price,ok,300,1.010278366187303,0.02231538470572356,1.0,1.0969899665551839,1.0077429262656157,1.0128138061089902
+party_list,120,15,6,,skewed,0.05,voters,0.4,,ejr+,sw,loss_pct,ok,300,0.971301160905183,2.0933683440164743,0.0,8.841463414634147,0.7334558474495575,1.2091464743608085
+party_list,120,15,6,,skewed,0.05,voters,0.6,,div,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.05,voters,0.6,,div & jr,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.05,voters,0.6,,div & ejr+,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.05,voters,0.6,,div & ejr+,sw,price,ok,300,1.0108810620224469,0.022362024436777515,1.0,1.0969899665551839,1.0083403229657633,1.0134218010791305
+party_list,120,15,6,,skewed,0.05,voters,0.6,,div & ejr+,sw,loss_pct,ok,300,1.0301258462755902,2.098885909847,0.0,8.841463414634147,0.7916536354188339,1.2685980571323465
+party_list,120,15,6,,skewed,0.05,voters,0.6,,div,sw,price,ok,300,1.0021222342650005,0.0077193582258696875,1.0,1.0538720538720538,1.0012451725753289,1.002999295954672
+party_list,120,15,6,,skewed,0.05,voters,0.6,,div,sw,loss_pct,ok,300,0.2060517674984343,0.7453999644397793,0.0,5.111821086261981,0.12136056219825697,0.2907429727986116
+party_list,120,15,6,,skewed,0.05,voters,0.6,,ejr+,sw,price,ok,300,1.010278366187303,0.02231538470572356,1.0,1.0969899665551839,1.0077429262656157,1.0128138061089902
+party_list,120,15,6,,skewed,0.05,voters,0.6,,ejr+,sw,loss_pct,ok,300,0.971301160905183,2.0933683440164743,0.0,8.841463414634147,0.7334558474495575,1.2091464743608085
+party_list,120,15,6,,skewed,0.05,voters,0.8,,div,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.05,voters,0.8,,div & jr,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.05,voters,0.8,,div & ejr+,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.05,voters,0.8,,div & ejr+,sw,price,ok,300,1.059863083466573,0.02480600136665241,1.0,1.1068249258160237,1.0570446634844919,1.062681503448654
+party_list,120,15,6,,skewed,0.05,voters,0.8,,div & ejr+,sw,loss_pct,ok,300,5.595949374070246,2.2404590010125256,0.0,9.651474530831099,5.34139184485975,5.850506903280742
+party_list,120,15,6,,skewed,0.05,voters,0.8,,div,sw,price,ok,300,1.0594443620198315,0.024763322627641787,1.0,1.1068249258160237,1.0566307911308814,1.0622579329087816
+party_list,120,15,6,,skewed,0.05,voters,0.8,,div,sw,loss_pct,ok,300,5.5587833172766725,2.238105024913345,0.0,9.651474530831099,5.304493243234674,5.813073391318671
+party_list,120,15,6,,skewed,0.05,voters,0.8,,ejr+,sw,price,ok,300,1.010278366187303,0.02231538470572356,1.0,1.0969899665551839,1.0077429262656157,1.0128138061089902
+party_list,120,15,6,,skewed,0.05,voters,0.8,,ejr+,sw,loss_pct,ok,300,0.971301160905183,2.0933683440164743,0.0,8.841463414634147,0.7334558474495575,1.2091464743608085
+party_list,120,15,6,,skewed,0.05,voters,1,,div,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.05,voters,1,,div & jr,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.05,voters,1,,div & ejr+,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.05,voters,1,,div & ejr+,sw,price,ok,300,1.1013562835053494,0.03198392001089741,1.0,1.1711409395973154,1.0977223193717676,1.1049902476389313
+party_list,120,15,6,,skewed,0.05,voters,1,,div & ejr+,sw,loss_pct,ok,300,9.12611414438615,2.65385381524448,0.0,14.613180515759312,8.824587327877042,9.427640960895259
+party_list,120,15,6,,skewed,0.05,voters,1,,div,sw,price,ok,300,1.1013562835053494,0.03198392001089741,1.0,1.1711409395973154,1.0977223193717676,1.1049902476389313
+party_list,120,15,6,,skewed,0.05,voters,1,,div,sw,loss_pct,ok,300,9.12611414438615,2.65385381524448,0.0,14.613180515759312,8.824587327877042,9.427640960895259
+party_list,120,15,6,,skewed,0.05,voters,1,,ejr+,sw,price,ok,300,1.010278366187303,0.02231538470572356,1.0,1.0969899665551839,1.0077429262656157,1.0128138061089902
+party_list,120,15,6,,skewed,0.05,voters,1,,ejr+,sw,loss_pct,ok,300,0.971301160905183,2.0933683440164743,0.0,8.841463414634147,0.7334558474495575,1.2091464743608085
+party_list,120,15,6,,skewed,0.15,pool,0,,div,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.15,pool,0,,div & jr,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.15,pool,0,,div & ejr+,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.15,pool,0,,div & ejr+,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,skewed,0.15,pool,0,,div & ejr+,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,skewed,0.15,pool,0,,div,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,skewed,0.15,pool,0,,div,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,skewed,0.15,pool,0,,ejr+,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,skewed,0.15,pool,0,,ejr+,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,skewed,0.15,pool,0.2,,div,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.15,pool,0.2,,div & jr,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.15,pool,0.2,,div & ejr+,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.15,pool,0.2,,div & ejr+,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,skewed,0.15,pool,0.2,,div & ejr+,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,skewed,0.15,pool,0.2,,div,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,skewed,0.15,pool,0.2,,div,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,skewed,0.15,pool,0.2,,ejr+,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,skewed,0.15,pool,0.2,,ejr+,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,skewed,0.15,pool,0.4,,div,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.15,pool,0.4,,div & jr,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.15,pool,0.4,,div & ejr+,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.15,pool,0.4,,div & ejr+,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,skewed,0.15,pool,0.4,,div & ejr+,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,skewed,0.15,pool,0.4,,div,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,skewed,0.15,pool,0.4,,div,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,skewed,0.15,pool,0.4,,ejr+,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,skewed,0.15,pool,0.4,,ejr+,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,skewed,0.15,pool,0.6,,div,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.15,pool,0.6,,div & jr,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.15,pool,0.6,,div & ejr+,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.15,pool,0.6,,div & ejr+,sw,price,ok,300,1.0503715643754914,0.01879028619609833,1.0,1.1122994652406417,1.0482366407615913,1.0525064879893915
+party_list,120,15,6,,skewed,0.15,pool,0.6,,div & ejr+,sw,loss_pct,ok,300,4.765196862764833,1.70552920367909,0.0,10.096153846153847,4.571417239978302,4.958976485551364
+party_list,120,15,6,,skewed,0.15,pool,0.6,,div,sw,price,ok,300,1.0503715643754914,0.01879028619609833,1.0,1.1122994652406417,1.0482366407615913,1.0525064879893915
+party_list,120,15,6,,skewed,0.15,pool,0.6,,div,sw,loss_pct,ok,300,4.765196862764833,1.70552920367909,0.0,10.096153846153847,4.571417239978302,4.958976485551364
+party_list,120,15,6,,skewed,0.15,pool,0.6,,ejr+,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,skewed,0.15,pool,0.6,,ejr+,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,skewed,0.15,pool,0.8,,div,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.15,pool,0.8,,div & jr,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.15,pool,0.8,,div & ejr+,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.15,pool,0.8,,div & ejr+,sw,price,ok,300,1.0939434207932797,0.03679418693321671,1.0,1.223529411764706,1.0897629214800604,1.098123920106499
+party_list,120,15,6,,skewed,0.15,pool,0.8,,div & ejr+,sw,loss_pct,ok,300,8.484516858697436,3.0786214705944106,0.0,18.26923076923077,8.134728590054838,8.834305127340034
+party_list,120,15,6,,skewed,0.15,pool,0.8,,div,sw,price,ok,300,1.0939434207932797,0.03679418693321671,1.0,1.223529411764706,1.0897629214800604,1.098123920106499
+party_list,120,15,6,,skewed,0.15,pool,0.8,,div,sw,loss_pct,ok,300,8.484516858697436,3.0786214705944106,0.0,18.26923076923077,8.134728590054838,8.834305127340034
+party_list,120,15,6,,skewed,0.15,pool,0.8,,ejr+,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,skewed,0.15,pool,0.8,,ejr+,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,skewed,0.15,pool,1,,div,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.15,pool,1,,div & jr,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.15,pool,1,,div & ejr+,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.15,pool,1,,div & ejr+,sw,price,ok,300,1.183525923794103,0.06103319413691653,1.027027027027027,1.4197952218430034,1.1765914255094672,1.1904604220787387
+party_list,120,15,6,,skewed,0.15,pool,1,,div & ejr+,sw,loss_pct,ok,300,15.283174186539748,4.362432652988161,2.6315789473684212,29.567307692307693,14.787521252480255,15.77882712059924
+party_list,120,15,6,,skewed,0.15,pool,1,,div,sw,price,ok,300,1.183525923794103,0.06103319413691653,1.027027027027027,1.4197952218430034,1.1765914255094672,1.1904604220787387
+party_list,120,15,6,,skewed,0.15,pool,1,,div,sw,loss_pct,ok,300,15.283174186539748,4.362432652988161,2.6315789473684212,29.567307692307693,14.787521252480255,15.77882712059924
+party_list,120,15,6,,skewed,0.15,pool,1,,ejr+,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,skewed,0.15,pool,1,,ejr+,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,skewed,0.15,approvals,0,,div,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.15,approvals,0,,div & jr,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.15,approvals,0,,div & ejr+,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.15,approvals,0,,div & ejr+,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,skewed,0.15,approvals,0,,div & ejr+,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,skewed,0.15,approvals,0,,div,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,skewed,0.15,approvals,0,,div,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,skewed,0.15,approvals,0,,ejr+,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,skewed,0.15,approvals,0,,ejr+,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,skewed,0.15,approvals,0.2,,div,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.15,approvals,0.2,,div & jr,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.15,approvals,0.2,,div & ejr+,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.15,approvals,0.2,,div & ejr+,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,skewed,0.15,approvals,0.2,,div & ejr+,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,skewed,0.15,approvals,0.2,,div,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,skewed,0.15,approvals,0.2,,div,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,skewed,0.15,approvals,0.2,,ejr+,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,skewed,0.15,approvals,0.2,,ejr+,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,skewed,0.15,approvals,0.4,,div,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.15,approvals,0.4,,div & jr,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.15,approvals,0.4,,div & ejr+,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.15,approvals,0.4,,div & ejr+,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,skewed,0.15,approvals,0.4,,div & ejr+,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,skewed,0.15,approvals,0.4,,div,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,skewed,0.15,approvals,0.4,,div,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,skewed,0.15,approvals,0.4,,ejr+,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,skewed,0.15,approvals,0.4,,ejr+,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,skewed,0.15,approvals,0.6,,div,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.15,approvals,0.6,,div & jr,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.15,approvals,0.6,,div & ejr+,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.15,approvals,0.6,,div & ejr+,sw,price,ok,300,1.011724914741418,0.014529249378346168,1.0,1.0516717325227964,1.0100741236216682,1.0133757058611679
+party_list,120,15,6,,skewed,0.15,approvals,0.6,,div & ejr+,sw,loss_pct,ok,300,1.1388269478379962,1.4027613214058252,0.0,4.913294797687861,0.9794473493326267,1.2982065463433656
+party_list,120,15,6,,skewed,0.15,approvals,0.6,,div,sw,price,ok,300,1.011724914741418,0.014529249378346168,1.0,1.0516717325227964,1.0100741236216682,1.0133757058611679
+party_list,120,15,6,,skewed,0.15,approvals,0.6,,div,sw,loss_pct,ok,300,1.1388269478379962,1.4027613214058252,0.0,4.913294797687861,0.9794473493326267,1.2982065463433656
+party_list,120,15,6,,skewed,0.15,approvals,0.6,,ejr+,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,skewed,0.15,approvals,0.6,,ejr+,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,skewed,0.15,approvals,0.8,,div,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.15,approvals,0.8,,div & jr,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.15,approvals,0.8,,div & ejr+,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.15,approvals,0.8,,div & ejr+,sw,price,ok,300,1.048489118983047,0.01821914279689572,1.0,1.0929577464788733,1.046419087809696,1.050559150156398
+party_list,120,15,6,,skewed,0.15,approvals,0.8,,div & ejr+,sw,loss_pct,ok,300,4.595814833132229,1.6663674956196057,0.0,8.505154639175258,4.406484703792701,4.785144962471756
+party_list,120,15,6,,skewed,0.15,approvals,0.8,,div,sw,price,ok,300,1.048489118983047,0.01821914279689572,1.0,1.0929577464788733,1.046419087809696,1.050559150156398
+party_list,120,15,6,,skewed,0.15,approvals,0.8,,div,sw,loss_pct,ok,300,4.595814833132229,1.6663674956196057,0.0,8.505154639175258,4.406484703792701,4.785144962471756
+party_list,120,15,6,,skewed,0.15,approvals,0.8,,ejr+,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,skewed,0.15,approvals,0.8,,ejr+,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,skewed,0.15,approvals,1,,div,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.15,approvals,1,,div & jr,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.15,approvals,1,,div & ejr+,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.15,approvals,1,,div & ejr+,sw,price,ok,300,1.0919914574228595,0.03426773262305811,1.0,1.1713395638629283,1.0880980099889948,1.0958849048567243
+party_list,120,15,6,,skewed,0.15,approvals,1,,div & ejr+,sw,loss_pct,ok,300,8.333570973659171,2.8998801944241444,0.0,14.627659574468085,8.004091015773106,8.663050931545236
+party_list,120,15,6,,skewed,0.15,approvals,1,,div,sw,price,ok,300,1.0919914574228595,0.03426773262305811,1.0,1.1713395638629283,1.0880980099889948,1.0958849048567243
+party_list,120,15,6,,skewed,0.15,approvals,1,,div,sw,loss_pct,ok,300,8.333570973659171,2.8998801944241444,0.0,14.627659574468085,8.004091015773106,8.663050931545236
+party_list,120,15,6,,skewed,0.15,approvals,1,,ejr+,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,skewed,0.15,approvals,1,,ejr+,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,skewed,0.15,voters,0,,div,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.15,voters,0,,div & jr,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.15,voters,0,,div & ejr+,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.15,voters,0,,div & ejr+,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,skewed,0.15,voters,0,,div & ejr+,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,skewed,0.15,voters,0,,div,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,skewed,0.15,voters,0,,div,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,skewed,0.15,voters,0,,ejr+,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,skewed,0.15,voters,0,,ejr+,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,skewed,0.15,voters,0.2,,div,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.15,voters,0.2,,div & jr,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.15,voters,0.2,,div & ejr+,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.15,voters,0.2,,div & ejr+,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,skewed,0.15,voters,0.2,,div & ejr+,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,skewed,0.15,voters,0.2,,div,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,skewed,0.15,voters,0.2,,div,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,skewed,0.15,voters,0.2,,ejr+,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,skewed,0.15,voters,0.2,,ejr+,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,skewed,0.15,voters,0.4,,div,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.15,voters,0.4,,div & jr,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.15,voters,0.4,,div & ejr+,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.15,voters,0.4,,div & ejr+,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,skewed,0.15,voters,0.4,,div & ejr+,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,skewed,0.15,voters,0.4,,div,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,skewed,0.15,voters,0.4,,div,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,skewed,0.15,voters,0.4,,ejr+,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,skewed,0.15,voters,0.4,,ejr+,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,skewed,0.15,voters,0.6,,div,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.15,voters,0.6,,div & jr,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.15,voters,0.6,,div & ejr+,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.15,voters,0.6,,div & ejr+,sw,price,ok,300,1.0004475049444874,0.002814351113423613,1.0,1.0288461538461537,1.000127742670132,1.0007672672188428
+party_list,120,15,6,,skewed,0.15,voters,0.6,,div & ejr+,sw,loss_pct,ok,300,0.04395806227319156,0.27550260640727753,0.0,2.803738317757009,0.012655876985982938,0.07526024756040017
+party_list,120,15,6,,skewed,0.15,voters,0.6,,div,sw,price,ok,300,1.0004475049444874,0.002814351113423613,1.0,1.0288461538461537,1.000127742670132,1.0007672672188428
+party_list,120,15,6,,skewed,0.15,voters,0.6,,div,sw,loss_pct,ok,300,0.04395806227319156,0.27550260640727753,0.0,2.803738317757009,0.012655876985982938,0.07526024756040017
+party_list,120,15,6,,skewed,0.15,voters,0.6,,ejr+,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,skewed,0.15,voters,0.6,,ejr+,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,skewed,0.15,voters,0.8,,div,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.15,voters,0.8,,div & jr,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.15,voters,0.8,,div & ejr+,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.15,voters,0.8,,div & ejr+,sw,price,ok,300,1.0330690870779164,0.017809696357872724,1.0,1.0758426966292134,1.0310455765835043,1.0350925975723286
+party_list,120,15,6,,skewed,0.15,voters,0.8,,div & ejr+,sw,loss_pct,ok,300,3.172248490886678,1.6767617273722681,0.0,7.049608355091384,2.9817373848134534,3.362759596959903
+party_list,120,15,6,,skewed,0.15,voters,0.8,,div,sw,price,ok,300,1.0330690870779164,0.017809696357872724,1.0,1.0758426966292134,1.0310455765835043,1.0350925975723286
+party_list,120,15,6,,skewed,0.15,voters,0.8,,div,sw,loss_pct,ok,300,3.172248490886678,1.6767617273722681,0.0,7.049608355091384,2.9817373848134534,3.362759596959903
+party_list,120,15,6,,skewed,0.15,voters,0.8,,ejr+,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,skewed,0.15,voters,0.8,,ejr+,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0
+party_list,120,15,6,,skewed,0.15,voters,1,,div,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.15,voters,1,,div & jr,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.15,voters,1,,div & ejr+,,feasible,ok,300,1.0,0.0,1.0,1.0,0.9873570287754538,1
+party_list,120,15,6,,skewed,0.15,voters,1,,div & ejr+,sw,price,ok,300,1.0578924525745466,0.023175233688658165,1.0,1.1287128712871286,1.055259317924908,1.0605255872241852
+party_list,120,15,6,,skewed,0.15,voters,1,,div & ejr+,sw,loss_pct,ok,300,5.427287508116027,2.068717166706973,0.0,11.403508771929825,5.192243023769616,5.6623319924624385
+party_list,120,15,6,,skewed,0.15,voters,1,,div,sw,price,ok,300,1.0578924525745466,0.023175233688658165,1.0,1.1287128712871286,1.055259317924908,1.0605255872241852
+party_list,120,15,6,,skewed,0.15,voters,1,,div,sw,loss_pct,ok,300,5.427287508116027,2.068717166706973,0.0,11.403508771929825,5.192243023769616,5.6623319924624385
+party_list,120,15,6,,skewed,0.15,voters,1,,ejr+,sw,price,ok,300,1.0,0.0,1.0,1.0,1,1.0
+party_list,120,15,6,,skewed,0.15,voters,1,,ejr+,sw,loss_pct,ok,300,0.0,0.0,0.0,0.0,0,0.0

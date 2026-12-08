@@ -20,3 +20,9 @@ paper/.
 # Platform: raw Pabulib dump (not redistributed) and local caches
 dataset/pabulib/raw/
 .cache/
+
+# Per-trial tables above 5 MB: regenerate with `python -m <module> --preset paper`
+synthetic_exp/results/e02/paper/trials.csv
+synthetic_exp/results/e07/paper/trials.csv
+synthetic_exp/results/e08/paper/trials.csv
+synthetic_exp/results/e12/paper/trials.csv

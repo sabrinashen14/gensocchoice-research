@@ -1,0 +1,10 @@
+model,replicate,seed,n,m,k,kind,constraint,committee,sw,cov,optimal_sw,optimal_cov,status
+impartial_culture,0,3000000,60,14,5,example_frontier,none,"[0,4,5,7,13]",92,52,92,55,ok
+impartial_culture,0,3000000,60,14,5,example_frontier,none,"[0,4,5,6,13]",89,53,92,55,ok
+impartial_culture,0,3000000,60,14,5,example_frontier,none,"[0,4,6,12,13]",79,55,92,55,ok
+impartial_culture,0,3000000,60,14,5,example_frontier,jr,"[0,4,5,7,13]",92,52,92,55,ok
+impartial_culture,0,3000000,60,14,5,example_frontier,jr,"[0,4,5,6,13]",89,53,92,55,ok
+impartial_culture,0,3000000,60,14,5,example_frontier,jr,"[0,4,6,12,13]",79,55,92,55,ok
+impartial_culture,0,3000000,60,14,5,example_frontier,ejr+,"[0,4,5,7,13]",92,52,92,55,ok
+impartial_culture,0,3000000,60,14,5,example_frontier,ejr+,"[0,4,5,6,13]",89,53,92,55,ok
+impartial_culture,0,3000000,60,14,5,example_frontier,ejr+,"[0,4,6,12,13]",79,55,92,55,ok
