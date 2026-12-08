@@ -15,3 +15,8 @@ venv/
 *.sqlite3
 *.sqlite3-*
 *.pyc
+paper/.
+
+# Platform: raw Pabulib dump (not redistributed) and local caches
+dataset/pabulib/raw/
+.cache/
