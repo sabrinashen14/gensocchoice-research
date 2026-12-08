@@ -1,0 +1,11 @@
+instance,m,n,k,seed,record_type,removed_project,removed_score,added_project,added_score,seats_changed,loss,optimum,constrained_optimum,forced_projects,excluded_projects,status
+wysokie_okecie_2017,22,729,11,410011,swap,1534,171,2380,150,1,21,2104,2083,"[""2380""]",[],ok
+ursynow_wp_2018,48,4392,24,410124,no_swap,,,,,0,0,30427,30427,[],[],ok
+praga_polnoc_2017,33,1978,16,410216,no_swap,,,,,0,0,11542,11542,[],[],ok
+praga_polnoc_2022,90,2614,45,410345,no_swap,,,,,0,0,22338,22338,"[""1435"", ""1278""]",[],ok
+obszar_3_2019,12,606,6,410406,no_swap,,,,,0,0,1731,1731,[],[],ok
+wola_2018,11,5544,5,410505,no_swap,,,,,0,0,16048,16048,[],[],ok
+srodmiescie_2019,17,2458,8,410608,no_swap,,,,,0,0,6170,6170,[],[],ok
+wilanow_2018,17,2413,8,410708,no_swap,,,,,0,0,3803,3803,"[""1653""]",[],ok
+bemowo_2019,17,2696,8,410808,no_swap,,,,,0,0,11048,11048,[],[],ok
+ochota_2019,21,2751,10,410910,no_swap,,,,,0,0,11815,11815,[],[],ok

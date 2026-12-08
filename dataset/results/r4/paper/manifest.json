@@ -1,0 +1,1751 @@
+{
+  "experiment": "r4",
+  "preset": "paper",
+  "params": {
+    "instances": [
+      "wysokie_okecie_2017",
+      "ursynow_wp_2018",
+      "praga_polnoc_2017",
+      "praga_polnoc_2022",
+      "obszar_3_2019",
+      "wola_2018",
+      "srodmiescie_2019",
+      "wilanow_2018",
+      "bemowo_2019",
+      "ochota_2019"
+    ],
+    "grid": "paper",
+    "tasks": [
+      {
+        "instance": "wysokie_okecie_2017",
+        "k": 2,
+        "seed": 410002,
+        "enumerable": true,
+        "axioms": [
+          "jr",
+          "pjr",
+          "ejr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      },
+      {
+        "instance": "wysokie_okecie_2017",
+        "k": 6,
+        "seed": 410006,
+        "enumerable": true,
+        "axioms": [
+          "jr",
+          "pjr",
+          "ejr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      },
+      {
+        "instance": "wysokie_okecie_2017",
+        "k": 11,
+        "seed": 410011,
+        "enumerable": true,
+        "axioms": [
+          "jr",
+          "pjr",
+          "ejr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      },
+      {
+        "instance": "wysokie_okecie_2017",
+        "k": 14,
+        "seed": 410014,
+        "enumerable": true,
+        "axioms": [
+          "jr",
+          "pjr",
+          "ejr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      },
+      {
+        "instance": "wysokie_okecie_2017",
+        "k": 17,
+        "seed": 410017,
+        "enumerable": true,
+        "axioms": [
+          "jr",
+          "pjr",
+          "ejr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      },
+      {
+        "instance": "wysokie_okecie_2017",
+        "k": 20,
+        "seed": 410020,
+        "enumerable": true,
+        "axioms": [
+          "jr",
+          "pjr",
+          "ejr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      },
+      {
+        "instance": "ursynow_wp_2018",
+        "k": 2,
+        "seed": 410102,
+        "enumerable": true,
+        "axioms": [
+          "jr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      },
+      {
+        "instance": "ursynow_wp_2018",
+        "k": 13,
+        "seed": 410113,
+        "enumerable": false,
+        "axioms": [
+          "jr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      },
+      {
+        "instance": "ursynow_wp_2018",
+        "k": 24,
+        "seed": 410124,
+        "enumerable": false,
+        "axioms": [
+          "jr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      },
+      {
+        "instance": "ursynow_wp_2018",
+        "k": 31,
+        "seed": 410131,
+        "enumerable": false,
+        "axioms": [
+          "jr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      },
+      {
+        "instance": "ursynow_wp_2018",
+        "k": 39,
+        "seed": 410139,
+        "enumerable": false,
+        "axioms": [
+          "jr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      },
+      {
+        "instance": "ursynow_wp_2018",
+        "k": 46,
+        "seed": 410146,
+        "enumerable": true,
+        "axioms": [
+          "jr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      },
+      {
+        "instance": "praga_polnoc_2017",
+        "k": 2,
+        "seed": 410202,
+        "enumerable": true,
+        "axioms": [
+          "jr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      },
+      {
+        "instance": "praga_polnoc_2017",
+        "k": 9,
+        "seed": 410209,
+        "enumerable": false,
+        "axioms": [
+          "jr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      },
+      {
+        "instance": "praga_polnoc_2017",
+        "k": 16,
+        "seed": 410216,
+        "enumerable": false,
+        "axioms": [
+          "jr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      },
+      {
+        "instance": "praga_polnoc_2017",
+        "k": 21,
+        "seed": 410221,
+        "enumerable": false,
+        "axioms": [
+          "jr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      },
+      {
+        "instance": "praga_polnoc_2017",
+        "k": 26,
+        "seed": 410226,
+        "enumerable": false,
+        "axioms": [
+          "jr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      },
+      {
+        "instance": "praga_polnoc_2017",
+        "k": 31,
+        "seed": 410231,
+        "enumerable": true,
+        "axioms": [
+          "jr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      },
+      {
+        "instance": "praga_polnoc_2022",
+        "k": 2,
+        "seed": 410302,
+        "enumerable": true,
+        "axioms": [
+          "jr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      },
+      {
+        "instance": "praga_polnoc_2022",
+        "k": 24,
+        "seed": 410324,
+        "enumerable": false,
+        "axioms": [
+          "jr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      },
+      {
+        "instance": "praga_polnoc_2022",
+        "k": 45,
+        "seed": 410345,
+        "enumerable": false,
+        "axioms": [
+          "jr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      },
+      {
+        "instance": "praga_polnoc_2022",
+        "k": 59,
+        "seed": 410359,
+        "enumerable": false,
+        "axioms": [
+          "jr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      },
+      {
+        "instance": "praga_polnoc_2022",
+        "k": 74,
+        "seed": 410374,
+        "enumerable": false,
+        "axioms": [
+          "jr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      },
+      {
+        "instance": "praga_polnoc_2022",
+        "k": 88,
+        "seed": 410388,
+        "enumerable": true,
+        "axioms": [
+          "jr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      },
+      {
+        "instance": "obszar_3_2019",
+        "k": 2,
+        "seed": 410402,
+        "enumerable": true,
+        "axioms": [
+          "jr",
+          "pjr",
+          "ejr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      },
+      {
+        "instance": "obszar_3_2019",
+        "k": 3,
+        "seed": 410403,
+        "enumerable": true,
+        "axioms": [
+          "jr",
+          "pjr",
+          "ejr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      },
+      {
+        "instance": "obszar_3_2019",
+        "k": 4,
+        "seed": 410404,
+        "enumerable": true,
+        "axioms": [
+          "jr",
+          "pjr",
+          "ejr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      },
+      {
+        "instance": "obszar_3_2019",
+        "k": 5,
+        "seed": 410405,
+        "enumerable": true,
+        "axioms": [
+          "jr",
+          "pjr",
+          "ejr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      },
+      {
+        "instance": "obszar_3_2019",
+        "k": 6,
+        "seed": 410406,
+        "enumerable": true,
+        "axioms": [
+          "jr",
+          "pjr",
+          "ejr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      },
+      {
+        "instance": "obszar_3_2019",
+        "k": 7,
+        "seed": 410407,
+        "enumerable": true,
+        "axioms": [
+          "jr",
+          "pjr",
+          "ejr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      },
+      {
+        "instance": "obszar_3_2019",
+        "k": 8,
+        "seed": 410408,
+        "enumerable": true,
+        "axioms": [
+          "jr",
+          "pjr",
+          "ejr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      },
+      {
+        "instance": "obszar_3_2019",
+        "k": 9,
+        "seed": 410409,
+        "enumerable": true,
+        "axioms": [
+          "jr",
+          "pjr",
+          "ejr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      },
+      {
+        "instance": "obszar_3_2019",
+        "k": 10,
+        "seed": 410410,
+        "enumerable": true,
+        "axioms": [
+          "jr",
+          "pjr",
+          "ejr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      },
+      {
+        "instance": "wola_2018",
+        "k": 2,
+        "seed": 410502,
+        "enumerable": true,
+        "axioms": [
+          "jr",
+          "pjr",
+          "ejr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      },
+      {
+        "instance": "wola_2018",
+        "k": 3,
+        "seed": 410503,
+        "enumerable": true,
+        "axioms": [
+          "jr",
+          "pjr",
+          "ejr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      },
+      {
+        "instance": "wola_2018",
+        "k": 4,
+        "seed": 410504,
+        "enumerable": true,
+        "axioms": [
+          "jr",
+          "pjr",
+          "ejr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      },
+      {
+        "instance": "wola_2018",
+        "k": 5,
+        "seed": 410505,
+        "enumerable": true,
+        "axioms": [
+          "jr",
+          "pjr",
+          "ejr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      },
+      {
+        "instance": "wola_2018",
+        "k": 6,
+        "seed": 410506,
+        "enumerable": true,
+        "axioms": [
+          "jr",
+          "pjr",
+          "ejr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      },
+      {
+        "instance": "wola_2018",
+        "k": 7,
+        "seed": 410507,
+        "enumerable": true,
+        "axioms": [
+          "jr",
+          "pjr",
+          "ejr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      },
+      {
+        "instance": "wola_2018",
+        "k": 8,
+        "seed": 410508,
+        "enumerable": true,
+        "axioms": [
+          "jr",
+          "pjr",
+          "ejr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      },
+      {
+        "instance": "wola_2018",
+        "k": 9,
+        "seed": 410509,
+        "enumerable": true,
+        "axioms": [
+          "jr",
+          "pjr",
+          "ejr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      },
+      {
+        "instance": "srodmiescie_2019",
+        "k": 2,
+        "seed": 410602,
+        "enumerable": true,
+        "axioms": [
+          "jr",
+          "pjr",
+          "ejr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      },
+      {
+        "instance": "srodmiescie_2019",
+        "k": 3,
+        "seed": 410603,
+        "enumerable": true,
+        "axioms": [
+          "jr",
+          "pjr",
+          "ejr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      },
+      {
+        "instance": "srodmiescie_2019",
+        "k": 4,
+        "seed": 410604,
+        "enumerable": true,
+        "axioms": [
+          "jr",
+          "pjr",
+          "ejr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      },
+      {
+        "instance": "srodmiescie_2019",
+        "k": 5,
+        "seed": 410605,
+        "enumerable": true,
+        "axioms": [
+          "jr",
+          "pjr",
+          "ejr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      },
+      {
+        "instance": "srodmiescie_2019",
+        "k": 6,
+        "seed": 410606,
+        "enumerable": true,
+        "axioms": [
+          "jr",
+          "pjr",
+          "ejr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      },
+      {
+        "instance": "srodmiescie_2019",
+        "k": 7,
+        "seed": 410607,
+        "enumerable": true,
+        "axioms": [
+          "jr",
+          "pjr",
+          "ejr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      },
+      {
+        "instance": "srodmiescie_2019",
+        "k": 8,
+        "seed": 410608,
+        "enumerable": true,
+        "axioms": [
+          "jr",
+          "pjr",
+          "ejr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      },
+      {
+        "instance": "srodmiescie_2019",
+        "k": 9,
+        "seed": 410609,
+        "enumerable": true,
+        "axioms": [
+          "jr",
+          "pjr",
+          "ejr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      },
+      {
+        "instance": "srodmiescie_2019",
+        "k": 10,
+        "seed": 410610,
+        "enumerable": true,
+        "axioms": [
+          "jr",
+          "pjr",
+          "ejr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      },
+      {
+        "instance": "srodmiescie_2019",
+        "k": 11,
+        "seed": 410611,
+        "enumerable": true,
+        "axioms": [
+          "jr",
+          "pjr",
+          "ejr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      },
+      {
+        "instance": "srodmiescie_2019",
+        "k": 12,
+        "seed": 410612,
+        "enumerable": true,
+        "axioms": [
+          "jr",
+          "pjr",
+          "ejr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      },
+      {
+        "instance": "srodmiescie_2019",
+        "k": 13,
+        "seed": 410613,
+        "enumerable": true,
+        "axioms": [
+          "jr",
+          "pjr",
+          "ejr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      },
+      {
+        "instance": "srodmiescie_2019",
+        "k": 14,
+        "seed": 410614,
+        "enumerable": true,
+        "axioms": [
+          "jr",
+          "pjr",
+          "ejr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      },
+      {
+        "instance": "srodmiescie_2019",
+        "k": 15,
+        "seed": 410615,
+        "enumerable": true,
+        "axioms": [
+          "jr",
+          "pjr",
+          "ejr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      },
+      {
+        "instance": "wilanow_2018",
+        "k": 2,
+        "seed": 410702,
+        "enumerable": true,
+        "axioms": [
+          "jr",
+          "pjr",
+          "ejr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      },
+      {
+        "instance": "wilanow_2018",
+        "k": 3,
+        "seed": 410703,
+        "enumerable": true,
+        "axioms": [
+          "jr",
+          "pjr",
+          "ejr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      },
+      {
+        "instance": "wilanow_2018",
+        "k": 4,
+        "seed": 410704,
+        "enumerable": true,
+        "axioms": [
+          "jr",
+          "pjr",
+          "ejr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      },
+      {
+        "instance": "wilanow_2018",
+        "k": 5,
+        "seed": 410705,
+        "enumerable": true,
+        "axioms": [
+          "jr",
+          "pjr",
+          "ejr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      },
+      {
+        "instance": "wilanow_2018",
+        "k": 6,
+        "seed": 410706,
+        "enumerable": true,
+        "axioms": [
+          "jr",
+          "pjr",
+          "ejr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      },
+      {
+        "instance": "wilanow_2018",
+        "k": 7,
+        "seed": 410707,
+        "enumerable": true,
+        "axioms": [
+          "jr",
+          "pjr",
+          "ejr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      },
+      {
+        "instance": "wilanow_2018",
+        "k": 8,
+        "seed": 410708,
+        "enumerable": true,
+        "axioms": [
+          "jr",
+          "pjr",
+          "ejr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      },
+      {
+        "instance": "wilanow_2018",
+        "k": 9,
+        "seed": 410709,
+        "enumerable": true,
+        "axioms": [
+          "jr",
+          "pjr",
+          "ejr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      },
+      {
+        "instance": "wilanow_2018",
+        "k": 10,
+        "seed": 410710,
+        "enumerable": true,
+        "axioms": [
+          "jr",
+          "pjr",
+          "ejr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      },
+      {
+        "instance": "wilanow_2018",
+        "k": 11,
+        "seed": 410711,
+        "enumerable": true,
+        "axioms": [
+          "jr",
+          "pjr",
+          "ejr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      },
+      {
+        "instance": "wilanow_2018",
+        "k": 12,
+        "seed": 410712,
+        "enumerable": true,
+        "axioms": [
+          "jr",
+          "pjr",
+          "ejr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      },
+      {
+        "instance": "wilanow_2018",
+        "k": 13,
+        "seed": 410713,
+        "enumerable": true,
+        "axioms": [
+          "jr",
+          "pjr",
+          "ejr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      },
+      {
+        "instance": "wilanow_2018",
+        "k": 14,
+        "seed": 410714,
+        "enumerable": true,
+        "axioms": [
+          "jr",
+          "pjr",
+          "ejr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      },
+      {
+        "instance": "wilanow_2018",
+        "k": 15,
+        "seed": 410715,
+        "enumerable": true,
+        "axioms": [
+          "jr",
+          "pjr",
+          "ejr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      },
+      {
+        "instance": "bemowo_2019",
+        "k": 2,
+        "seed": 410802,
+        "enumerable": true,
+        "axioms": [
+          "jr",
+          "pjr",
+          "ejr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      },
+      {
+        "instance": "bemowo_2019",
+        "k": 3,
+        "seed": 410803,
+        "enumerable": true,
+        "axioms": [
+          "jr",
+          "pjr",
+          "ejr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      },
+      {
+        "instance": "bemowo_2019",
+        "k": 4,
+        "seed": 410804,
+        "enumerable": true,
+        "axioms": [
+          "jr",
+          "pjr",
+          "ejr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      },
+      {
+        "instance": "bemowo_2019",
+        "k": 5,
+        "seed": 410805,
+        "enumerable": true,
+        "axioms": [
+          "jr",
+          "pjr",
+          "ejr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      },
+      {
+        "instance": "bemowo_2019",
+        "k": 6,
+        "seed": 410806,
+        "enumerable": true,
+        "axioms": [
+          "jr",
+          "pjr",
+          "ejr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      },
+      {
+        "instance": "bemowo_2019",
+        "k": 7,
+        "seed": 410807,
+        "enumerable": true,
+        "axioms": [
+          "jr",
+          "pjr",
+          "ejr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      },
+      {
+        "instance": "bemowo_2019",
+        "k": 8,
+        "seed": 410808,
+        "enumerable": true,
+        "axioms": [
+          "jr",
+          "pjr",
+          "ejr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      },
+      {
+        "instance": "bemowo_2019",
+        "k": 9,
+        "seed": 410809,
+        "enumerable": true,
+        "axioms": [
+          "jr",
+          "pjr",
+          "ejr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      },
+      {
+        "instance": "bemowo_2019",
+        "k": 10,
+        "seed": 410810,
+        "enumerable": true,
+        "axioms": [
+          "jr",
+          "pjr",
+          "ejr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      },
+      {
+        "instance": "bemowo_2019",
+        "k": 11,
+        "seed": 410811,
+        "enumerable": true,
+        "axioms": [
+          "jr",
+          "pjr",
+          "ejr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      },
+      {
+        "instance": "bemowo_2019",
+        "k": 12,
+        "seed": 410812,
+        "enumerable": true,
+        "axioms": [
+          "jr",
+          "pjr",
+          "ejr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      },
+      {
+        "instance": "bemowo_2019",
+        "k": 13,
+        "seed": 410813,
+        "enumerable": true,
+        "axioms": [
+          "jr",
+          "pjr",
+          "ejr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      },
+      {
+        "instance": "bemowo_2019",
+        "k": 14,
+        "seed": 410814,
+        "enumerable": true,
+        "axioms": [
+          "jr",
+          "pjr",
+          "ejr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      },
+      {
+        "instance": "bemowo_2019",
+        "k": 15,
+        "seed": 410815,
+        "enumerable": true,
+        "axioms": [
+          "jr",
+          "pjr",
+          "ejr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      },
+      {
+        "instance": "ochota_2019",
+        "k": 2,
+        "seed": 410902,
+        "enumerable": true,
+        "axioms": [
+          "jr",
+          "pjr",
+          "ejr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      },
+      {
+        "instance": "ochota_2019",
+        "k": 6,
+        "seed": 410906,
+        "enumerable": true,
+        "axioms": [
+          "jr",
+          "pjr",
+          "ejr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      },
+      {
+        "instance": "ochota_2019",
+        "k": 10,
+        "seed": 410910,
+        "enumerable": true,
+        "axioms": [
+          "jr",
+          "pjr",
+          "ejr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      },
+      {
+        "instance": "ochota_2019",
+        "k": 13,
+        "seed": 410913,
+        "enumerable": true,
+        "axioms": [
+          "jr",
+          "pjr",
+          "ejr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      },
+      {
+        "instance": "ochota_2019",
+        "k": 16,
+        "seed": 410916,
+        "enumerable": true,
+        "axioms": [
+          "jr",
+          "pjr",
+          "ejr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      },
+      {
+        "instance": "ochota_2019",
+        "k": 19,
+        "seed": 410919,
+        "enumerable": true,
+        "axioms": [
+          "jr",
+          "pjr",
+          "ejr",
+          "ejr+"
+        ],
+        "objectives": [
+          "sw",
+          "cov"
+        ],
+        "checker_budget": 2000000,
+        "time_limit": 40
+      }
+    ],
+    "workers": 4,
+    "time_limit": 40
+  },
+  "seeds": [
+    410002,
+    410006,
+    410011,
+    410014,
+    410017,
+    410020,
+    410102,
+    410113,
+    410124,
+    410131,
+    410139,
+    410146,
+    410202,
+    410209,
+    410216,
+    410221,
+    410226,
+    410231,
+    410302,
+    410324,
+    410345,
+    410359,
+    410374,
+    410388,
+    410402,
+    410403,
+    410404,
+    410405,
+    410406,
+    410407,
+    410408,
+    410409,
+    410410,
+    410502,
+    410503,
+    410504,
+    410505,
+    410506,
+    410507,
+    410508,
+    410509,
+    410602,
+    410603,
+    410604,
+    410605,
+    410606,
+    410607,
+    410608,
+    410609,
+    410610,
+    410611,
+    410612,
+    410613,
+    410614,
+    410615,
+    410702,
+    410703,
+    410704,
+    410705,
+    410706,
+    410707,
+    410708,
+    410709,
+    410710,
+    410711,
+    410712,
+    410713,
+    410714,
+    410715,
+    410802,
+    410803,
+    410804,
+    410805,
+    410806,
+    410807,
+    410808,
+    410809,
+    410810,
+    410811,
+    410812,
+    410813,
+    410814,
+    410815,
+    410902,
+    410906,
+    410910,
+    410913,
+    410916,
+    410919
+  ],
+  "started_utc": "2026-12-08T04:12:29.173555+00:00",
+  "ended_utc": "2026-12-08T04:13:24.671896+00:00",
+  "wall_seconds": 55.498341,
+  "python": "3.11.14",
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "versions": {
+    "numpy": "2.4.2",
+    "scipy": "1.17.1",
+    "matplotlib": "3.10.8",
+    "pandas": "3.0.0"
+  },
+  "git_commit": "19ffda56cd8f006722efa9a4da3a0faed8e9b946",
+  "sources": {
+    "dataset/experiments/r4_real_prices.py": "24bd26f2c69f8ec89d233c862668c93771655adaf5ae956cdc5e6e11e80e029d",
+    "dataset/pabulib/__init__.py": "17e3672b5698123cbece1395977910e219e401fb256add496c5e9a6c06b52f00",
+    "dataset/pabulib/loader.py": "efa1abe64483e8cfc1db3df9b0d91de487c750d7d9c951cfa21db07869c36e32",
+    "dataset/pabulib/selected/Poland_Warszawa_2017_Praga-Polnoc.pb": "e954d88e0b7e9457e69fac4f3c0b4b4a4c3b0ff0b530cf7c5551a4c6befa6894",
+    "dataset/pabulib/selected/Poland_Warszawa_2017_Wysokie_Okecie.pb": "6aad8442242e13f98faf2298101af6845edb74559d441a8251b99206160d57b7",
+    "dataset/pabulib/selected/Poland_Warszawa_2018_Ursynow_Wysoki_Poludniowy.pb": "118aed30cc63a4619344f130eb21892e616b4aab75c801fc018e5df7966dcdc5",
+    "dataset/pabulib/selected/Poland_Warszawa_2018_Wilanow.pb": "81232bd30cffbf5e7cbcee08a33a20f3828dbf3737c7c85856ab8592aae526e3",
+    "dataset/pabulib/selected/Poland_Warszawa_2018_Wola.pb": "45eb920a66fcda2a083ffb5fe351b0b39b9b0d35e90379738f9a80af6d469bf7",
+    "dataset/pabulib/selected/Poland_Warszawa_2019_Bemowo.pb": "fa75f91b1880f4942b098a4a9b83aa1e2380f1c9710fae82521c1ce67c66efa6",
+    "dataset/pabulib/selected/Poland_Warszawa_2019_Obszar_3-Marymont-Potok-Zoliborz_Dziennikarski.pb": "012f866eda20110bc061333f0dc0f509145d8eed37ef5030a954a722a4be94b0",
+    "dataset/pabulib/selected/Poland_Warszawa_2019_Ochota.pb": "950860e3f92a6e986d3018109044d131c285991c8ce339d2da7c7e229dc5f4e1",
+    "dataset/pabulib/selected/Poland_Warszawa_2019_Srodmiescie.pb": "71d928832c04f9b360b857f8a72120b0333aae7f4a8c621570cd011250c10416",
+    "dataset/pabulib/selected/Poland_Warszawa_2022_Praga-Polnoc.pb": "659e808c33d357c39cb653d2ca905ca17699f9444c03e420f77befc092f5d14c",
+    "dataset/selection.py": "9ae755e5a2aa63b8ca657d5f60ebd1b0187b0ef107251947c9af708fabb523d5",
+    "method/__init__.py": "cc2e3a26a8c8e5ae2bd147f6d42c0a1484cf8922a52f05f78c7c777867c4988c",
+    "method/api.py": "4c7a504342d5805b80337e5466f027ca13e189b4ad5d8a6cc9b92a8634a68e33",
+    "method/axioms/__init__.py": "d819494d28ee56d4a5497a923fe4a03dc911d8374caf692c7ac0948b2c16a474",
+    "method/axioms/diversity.py": "d3bc744bf9c972b965e8fdf4712bb38186a0c2b1cec747dd54b4fd60afe1f422",
+    "method/axioms/endogenous/__init__.py": "f05823de218cfcf787ca8552d940afb7980c66640ed317485f0655bdeffa3586",
+    "method/axioms/endogenous/_checks.py": "7a945d95836d530964d619d39e91b6309386fff1b86e1dc866f7ef56e1e438f6",
+    "method/axioms/exogenous.py": "f9bf2161773b6b2463a88d2da852e20cf82d3f51ae4d32c8aa2eac38f38b374a",
+    "method/core/__init__.py": "0d8927562fb1bf840305295cfa9684dd3d5dc9138dab5ba4e4a49251decd3747",
+    "method/core/instance.py": "1dcfeaee8002427b39c376f07bb38c23a57d0e0246e6ee5ebb5afe9421803208",
+    "method/core/registry.py": "c5123e69377dcf381597b00a00cd2bbcd44383cd1e89be375b112da19d98fcf5",
+    "method/core/results.py": "bd167e38e3f75a2b8699c9a3271c976de25f3c0cd87663179c7c7c1793d59759",
+    "method/core/thresholds.py": "7216a3121babcc8e41f768efca2031f9b640911373aaad7d39704adf57e80704",
+    "method/objectives/__init__.py": "dc7ecdfdba8b34bd1a3ecab1dd6cbeae8fba4b627464771e5f0b571f4dff36ee",
+    "method/objectives/basic.py": "479d034f439daa620e2ca206130b716fe53cf10ded83ac882d802af5ecb01ad6",
+    "method/objectives/metrics.py": "a7f254ba5fd227ed356b803186580dab3539f05d2ef9e6065aa27f2ef51567c9",
+    "method/objectives/thiele.py": "cbfe8db48f7866356b7bd5f5ded5ee786f92542199721b2be6e6ca1199b683a3",
+    "method/optimize/__init__.py": "c05a38e5fa76091e019bdee3217ae85da33b377cf1ac1456ff3519629d4c904c",
+    "method/optimize/brute.py": "1e700e1c122211f00d32d1b706491ae451f81ba85f0b0df6f7b3d4c8d4b213b9",
+    "method/optimize/explain.py": "69ee4d1527b7030563800c4123644d2b20e6f6ee8ef462876d8a6836cf060a29",
+    "method/optimize/frontier.py": "c8836b6c19bcccf02dbe5380554fc16453e6e77bd59ac56f022d069e16755e7a",
+    "method/optimize/ilp.py": "06da9f0abdd6d62572fc957a9d9eb24650cebedfbab4fd60deb1d7cc18e995f7",
+    "method/optimize/price.py": "485bd5aad19c36fc184fbdf1f4c795b5f0b7b4e50c5bd7110bc73585712bd42f",
+    "method/rules/__init__.py": "16a97d93a5072299f47140552f8678d458f4a6878f985ec7cb7c3a9f9e87fc75",
+    "method/rules/av.py": "b7cd4ed225bae21c0c9b4a1f773443421752bc869887bbe98f543627cc11dd4c",
+    "method/rules/cc.py": "ea7d85fdf2c1ee4a54f39711d5672456769923a31a6e34532dfdd917b6094503",
+    "method/rules/completion.py": "6f382aed3574b932fffc830783410424986ad03bdbac9db5fc812eb72eb72b33",
+    "method/rules/div.py": "79aa3768c0c4a55b9838edff0c1785dd27af38814ea70790161eda4a555f3659",
+    "method/rules/exo.py": "af55d97cb2ee3ee9c4e402e7d8042ce5ecde927b1c97a4ec319052b90bbfccda",
+    "method/rules/gcr.py": "9dd423e6fd8801c6da6e14702a07efc2a27c3bd9efcb484e03dab4429e45e44b",
+    "method/rules/gjcr.py": "18d9eb6260e0b4198690c443108dd21453b5c00679e1355864af8042f4ce86ff",
+    "method/rules/greedy_cc.py": "a3acfa07bdc3caeb416d9833d5f2a34a311a8c50e2f3c66aa4853ade0f126d61",
+    "method/rules/mes.py": "a8472279a4fee40c546d390efa2f1dfb8e85bfbeb61650eae3fceb82715e099b",
+    "method/rules/phragmen.py": "11f762729c1e6d72371e46320ae572f523f864b724a202162057eef01811041e",
+    "method/rules/random.py": "671840eadaf05e89fdb8d34cba4b59c1d131632c72cc31f4f11981798ba2475b",
+    "method/rules/thiele.py": "cb5566add13e8a20f7c9e06576095c458891ef56ff4d0b650b8a794dc098afbe",
+    "synthetic_exp/common.py": "3df69184cd0c07d9fa508e7249dab760e061d7c5486e1a7f31f977c7efe2451f",
+    "synthetic_exp/generators/__init__.py": "34b17fc01cd03ce28a0f897f4465da4698ffd29e5ab93c191a8221c30b65cd03",
+    "synthetic_exp/generators/_sampling.py": "28cfb82edb6e302bd6a6f20ce1075826f16f70f6d554882f71c6b1e283c11a61",
+    "synthetic_exp/generators/attributes.py": "b4e1c00d233353562ee6bc805a234b6758aa4aa04ebb4db6588fec1a7e46c012",
+    "synthetic_exp/generators/perturb.py": "e851d2452a2752799aabb56c5f080c9aae52dc8a8757f8bf37c55b63f33badd8",
+    "synthetic_exp/generators/random_models.py": "c68368fff7f44f7c4a20e10d46a7550e7549bf01d4f56d704e64350bb07e1610",
+    "synthetic_exp/generators/worst_case.py": "781dcc8a5a894ca47125691e89acb3aa4c96010f951b2663b8ebb694200a1372",
+    "synthetic_exp/plotting.py": "76c1e087ce6bbbaf1e56d5d486dd1e2265511befd862cf37919a3bbc3d317d45"
+  }
+}
